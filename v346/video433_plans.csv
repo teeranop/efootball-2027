@@ -1,0 +1,45 @@
+﻿pool,coach,slot,out_id,player,valid,switch,leading,draw,trailing,early
+EB,Hansi Flick,GK,88046292835047,Peter Schmeichel,1,,Petr Cech,Petr Cech,Petr Cech,Petr Cech
+EB,Hansi Flick,LB,88033139494357,Javier Zanetti,1,,Paolo Maldini,Paolo Maldini,Paolo Maldini,Paolo Maldini
+EB,Hansi Flick,LCB,88044145351392,Lilian Thuram,5,,Carles Puyol,Sol Campbell,Carles Puyol,Sol Campbell
+EB,Hansi Flick,RCB,88045755964133,Fabio Cannavaro (Italy),5,,Carles Puyol,Sol Campbell,Carles Puyol,Sol Campbell
+EB,Hansi Flick,RB,89138288138433,Philipp Lahm,1,,Albert Ferrer,Albert Ferrer,Albert Ferrer,Albert Ferrer
+EB,Hansi Flick,DMF,88045755960808,Frank Rijkaard,3,,Edgar Davids,Edgar Davids,Patrick Vieira Arsenal,Edgar Davids
+EB,Hansi Flick,LCMF,88039581948642,Claude Makelele,3,,Edgar Davids,Edgar Davids,Patrick Vieira Arsenal,Edgar Davids
+EB,Hansi Flick,RCMF,88045755889792,Gennaro Gattuso,3,,Edgar Davids,Edgar Davids,Patrick Vieira Arsenal,Edgar Davids
+EB,Hansi Flick,SS,89136409091415,Lionel Messi,1,,Eden Hazard Belgium,Eden Hazard Belgium,Eden Hazard Belgium,Eden Hazard Belgium
+EB,Hansi Flick,LCF,88045755861057,Luis Suarez,2,,Didier Drogba,Zlatan Ibrahimović,Zlatan Ibrahimović,Zlatan Ibrahimović
+EB,Hansi Flick,RCF,88039045074413,Karl-Heinz Rummenigge,2,,Didier Drogba,Zlatan Ibrahimović,Zlatan Ibrahimović,Zlatan Ibrahimović
+EB,Arsène Wenger,GK,88046292835047,Peter Schmeichel,1,,Petr Cech,Petr Cech,Petr Cech,Petr Cech
+EB,Arsène Wenger,LB,88045755960770,Paolo Maldini,1,,Philipp Lahm,Philipp Lahm,Philipp Lahm,Philipp Lahm
+EB,Arsène Wenger,LCB,88044145351392,Lilian Thuram,4,,Carles Puyol,Giuseppe Bergomi,Carles Puyol,Giuseppe Bergomi
+EB,Arsène Wenger,RCB,88045755964133,Fabio Cannavaro (Italy),4,,Carles Puyol,Giuseppe Bergomi,Carles Puyol,Giuseppe Bergomi
+EB,Arsène Wenger,RB,88046292831707,Albert Ferrer,2,,Giuseppe Bergomi,Giuseppe Bergomi,Philipp Lahm,Giuseppe Bergomi
+EB,Arsène Wenger,DMF,88045755960808,Frank Rijkaard,4,,Claude Makelele,Philipp Lahm,Philipp Lahm,Philipp Lahm
+EB,Arsène Wenger,LCMF,88046292698013,Clarence Seedorf,0,,,,,
+EB,Arsène Wenger,RCMF,88045755889792,Gennaro Gattuso,3,,Claude Makelele,Claude Makelele,Claude Makelele,Claude Makelele
+EB,Arsène Wenger,SS,89136409091415,Lionel Messi,1,,Eden Hazard Belgium,Eden Hazard Belgium,Eden Hazard Belgium,Eden Hazard Belgium
+EB,Arsène Wenger,LCF,88039045074413,Karl-Heinz Rummenigge,0,,,,,
+EB,Arsène Wenger,RCF,88045755861057,Luis Suarez,2,,Didier Drogba,Zlatan Ibrahimović,Zlatan Ibrahimović,Zlatan Ibrahimović
+ALL,Hansi Flick,GK,88046292835047,Peter Schmeichel,1,,Thibaut Courtois,Thibaut Courtois,Thibaut Courtois,Thibaut Courtois
+ALL,Hansi Flick,LB,106804025623648,Josko Gvardiol,1,,Paolo Maldini,Paolo Maldini,Paolo Maldini,Paolo Maldini
+ALL,Hansi Flick,LCB,88044145351392,Lilian Thuram,5,,Carles Puyol,Sol Campbell,Carles Puyol,Sol Campbell
+ALL,Hansi Flick,RCB,88045755964133,Fabio Cannavaro (Italy),5,,Carles Puyol,Sol Campbell,Carles Puyol,Sol Campbell
+ALL,Hansi Flick,RB,89138288138433,Philipp Lahm,1,,Albert Ferrer,Albert Ferrer,Albert Ferrer,Albert Ferrer
+ALL,Hansi Flick,DMF,88045755960808,Frank Rijkaard,3,,Edgar Davids,Edgar Davids,Patrick Vieira Arsenal,Edgar Davids
+ALL,Hansi Flick,LCMF,88039581948642,Claude Makelele,3,,Edgar Davids,Edgar Davids,Patrick Vieira Arsenal,Edgar Davids
+ALL,Hansi Flick,RCMF,106804025634652,Moises Caicedo,3,,Edgar Davids,Edgar Davids,Patrick Vieira Arsenal,Edgar Davids
+ALL,Hansi Flick,SS,89136409091415,Lionel Messi,1,,Eden Hazard Belgium,Eden Hazard Belgium,Eden Hazard Belgium,Eden Hazard Belgium
+ALL,Hansi Flick,LCF,88045755861057,Luis Suarez,2,,Didier Drogba,Zlatan Ibrahimović,Zlatan Ibrahimović,Zlatan Ibrahimović
+ALL,Hansi Flick,RCF,88039045074413,Karl-Heinz Rummenigge,2,,Didier Drogba,Zlatan Ibrahimović,Zlatan Ibrahimović,Zlatan Ibrahimović
+ALL,Arsène Wenger,GK,88046292835047,Peter Schmeichel,1,,Thibaut Courtois,Thibaut Courtois,Thibaut Courtois,Thibaut Courtois
+ALL,Arsène Wenger,LB,88045755960770,Paolo Maldini,1,,Philipp Lahm,Philipp Lahm,Philipp Lahm,Philipp Lahm
+ALL,Arsène Wenger,LCB,88044145351392,Lilian Thuram,4,,Carles Puyol,Giuseppe Bergomi,Carles Puyol,Giuseppe Bergomi
+ALL,Arsène Wenger,RCB,88045755964133,Fabio Cannavaro (Italy),4,,Carles Puyol,Giuseppe Bergomi,Carles Puyol,Giuseppe Bergomi
+ALL,Arsène Wenger,RB,88046292831707,Albert Ferrer,2,,Giuseppe Bergomi,Giuseppe Bergomi,Philipp Lahm,Giuseppe Bergomi
+ALL,Arsène Wenger,DMF,88045755960808,Frank Rijkaard,4,,Claude Makelele,Claude Makelele,Philipp Lahm,Claude Makelele
+ALL,Arsène Wenger,LCMF,88044413653830,Bastian Schweinsteiger,0,,,,,
+ALL,Arsène Wenger,RCMF,106804025634652,Moises Caicedo,3,,Claude Makelele,Claude Makelele,Claude Makelele,Claude Makelele
+ALL,Arsène Wenger,SS,89136409091415,Lionel Messi,1,,Eden Hazard Belgium,Eden Hazard Belgium,Eden Hazard Belgium,Eden Hazard Belgium
+ALL,Arsène Wenger,LCF,88039045074413,Karl-Heinz Rummenigge,0,,,,,
+ALL,Arsène Wenger,RCF,88045755861057,Luis Suarez,2,,Didier Drogba,Zlatan Ibrahimović,Zlatan Ibrahimović,Zlatan Ibrahimović

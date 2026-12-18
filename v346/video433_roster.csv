@@ -1,0 +1,93 @@
+﻿pool,coach,role,slot,card_id,name,foot,defA,defB,build
+EB,Hansi Flick,XI,GK,88046292835047,Peter Schmeichel,Right,GK,GK,0-1-0-0-0-0-0-7-11-12
+EB,Hansi Flick,XI,LB,88033139494357,Javier Zanetti,Right,LB,LB,0-4-4-4-8-0-16-0-0-0
+EB,Hansi Flick,XI,LCB,88044145351392,Lilian Thuram,Right,LCB,LCB,0-0-0-0-8-8-16-0-0-0
+EB,Hansi Flick,XI,RCB,88045755964133,Fabio Cannavaro (Italy),Right,RCB,RCB,0-0-0-0-6-8-14-0-0-0
+EB,Hansi Flick,XI,RB,89138288138433,Philipp Lahm,Right,RB,RB,0-4-3-4-11-0-14-0-0-0
+EB,Hansi Flick,XI,DMF,88045755960808,Frank Rijkaard,Right,DMF,DMF,0-0-0-6-8-4-16-0-0-0
+EB,Hansi Flick,XI,LCMF,88039581948642,Claude Makelele,Right,LCMF,LCMF,0-4-0-4-8-4-16-0-0-0
+EB,Hansi Flick,XI,RCMF,88045755889792,Gennaro Gattuso,Right,RCMF,RCMF,0-7-0-4-4-5-16-0-0-0
+EB,Hansi Flick,XI,SS,89136409091415,Lionel Messi,Left,SS,SS,4-7-8-9-11-0-4-0-0-0
+EB,Hansi Flick,XI,LCF,88045755861057,Luis Suarez,Right,LCF,LCF,8-0-4-12-6-8-0-0-0-0
+EB,Hansi Flick,XI,RCF,88039045074413,Karl-Heinz Rummenigge,Right,RCF,RCF,8-0-4-15-5-4-0-0-0-0
+EB,Hansi Flick,BENCH,GK,88045755829367,Petr Cech,Left,,,0-0-0-0-0-0-0-6-12-12
+EB,Hansi Flick,BENCH,LB,88045755960770,Paolo Maldini,Right,,,0-0-0-4-8-6-13-0-0-0
+EB,Hansi Flick,BENCH,LCB,88045755869252,Raphael Varane,Right,,,0-0-0-4-7-5-15-0-0-0
+EB,Hansi Flick,BENCH,RCB,88040387251641,Carles Puyol,Right,,,0-0-0-1-4-9-16-0-0-0
+EB,Hansi Flick,BENCH,RB,88046292831707,Albert Ferrer,Right,,,0-0-0-4-7-10-15-0-0-0
+EB,Hansi Flick,BENCH,DMF,88039581811611,Edgar Davids,Left,,,0-3-0-4-8-4-17-0-0-0
+EB,Hansi Flick,BENCH,LCMF,88039581945277,Patrick Vieira Arsenal,Right,,,0-3-0-4-8-4-17-0-0-0
+EB,Hansi Flick,BENCH,RCMF,88046292727298,Yaya Touré,Right,,,0-4-0-4-8-4-16-0-0-0
+EB,Hansi Flick,BENCH,SS,89137214427270,Eden Hazard Belgium,Right,,,3-4-8-10-9-0-8-0-0-0
+EB,Hansi Flick,BENCH,LCF,89136140651034,Zlatan Ibrahimović,Right,,,8-0-4-12-8-8-2-0-0-0
+EB,Hansi Flick,BENCH,RCF,88046292831745,Didier Drogba,Right,,,8-0-4-12-7-8-4-0-0-0
+EB,Hansi Flick,BENCH,LCB,88046292831716,Sol Campbell,Right,,,0-0-0-0-4-8-16-0-0-0
+EB,Arsène Wenger,XI,GK,88046292835047,Peter Schmeichel,Right,GK,GK,0-1-0-0-0-0-0-7-11-12
+EB,Arsène Wenger,XI,LB,88045755960770,Paolo Maldini,Right,LB,LB,0-0-0-4-8-6-13-0-0-0
+EB,Arsène Wenger,XI,LCB,88044145351392,Lilian Thuram,Right,LCB,LCB,0-0-0-0-8-8-16-0-0-0
+EB,Arsène Wenger,XI,RCB,88045755964133,Fabio Cannavaro (Italy),Right,RCB,RCB,0-0-0-0-6-8-14-0-0-0
+EB,Arsène Wenger,XI,RB,88046292831707,Albert Ferrer,Right,RB,RB,0-0-0-4-7-10-15-0-0-0
+EB,Arsène Wenger,XI,DMF,88045755960808,Frank Rijkaard,Right,DMF,DMF,0-0-0-6-8-4-16-0-0-0
+EB,Arsène Wenger,XI,LCMF,88046292698013,Clarence Seedorf,Right,LCMF,LCMF,0-7-0-5-8-0-16-0-0-0
+EB,Arsène Wenger,XI,RCMF,88045755889792,Gennaro Gattuso,Right,RCMF,RCMF,0-7-0-4-4-5-16-0-0-0
+EB,Arsène Wenger,XI,SS,89136409091415,Lionel Messi,Left,SS,SS,4-7-8-9-11-0-4-0-0-0
+EB,Arsène Wenger,XI,LCF,88039045074413,Karl-Heinz Rummenigge,Right,LCF,LCF,8-0-4-15-5-4-0-0-0-0
+EB,Arsène Wenger,XI,RCF,88045755861057,Luis Suarez,Right,RCF,RCF,8-0-4-12-6-8-0-0-0-0
+EB,Arsène Wenger,BENCH,GK,88045755829367,Petr Cech,Left,,,0-0-0-0-0-0-0-6-12-12
+EB,Arsène Wenger,BENCH,LB,89138288138433,Philipp Lahm,Right,,,0-4-3-4-11-0-14-0-0-0
+EB,Arsène Wenger,BENCH,LCB,88045755869252,Raphael Varane,Right,,,0-0-0-4-7-5-15-0-0-0
+EB,Arsène Wenger,BENCH,RCB,88040387251641,Carles Puyol,Right,,,0-0-0-1-4-9-16-0-0-0
+EB,Arsène Wenger,BENCH,RB,88046292831730,Giuseppe Bergomi,Right,,,0-0-0-1-6-7-17-0-0-0
+EB,Arsène Wenger,BENCH,DMF,88039581948642,Claude Makelele,Right,,,0-4-0-4-8-4-16-0-0-0
+EB,Arsène Wenger,BENCH,LCMF,88039581945277,Patrick Vieira Arsenal,Right,,,0-3-0-4-8-4-17-0-0-0
+EB,Arsène Wenger,BENCH,RCMF,88039581811611,Edgar Davids,Left,,,0-3-0-4-8-4-17-0-0-0
+EB,Arsène Wenger,BENCH,SS,89137214427270,Eden Hazard Belgium,Right,,,3-4-8-10-9-0-8-0-0-0
+EB,Arsène Wenger,BENCH,LCF,89136140651034,Zlatan Ibrahimović,Right,,,8-0-4-12-8-8-2-0-0-0
+EB,Arsène Wenger,BENCH,RCF,88046292831745,Didier Drogba,Right,,,8-0-4-12-7-8-4-0-0-0
+EB,Arsène Wenger,BENCH,LCB,88046292831716,Sol Campbell,Right,,,0-0-0-0-4-8-16-0-0-0
+ALL,Hansi Flick,XI,GK,88046292835047,Peter Schmeichel,Right,GK,GK,0-1-0-0-0-0-0-7-11-12
+ALL,Hansi Flick,XI,LB,106804025623648,Josko Gvardiol,Left,LB,LB,0-1-3-4-7-7-16-0-0-0
+ALL,Hansi Flick,XI,LCB,88044145351392,Lilian Thuram,Right,LCB,LCB,0-0-0-0-8-8-16-0-0-0
+ALL,Hansi Flick,XI,RCB,88045755964133,Fabio Cannavaro (Italy),Right,RCB,RCB,0-0-0-0-6-8-14-0-0-0
+ALL,Hansi Flick,XI,RB,89138288138433,Philipp Lahm,Right,RB,RB,0-4-3-4-11-0-14-0-0-0
+ALL,Hansi Flick,XI,DMF,88045755960808,Frank Rijkaard,Right,DMF,DMF,0-0-0-6-8-4-16-0-0-0
+ALL,Hansi Flick,XI,LCMF,88039581948642,Claude Makelele,Right,LCMF,LCMF,0-4-0-4-8-4-16-0-0-0
+ALL,Hansi Flick,XI,RCMF,106804025634652,Moises Caicedo,Right,RCMF,RCMF,0-8-4-3-4-1-16-0-0-0
+ALL,Hansi Flick,XI,SS,89136409091415,Lionel Messi,Left,SS,SS,4-7-8-9-11-0-4-0-0-0
+ALL,Hansi Flick,XI,LCF,88045755861057,Luis Suarez,Right,LCF,LCF,8-0-4-12-6-8-0-0-0-0
+ALL,Hansi Flick,XI,RCF,88039045074413,Karl-Heinz Rummenigge,Right,RCF,RCF,8-0-4-15-5-4-0-0-0-0
+ALL,Hansi Flick,BENCH,GK,106763491781983,Thibaut Courtois,Left,,,0-0-0-0-0-0-0-7-12-12
+ALL,Hansi Flick,BENCH,LB,88045755960770,Paolo Maldini,Right,,,0-0-0-4-8-6-13-0-0-0
+ALL,Hansi Flick,BENCH,LCB,88045755869252,Raphael Varane,Right,,,0-0-0-4-7-5-15-0-0-0
+ALL,Hansi Flick,BENCH,RCB,88040387251641,Carles Puyol,Right,,,0-0-0-1-4-9-16-0-0-0
+ALL,Hansi Flick,BENCH,RB,88046292831707,Albert Ferrer,Right,,,0-0-0-4-7-10-15-0-0-0
+ALL,Hansi Flick,BENCH,DMF,88039581811611,Edgar Davids,Left,,,0-3-0-4-8-4-17-0-0-0
+ALL,Hansi Flick,BENCH,LCMF,88039581945277,Patrick Vieira Arsenal,Right,,,0-3-0-4-8-4-17-0-0-0
+ALL,Hansi Flick,BENCH,RCMF,88046292727298,Yaya Touré,Right,,,0-4-0-4-8-4-16-0-0-0
+ALL,Hansi Flick,BENCH,SS,89137214427270,Eden Hazard Belgium,Right,,,3-4-8-10-9-0-8-0-0-0
+ALL,Hansi Flick,BENCH,LCF,89136140651034,Zlatan Ibrahimović,Right,,,8-0-4-12-8-8-2-0-0-0
+ALL,Hansi Flick,BENCH,RCF,88046292831745,Didier Drogba,Right,,,8-0-4-12-7-8-4-0-0-0
+ALL,Hansi Flick,BENCH,LCB,88046292831716,Sol Campbell,Right,,,0-0-0-0-4-8-16-0-0-0
+ALL,Arsène Wenger,XI,GK,88046292835047,Peter Schmeichel,Right,GK,GK,0-1-0-0-0-0-0-7-11-12
+ALL,Arsène Wenger,XI,LB,88045755960770,Paolo Maldini,Right,LB,LB,0-0-0-4-8-6-13-0-0-0
+ALL,Arsène Wenger,XI,LCB,88044145351392,Lilian Thuram,Right,LCB,LCB,0-0-0-0-8-8-16-0-0-0
+ALL,Arsène Wenger,XI,RCB,88045755964133,Fabio Cannavaro (Italy),Right,RCB,RCB,0-0-0-0-6-8-14-0-0-0
+ALL,Arsène Wenger,XI,RB,88046292831707,Albert Ferrer,Right,RB,RB,0-0-0-4-7-10-15-0-0-0
+ALL,Arsène Wenger,XI,DMF,88045755960808,Frank Rijkaard,Right,DMF,DMF,0-0-0-6-8-4-16-0-0-0
+ALL,Arsène Wenger,XI,LCMF,88044413653830,Bastian Schweinsteiger,Right,LCMF,LCMF,0-5-0-5-8-0-16-0-0-0
+ALL,Arsène Wenger,XI,RCMF,106804025634652,Moises Caicedo,Right,RCMF,RCMF,0-8-4-3-4-1-16-0-0-0
+ALL,Arsène Wenger,XI,SS,89136409091415,Lionel Messi,Left,SS,SS,4-7-8-9-11-0-4-0-0-0
+ALL,Arsène Wenger,XI,LCF,88039045074413,Karl-Heinz Rummenigge,Right,LCF,LCF,8-0-4-15-5-4-0-0-0-0
+ALL,Arsène Wenger,XI,RCF,88045755861057,Luis Suarez,Right,RCF,RCF,8-0-4-12-6-8-0-0-0-0
+ALL,Arsène Wenger,BENCH,GK,106763491781983,Thibaut Courtois,Left,,,0-0-0-0-0-0-0-7-12-12
+ALL,Arsène Wenger,BENCH,LB,89138288138433,Philipp Lahm,Right,,,0-4-3-4-11-0-14-0-0-0
+ALL,Arsène Wenger,BENCH,LCB,88045755869252,Raphael Varane,Right,,,0-0-0-4-7-5-15-0-0-0
+ALL,Arsène Wenger,BENCH,RCB,88040387251641,Carles Puyol,Right,,,0-0-0-1-4-9-16-0-0-0
+ALL,Arsène Wenger,BENCH,RB,88046292831730,Giuseppe Bergomi,Right,,,0-0-0-1-6-7-17-0-0-0
+ALL,Arsène Wenger,BENCH,DMF,88039581948642,Claude Makelele,Right,,,0-4-0-4-8-4-16-0-0-0
+ALL,Arsène Wenger,BENCH,LCMF,88039581945277,Patrick Vieira Arsenal,Right,,,0-3-0-4-8-4-17-0-0-0
+ALL,Arsène Wenger,BENCH,RCMF,88039581811611,Edgar Davids,Left,,,0-3-0-4-8-4-17-0-0-0
+ALL,Arsène Wenger,BENCH,SS,89137214427270,Eden Hazard Belgium,Right,,,3-4-8-10-9-0-8-0-0-0
+ALL,Arsène Wenger,BENCH,LCF,89136140651034,Zlatan Ibrahimović,Right,,,8-0-4-12-8-8-2-0-0-0
+ALL,Arsène Wenger,BENCH,RCF,88046292831745,Didier Drogba,Right,,,8-0-4-12-7-8-4-0-0-0
+ALL,Arsène Wenger,BENCH,LCB,88046292831716,Sol Campbell,Right,,,0-0-0-0-4-8-16-0-0-0
