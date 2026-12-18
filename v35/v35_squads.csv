@@ -1,0 +1,817 @@
+﻿pool,coach,playstyle,group,slot,card_id,name,v32_build,v35_build,v32_ovr,v35_ovr
+EB,Hansi Flick,Possession Game,XI-A,GK,88046292835047,Peter Schmeichel,0-2-0-0-0-0-0-8-12-10,0-1-0-0-0-4-0-12-8-9,107.65,108.42
+EB,Hansi Flick,Possession Game,XI-A,LB,88046292699239,Alessandro Costacurta,0-3-0-6-11-6-12-0-0-0,0-4-0-4-12-6-12-0-0-0,103.6,103.71
+EB,Hansi Flick,Possession Game,XI-A,LCB,88045755960770,Paolo Maldini,0-4-0-4-6-8-12-0-0-0,0-0-0-4-6-8-13-0-0-0,109.35,109.48
+EB,Hansi Flick,Possession Game,XI-A,RCB,88045755964133,Fabio Cannavaro (Italy),0-0-0-5-7-8-12-0-0-0,0-0-0-2-7-8-13-0-0-0,108.39,108.46
+EB,Hansi Flick,Possession Game,XI-A,RB,88046292831707,Albert Ferrer,0-2-0-8-8-10-12-0-0-0,0-4-4-5-11-11-8-0-0-0,104.87,105.55
+EB,Hansi Flick,Possession Game,XI-A,DMF,88044145348029,Patrick Vieira,0-4-0-4-8-4-16-0-0-0,0-8-4-4-8-4-13-0-0-0,105.88,106.54
+EB,Hansi Flick,Possession Game,XI-A,LCMF,88046292698013,Clarence Seedorf,0-7-4-8-12-0-10-0-0-0,1-12-8-4-9-0-8-0-0-0,105.62,106.71
+EB,Hansi Flick,Possession Game,XI-A,RCMF,88039581948642,Claude Makelele,0-4-0-4-7-7-15-0-0-0,1-9-8-4-8-7-7-0-0-0,100.99,104.48
+EB,Hansi Flick,Possession Game,XI-A,LWF,88045755863174,Eden Hazard,2-8-8-12-8-0-0-0-0-0,4-4-12-10-8-0-0-0-0-0,109.08,109.08
+EB,Hansi Flick,Possession Game,XI-A,CF,88039045074413,Karl-Heinz Rummenigge,8-0-5-15-4-4-0-0-0-0,10-0-4-12-8-4-0-0-0-0,108.22,108.55
+EB,Hansi Flick,Possession Game,XI-A,RWF,89136409091415,Lionel Messi,3-8-13-9-6-0-0-0-0-0,4-4-12-11-8-1-0-0-0-0,109.19,109.55
+EB,Hansi Flick,Quick Counter,XI-B,GK,88046292835047,Peter Schmeichel,0-2-0-0-0-0-0-8-12-10,0-1-0-0-0-4-0-12-8-9,107.65,108.42
+EB,Hansi Flick,Quick Counter,XI-B,LB,88046292699239,Alessandro Costacurta,0-3-0-6-11-6-12-0-0-0,0-4-0-4-12-6-12-0-0-0,103.6,103.71
+EB,Hansi Flick,Quick Counter,XI-B,LCB,88045755960770,Paolo Maldini,0-4-0-4-6-8-12-0-0-0,0-0-0-4-6-8-13-0-0-0,109.35,109.48
+EB,Hansi Flick,Quick Counter,XI-B,RCB,88045755964133,Fabio Cannavaro (Italy),0-0-0-5-7-8-12-0-0-0,0-0-0-2-7-8-13-0-0-0,108.39,108.46
+EB,Hansi Flick,Quick Counter,XI-B,RB,88046292831707,Albert Ferrer,0-2-0-8-8-10-12-0-0-0,0-4-4-5-11-11-8-0-0-0,104.87,105.55
+EB,Hansi Flick,Quick Counter,XI-B,DMF,88044145348029,Patrick Vieira,0-4-0-4-8-4-16-0-0-0,0-8-4-4-8-4-13-0-0-0,105.88,106.54
+EB,Hansi Flick,Quick Counter,XI-B,LCMF,88046292698013,Clarence Seedorf,0-7-4-8-12-0-10-0-0-0,1-12-8-4-9-0-8-0-0-0,105.62,106.71
+EB,Hansi Flick,Quick Counter,XI-B,RCMF,88039581948642,Claude Makelele,0-4-0-4-7-7-15-0-0-0,1-9-8-4-8-7-7-0-0-0,100.99,104.48
+EB,Hansi Flick,Quick Counter,XI-B,LWF,88045755863174,Eden Hazard,2-8-8-12-8-0-0-0-0-0,4-4-12-10-8-0-0-0-0-0,109.08,109.08
+EB,Hansi Flick,Quick Counter,XI-B,CF,88039045074413,Karl-Heinz Rummenigge,8-0-5-15-4-4-0-0-0-0,10-0-4-12-8-4-0-0-0-0,108.22,108.55
+EB,Hansi Flick,Quick Counter,XI-B,RWF,89136409091415,Lionel Messi,3-8-13-9-6-0-0-0-0-0,4-4-12-11-8-1-0-0-0-0,109.19,109.55
+EB,Hansi Flick,Possession Game,BENCH,GK,88040387118039,Gianluigi Buffon,0-0-0-0-0-0-0-7-12-12,0-0-0-0-0-4-0-12-8-10,107.16,107.81
+EB,Hansi Flick,Possession Game,BENCH,LB,89138288138433,Philipp Lahm,0-5-4-8-10-8-8-0-0-0,0-4-4-6-12-8-8-0-0-0,107.22,107.36
+EB,Hansi Flick,Possession Game,BENCH,LCB,89138288270047,Marcel Desailly,0-0-0-4-4-8-14-0-0-0,0-0-0-3-5-9-13-0-0-0,107.92,107.64
+EB,Hansi Flick,Possession Game,BENCH,RCB,88040387251641,Carles Puyol,0-0-0-3-11-8-12-0-0-0,0-0-0-3-11-9-11-0-0-0,106.22,106.02
+EB,Hansi Flick,Possession Game,BENCH,RB,88044145351392,Lilian Thuram,0-4-0-8-7-7-13-0-0-0,0-4-4-7-12-7-8-0-0-0,106.11,107.31
+EB,Hansi Flick,Possession Game,BENCH,DMF,88045755829779,Daniele De Rossi,0-4-0-4-8-8-15-0-0-0,0-7-4-4-8-7-13-0-0-0,105.86,106.39
+EB,Hansi Flick,Possession Game,BENCH,LCMF,88039581811611,Edgar Davids,0-5-2-4-6-6-16-0-0-0,0-8-4-4-8-6-13-0-0-0,101.69,103.42
+EB,Hansi Flick,Possession Game,BENCH,RCMF,88044413653830,Bastian Schweinsteiger,0-5-4-8-10-0-12-0-0-0,0-12-8-5-8-0-7-0-0-0,103.97,105.5
+EB,Hansi Flick,Possession Game,BENCH,LWF,88046292831669,Luis Figo,5-8-8-12-8-0-0-0-0-0,5-3-12-11-8-0-0-0-0-0,108.34,108.71
+EB,Hansi Flick,Possession Game,BENCH,CF,88046292831745,Didier Drogba,8-0-5-12-8-8-0-0-0-0,10-0-6-12-8-4-0-0-0-0,107.63,107.78
+EB,Hansi Flick,Possession Game,BENCH,RWF,88047366601026,Lamine Yamal Barcelona,2-4-12-13-6-0-0-0-0-0,4-4-12-11-8-1-0-0-0-0,108.02,108.35
+EB,Hansi Flick,Possession Game,BENCH,LCB,88045755960808,Frank Rijkaard,0-3-0-7-9-8-12-0-0-0,0-0-0-7-10-8-12-0-0-0,108.48,108.35
+EB,Arsène Wenger,Possession Game,XI-A,GK,88046292835047,Peter Schmeichel,0-2-0-0-0-0-0-8-12-10,0-1-0-0-0-4-0-12-8-9,107.73,108.5
+EB,Arsène Wenger,Possession Game,XI-A,LB,88046292699239,Alessandro Costacurta,0-3-0-6-11-6-12-0-0-0,0-4-0-4-12-6-12-0-0-0,103.6,103.71
+EB,Arsène Wenger,Possession Game,XI-A,LCB,88045755960770,Paolo Maldini,0-4-0-4-6-8-12-0-0-0,0-0-0-4-6-8-13-0-0-0,109.38,109.5
+EB,Arsène Wenger,Possession Game,XI-A,RCB,88045755964133,Fabio Cannavaro (Italy),0-0-0-5-7-8-12-0-0-0,0-0-0-2-7-8-13-0-0-0,108.42,108.48
+EB,Arsène Wenger,Possession Game,XI-A,RB,88046292831707,Albert Ferrer,0-2-0-8-8-10-12-0-0-0,0-4-4-5-11-11-8-0-0-0,104.87,105.55
+EB,Arsène Wenger,Possession Game,XI-A,DMF,88044145348029,Patrick Vieira,0-4-0-4-8-4-16-0-0-0,0-8-4-4-8-4-13-0-0-0,105.95,106.61
+EB,Arsène Wenger,Possession Game,XI-A,LCMF,88044413653830,Bastian Schweinsteiger,0-5-4-8-10-0-12-0-0-0,0-12-8-5-8-0-7-0-0-0,104.08,105.61
+EB,Arsène Wenger,Possession Game,XI-A,RCMF,88039581948642,Claude Makelele,0-4-0-4-7-7-15-0-0-0,1-9-8-4-8-7-7-0-0-0,101.1,104.59
+EB,Arsène Wenger,Possession Game,XI-A,AMF,89138288136169,Andres Iniesta,4-5-8-12-8-0-4-0-0-0,4-8-11-8-8-0-1-0-0-0,107.51,108.37
+EB,Arsène Wenger,Possession Game,XI-A,LCF,89138556575063,Lionel Messi (Argentina),4-7-8-8-11-3-0-0-0-0,8-0-4-10-12-4-0-0-0-0,104.46,106.02
+EB,Arsène Wenger,Possession Game,XI-A,RCF,88039045074413,Karl-Heinz Rummenigge,8-0-5-15-4-4-0-0-0-0,10-0-4-12-8-4-0-0-0-0,107.81,108.14
+EB,Arsène Wenger,Quick Counter,XI-B,GK,88046292835047,Peter Schmeichel,0-2-0-0-0-0-0-8-12-10,0-1-0-0-0-4-0-12-8-9,107.7,108.5
+EB,Arsène Wenger,Quick Counter,XI-B,LB,88046292699239,Alessandro Costacurta,0-3-0-6-11-6-12-0-0-0,0-4-0-4-12-6-12-0-0-0,103.39,103.71
+EB,Arsène Wenger,Quick Counter,XI-B,LCB,88045755960770,Paolo Maldini,0-4-0-4-6-8-12-0-0-0,0-0-0-4-6-8-13-0-0-0,109.24,109.37
+EB,Arsène Wenger,Quick Counter,XI-B,RCB,88045755964133,Fabio Cannavaro (Italy),0-0-0-5-7-8-12-0-0-0,0-0-0-2-7-8-13-0-0-0,108.4,108.47
+EB,Arsène Wenger,Quick Counter,XI-B,RB,88046292831707,Albert Ferrer,0-2-0-8-8-10-12-0-0-0,0-4-4-5-11-11-8-0-0-0,104.87,105.37
+EB,Arsène Wenger,Quick Counter,XI-B,DMF,88044145348029,Patrick Vieira,0-4-0-4-8-4-16-0-0-0,0-8-4-4-8-4-13-0-0-0,105.95,106.61
+EB,Arsène Wenger,Quick Counter,XI-B,LCMF,88044413653830,Bastian Schweinsteiger,0-5-4-8-10-0-12-0-0-0,0-12-8-5-8-0-7-0-0-0,104.0,105.27
+EB,Arsène Wenger,Quick Counter,XI-B,RCMF,88039581948642,Claude Makelele,0-4-0-4-7-7-15-0-0-0,1-9-8-4-8-7-7-0-0-0,101.1,104.58
+EB,Arsène Wenger,Quick Counter,XI-B,AMF,89138288136169,Andres Iniesta,4-5-8-12-8-0-4-0-0-0,4-8-11-8-8-0-1-0-0-0,107.34,108.2
+EB,Arsène Wenger,Quick Counter,XI-B,LCF,89138556575063,Lionel Messi (Argentina),4-7-8-8-11-3-0-0-0-0,8-0-4-10-12-4-0-0-0-0,104.43,106.02
+EB,Arsène Wenger,Quick Counter,XI-B,RCF,88039045074413,Karl-Heinz Rummenigge,8-0-5-15-4-4-0-0-0-0,10-0-4-12-8-4-0-0-0-0,107.81,108.03
+EB,Arsène Wenger,Possession Game,BENCH,GK,88040387118039,Gianluigi Buffon,0-0-0-0-0-0-0-7-12-12,0-0-0-0-0-4-0-12-8-10,107.24,107.89
+EB,Arsène Wenger,Possession Game,BENCH,LB,89138288138433,Philipp Lahm,0-5-4-8-10-8-8-0-0-0,0-4-4-6-12-8-8-0-0-0,107.22,107.36
+EB,Arsène Wenger,Possession Game,BENCH,LCB,89138288270047,Marcel Desailly,0-0-0-4-4-8-14-0-0-0,0-0-0-3-5-9-13-0-0-0,107.95,107.66
+EB,Arsène Wenger,Possession Game,BENCH,RCB,88040387251641,Carles Puyol,0-0-0-3-11-8-12-0-0-0,0-0-0-3-11-9-11-0-0-0,106.25,106.05
+EB,Arsène Wenger,Possession Game,BENCH,RB,88044145351392,Lilian Thuram,0-4-0-8-7-7-13-0-0-0,0-4-4-7-12-7-8-0-0-0,106.11,107.31
+EB,Arsène Wenger,Possession Game,BENCH,DMF,88045755829779,Daniele De Rossi,0-4-0-4-8-8-15-0-0-0,0-7-4-4-8-7-13-0-0-0,105.93,106.46
+EB,Arsène Wenger,Possession Game,BENCH,LCMF,88039581811611,Edgar Davids,0-5-2-4-6-6-16-0-0-0,0-8-4-4-8-6-13-0-0-0,101.8,103.53
+EB,Arsène Wenger,Possession Game,BENCH,RCMF,88046292698013,Clarence Seedorf,0-7-4-8-12-0-10-0-0-0,1-12-8-4-9-0-8-0-0-0,105.73,106.82
+EB,Arsène Wenger,Possession Game,BENCH,AMF,88046292831706,Dennis Bergkamp,4-8-11-13-3-0-0-0-0-0,4-8-8-14-6-0-0-0-0-0,106.54,106.69
+EB,Arsène Wenger,Possession Game,BENCH,LCF,88046292831745,Didier Drogba,8-0-5-12-8-8-0-0-0-0,10-0-6-12-8-4-0-0-0-0,107.22,107.37
+EB,Arsène Wenger,Possession Game,BENCH,RCF,89136140651034,Zlatan Ibrahimović,8-0-3-12-9-8-0-0-0-0,8-0-6-12-10-4-0-0-0-0,109.76,109.85
+EB,Arsène Wenger,Possession Game,BENCH,LCB,88045755960808,Frank Rijkaard,0-3-0-7-9-8-12-0-0-0,0-0-0-7-10-8-12-0-0-0,108.51,108.38
+EB,Mikel Arteta,Overload,XI-A,GK,88046292835047,Peter Schmeichel,0-2-0-0-0-0-0-8-12-10,0-1-0-0-0-4-0-12-8-9,107.65,108.42
+EB,Mikel Arteta,Overload,XI-A,LB,89138288138433,Philipp Lahm,0-5-4-8-10-8-8-0-0-0,0-4-4-6-12-8-8-0-0-0,107.26,107.39
+EB,Mikel Arteta,Overload,XI-A,LCB,88045755960770,Paolo Maldini,0-4-0-4-6-8-12-0-0-0,0-0-0-4-6-8-13-0-0-0,109.34,109.46
+EB,Mikel Arteta,Overload,XI-A,RCB,88045755964133,Fabio Cannavaro (Italy),0-0-0-5-7-8-12-0-0-0,0-0-0-2-7-8-13-0-0-0,108.38,108.44
+EB,Mikel Arteta,Overload,XI-A,RB,88046292831707,Albert Ferrer,0-2-0-8-8-10-12-0-0-0,0-4-4-5-11-11-8-0-0-0,104.91,105.59
+EB,Mikel Arteta,Overload,XI-A,DMF,88044145348029,Patrick Vieira,0-4-0-4-8-4-16-0-0-0,0-8-4-4-8-4-13-0-0-0,105.88,106.54
+EB,Mikel Arteta,Overload,XI-A,CMF,88039581948642,Claude Makelele,0-4-0-4-7-7-15-0-0-0,1-9-8-4-8-7-7-0-0-0,101.02,104.51
+EB,Mikel Arteta,Overload,XI-A,AMF,88046292831706,Dennis Bergkamp,4-8-11-13-3-0-0-0-0-0,4-8-8-14-6-0-0-0-0-0,106.56,106.71
+EB,Mikel Arteta,Overload,XI-A,LWF,88041460993477,Pavel Nedved,4-8-12-10-5-0-0-0-0-0,4-3-12-11-8-0-0-0-0-0,105.93,106.28
+EB,Mikel Arteta,Overload,XI-A,CF,89138556575063,Lionel Messi (Argentina),4-7-8-8-11-3-0-0-0-0,8-0-4-10-12-4-0-0-0-0,104.58,106.13
+EB,Mikel Arteta,Overload,XI-A,RWF,88046292831669,Luis Figo,5-8-8-12-8-0-0-0-0-0,5-3-12-11-8-0-0-0-0-0,108.34,108.71
+EB,Mikel Arteta,Long Ball Counter,XI-B,GK,88046292835047,Peter Schmeichel,0-2-0-0-0-0-0-8-12-10,0-1-0-0-0-4-0-12-8-9,107.65,108.42
+EB,Mikel Arteta,Long Ball Counter,XI-B,LB,89138288138433,Philipp Lahm,0-5-4-8-10-8-8-0-0-0,0-4-4-6-12-8-8-0-0-0,107.26,107.39
+EB,Mikel Arteta,Long Ball Counter,XI-B,LCB,88045755960770,Paolo Maldini,0-4-0-4-6-8-12-0-0-0,0-0-0-4-6-8-13-0-0-0,109.34,109.46
+EB,Mikel Arteta,Long Ball Counter,XI-B,RCB,88045755964133,Fabio Cannavaro (Italy),0-0-0-5-7-8-12-0-0-0,0-0-0-2-7-8-13-0-0-0,108.38,108.44
+EB,Mikel Arteta,Long Ball Counter,XI-B,RB,88046292831707,Albert Ferrer,0-2-0-8-8-10-12-0-0-0,0-4-4-5-11-11-8-0-0-0,104.91,105.59
+EB,Mikel Arteta,Long Ball Counter,XI-B,DMF,88044145348029,Patrick Vieira,0-4-0-4-8-4-16-0-0-0,0-8-4-4-8-4-13-0-0-0,105.88,106.54
+EB,Mikel Arteta,Long Ball Counter,XI-B,CMF,88039581948642,Claude Makelele,0-4-0-4-7-7-15-0-0-0,1-9-8-4-8-7-7-0-0-0,101.02,104.51
+EB,Mikel Arteta,Long Ball Counter,XI-B,AMF,88046292831706,Dennis Bergkamp,4-8-11-13-3-0-0-0-0-0,4-8-8-14-6-0-0-0-0-0,106.56,106.71
+EB,Mikel Arteta,Long Ball Counter,XI-B,LWF,88041460993477,Pavel Nedved,4-8-12-10-5-0-0-0-0-0,4-3-12-11-8-0-0-0-0-0,105.93,106.28
+EB,Mikel Arteta,Long Ball Counter,XI-B,CF,89138556575063,Lionel Messi (Argentina),4-7-8-8-11-3-0-0-0-0,8-0-4-10-12-4-0-0-0-0,104.58,106.13
+EB,Mikel Arteta,Long Ball Counter,XI-B,RWF,88046292831669,Luis Figo,5-8-8-12-8-0-0-0-0-0,5-3-12-11-8-0-0-0-0-0,108.34,108.71
+EB,Mikel Arteta,Overload,BENCH,GK,88040387118039,Gianluigi Buffon,0-0-0-0-0-0-0-7-12-12,0-0-0-0-0-4-0-12-8-10,107.16,107.81
+EB,Mikel Arteta,Overload,BENCH,LB,88046292699239,Alessandro Costacurta,0-3-0-6-11-6-12-0-0-0,0-4-0-4-12-6-12-0-0-0,103.64,103.75
+EB,Mikel Arteta,Overload,BENCH,LCB,89138288270047,Marcel Desailly,0-0-0-4-4-8-14-0-0-0,0-0-0-3-5-9-13-0-0-0,107.91,107.62
+EB,Mikel Arteta,Overload,BENCH,RCB,88040387251641,Carles Puyol,0-0-0-3-11-8-12-0-0-0,0-0-0-3-11-9-11-0-0-0,106.21,106.0
+EB,Mikel Arteta,Overload,BENCH,RB,88044145351392,Lilian Thuram,0-4-0-8-7-7-13-0-0-0,0-4-4-7-12-7-8-0-0-0,106.15,107.34
+EB,Mikel Arteta,Overload,BENCH,DMF,88045755829779,Daniele De Rossi,0-4-0-4-8-8-15-0-0-0,0-7-4-4-8-7-13-0-0-0,105.86,106.39
+EB,Mikel Arteta,Overload,BENCH,CMF,88039581811611,Edgar Davids,0-5-2-4-6-6-16-0-0-0,0-8-4-4-8-6-13-0-0-0,101.71,103.45
+EB,Mikel Arteta,Overload,BENCH,AMF,89138288136169,Andres Iniesta,4-5-8-12-8-0-4-0-0-0,4-8-11-8-8-0-1-0-0-0,107.53,108.4
+EB,Mikel Arteta,Overload,BENCH,LWF,88045755863174,Eden Hazard,2-8-8-12-8-0-0-0-0-0,4-4-12-10-8-0-0-0-0-0,109.08,109.08
+EB,Mikel Arteta,Overload,BENCH,CF,88046292831745,Didier Drogba,8-0-5-12-8-8-0-0-0-0,10-0-6-12-8-4-0-0-0-0,107.33,107.48
+EB,Mikel Arteta,Overload,BENCH,RWF,88047366601026,Lamine Yamal Barcelona,2-4-12-13-6-0-0-0-0-0,4-4-12-11-8-1-0-0-0-0,108.02,108.35
+EB,Mikel Arteta,Overload,BENCH,LCB,88045755960808,Frank Rijkaard,0-3-0-7-9-8-12-0-0-0,0-0-0-7-10-8-12-0-0-0,108.47,108.33
+EB,Jürgen Klopp,Quick Counter,XI-A,GK,88046292835047,Peter Schmeichel,0-2-0-0-0-0-0-8-12-10,0-1-0-0-0-4-0-12-8-9,107.66,108.43
+EB,Jürgen Klopp,Quick Counter,XI-A,LB,89138288138433,Philipp Lahm,0-5-4-8-10-8-8-0-0-0,0-4-4-6-12-8-8-0-0-0,107.48,107.61
+EB,Jürgen Klopp,Quick Counter,XI-A,LCB,88045755960770,Paolo Maldini,0-4-0-4-6-8-12-0-0-0,0-0-0-4-6-8-13-0-0-0,109.67,109.79
+EB,Jürgen Klopp,Quick Counter,XI-A,RCB,88045755964133,Fabio Cannavaro (Italy),0-0-0-5-7-8-12-0-0-0,0-0-0-2-7-8-13-0-0-0,108.7,108.77
+EB,Jürgen Klopp,Quick Counter,XI-A,RB,88046292831707,Albert Ferrer,0-2-0-8-8-10-12-0-0-0,0-4-4-5-11-11-8-0-0-0,105.13,105.81
+EB,Jürgen Klopp,Quick Counter,XI-A,DMF,88045755829779,Daniele De Rossi,0-4-0-4-8-8-15-0-0-0,0-7-4-4-8-7-13-0-0-0,106.17,106.71
+EB,Jürgen Klopp,Quick Counter,XI-A,LCMF,88039581948642,Claude Makelele,0-4-0-4-7-7-15-0-0-0,1-9-8-4-8-7-7-0-0-0,101.1,104.6
+EB,Jürgen Klopp,Quick Counter,XI-A,RCMF,88039581945277,Patrick Vieira Arsenal,0-4-2-4-8-5-16-0-0-0,0-8-7-4-8-5-12-0-0-0,100.83,103.37
+EB,Jürgen Klopp,Quick Counter,XI-A,LWF,88041460993477,Pavel Nedved,4-8-12-10-5-0-0-0-0-0,4-3-12-11-8-0-0-0-0-0,105.67,106.02
+EB,Jürgen Klopp,Quick Counter,XI-A,CF,88039045074413,Karl-Heinz Rummenigge,8-0-5-15-4-4-0-0-0-0,10-0-4-12-8-4-0-0-0-0,107.69,108.02
+EB,Jürgen Klopp,Quick Counter,XI-A,RWF,88047366601026,Lamine Yamal Barcelona,2-4-12-13-6-0-0-0-0-0,4-4-12-11-8-1-0-0-0-0,107.76,108.09
+EB,Jürgen Klopp,Overload,XI-B,GK,88046292835047,Peter Schmeichel,0-2-0-0-0-0-0-8-12-10,0-1-0-0-0-4-0-12-8-9,106.66,107.1
+EB,Jürgen Klopp,Overload,XI-B,LB,89138288138433,Philipp Lahm,0-5-4-8-10-8-8-0-0-0,0-4-4-6-12-8-8-0-0-0,106.24,106.38
+EB,Jürgen Klopp,Overload,XI-B,LCB,88045755960770,Paolo Maldini,0-4-0-4-6-8-12-0-0-0,0-0-0-4-6-8-13-0-0-0,108.53,108.66
+EB,Jürgen Klopp,Overload,XI-B,RCB,88045755964133,Fabio Cannavaro (Italy),0-0-0-5-7-8-12-0-0-0,0-0-0-2-7-8-13-0-0-0,107.45,107.52
+EB,Jürgen Klopp,Overload,XI-B,RB,88046292831707,Albert Ferrer,0-2-0-8-8-10-12-0-0-0,0-4-4-5-11-11-8-0-0-0,104.09,104.73
+EB,Jürgen Klopp,Overload,XI-B,DMF,88045755829779,Daniele De Rossi,0-4-0-4-8-8-15-0-0-0,0-7-4-4-8-7-13-0-0-0,105.08,105.6
+EB,Jürgen Klopp,Overload,XI-B,LCMF,88039581948642,Claude Makelele,0-4-0-4-7-7-15-0-0-0,1-9-8-4-8-7-7-0-0-0,100.21,103.19
+EB,Jürgen Klopp,Overload,XI-B,RCMF,88039581945277,Patrick Vieira Arsenal,0-4-2-4-8-5-16-0-0-0,0-8-7-4-8-5-12-0-0-0,100.19,102.32
+EB,Jürgen Klopp,Overload,XI-B,LWF,88041460993477,Pavel Nedved,4-8-12-10-5-0-0-0-0-0,4-3-12-11-8-0-0-0-0-0,104.33,104.85
+EB,Jürgen Klopp,Overload,XI-B,CF,88039045074413,Karl-Heinz Rummenigge,8-0-5-15-4-4-0-0-0-0,10-0-4-12-8-4-0-0-0-0,106.45,106.78
+EB,Jürgen Klopp,Overload,XI-B,RWF,88047366601026,Lamine Yamal Barcelona,2-4-12-13-6-0-0-0-0-0,4-4-12-11-8-1-0-0-0-0,106.57,106.91
+EB,Jürgen Klopp,Quick Counter,BENCH,GK,88040387118039,Gianluigi Buffon,0-0-0-0-0-0-0-7-12-12,0-0-0-0-0-4-0-12-8-10,107.17,107.83
+EB,Jürgen Klopp,Quick Counter,BENCH,LB,88046292699239,Alessandro Costacurta,0-3-0-6-11-6-12-0-0-0,0-4-0-4-12-6-12-0-0-0,103.86,103.97
+EB,Jürgen Klopp,Quick Counter,BENCH,LCB,89138288270047,Marcel Desailly,0-0-0-4-4-8-14-0-0-0,0-0-0-3-5-9-13-0-0-0,108.24,107.95
+EB,Jürgen Klopp,Quick Counter,BENCH,RCB,88040387251641,Carles Puyol,0-0-0-3-11-8-12-0-0-0,0-0-0-3-11-9-11-0-0-0,106.54,106.33
+EB,Jürgen Klopp,Quick Counter,BENCH,RB,88044145351392,Lilian Thuram,0-4-0-8-7-7-13-0-0-0,0-4-4-7-12-7-8-0-0-0,106.37,107.56
+EB,Jürgen Klopp,Quick Counter,BENCH,DMF,88039581811611,Edgar Davids,0-5-2-4-6-6-16-0-0-0,0-8-4-4-8-6-13-0-0-0,105.03,105.45
+EB,Jürgen Klopp,Quick Counter,BENCH,LCMF,88044413653830,Bastian Schweinsteiger,0-5-4-8-10-0-12-0-0-0,0-12-8-5-8-0-7-0-0-0,104.08,105.61
+EB,Jürgen Klopp,Quick Counter,BENCH,RCMF,88046292698013,Clarence Seedorf,0-7-4-8-12-0-10-0-0-0,1-12-8-4-9-0-8-0-0-0,105.73,106.82
+EB,Jürgen Klopp,Quick Counter,BENCH,LWF,88045755863174,Eden Hazard,2-8-8-12-8-0-0-0-0-0,4-4-12-10-8-0-0-0-0-0,108.83,108.83
+EB,Jürgen Klopp,Quick Counter,BENCH,CF,88046292831745,Didier Drogba,8-0-5-12-8-8-0-0-0-0,10-0-6-12-8-4-0-0-0-0,107.1,107.25
+EB,Jürgen Klopp,Quick Counter,BENCH,RWF,88046292831669,Luis Figo,5-8-8-12-8-0-0-0-0-0,5-3-12-11-8-0-0-0-0-0,108.08,108.45
+EB,Jürgen Klopp,Quick Counter,BENCH,LCB,88045755960808,Frank Rijkaard,0-3-0-7-9-8-12-0-0-0,0-0-0-7-10-8-12-0-0-0,108.8,108.66
+EB,Cristian Chivu,Out Wide,XI-A,GK,88046292835047,Peter Schmeichel,0-2-0-0-0-0-0-8-12-10,0-1-0-0-0-4-0-12-8-9,107.72,108.49
+EB,Cristian Chivu,Out Wide,XI-A,LB,89138288138433,Philipp Lahm,0-5-4-8-10-8-8-0-0-0,0-4-4-6-12-8-8-0-0-0,107.34,107.48
+EB,Cristian Chivu,Out Wide,XI-A,LCB,88045755960770,Paolo Maldini,0-4-0-4-6-8-12-0-0-0,0-0-0-4-6-8-13-0-0-0,109.42,109.54
+EB,Cristian Chivu,Out Wide,XI-A,RCB,88045755964133,Fabio Cannavaro (Italy),0-0-0-5-7-8-12-0-0-0,0-0-0-2-7-8-13-0-0-0,108.46,108.53
+EB,Cristian Chivu,Out Wide,XI-A,RB,88046292831707,Albert Ferrer,0-2-0-8-8-10-12-0-0-0,0-4-4-5-11-11-8-0-0-0,104.99,105.68
+EB,Cristian Chivu,Out Wide,XI-A,DMF,88044145348029,Patrick Vieira,0-4-0-4-8-4-16-0-0-0,0-8-4-4-8-4-13-0-0-0,106.03,106.68
+EB,Cristian Chivu,Out Wide,XI-A,CMF,88046292698013,Clarence Seedorf,0-7-4-8-12-0-10-0-0-0,1-12-8-4-9-0-8-0-0-0,105.82,106.9
+EB,Cristian Chivu,Out Wide,XI-A,LMF,88041460993477,Pavel Nedved,4-8-12-10-5-0-0-0-0-0,4-3-12-11-8-0-0-0-0-0,106.69,106.12
+EB,Cristian Chivu,Out Wide,XI-A,RMF,88036360719793,David Beckham,0-11-7-8-9-0-4-0-0-0,4-8-8-8-11-0-1-0-0-0,106.2,106.5
+EB,Cristian Chivu,Out Wide,XI-A,LCF,89138556575063,Lionel Messi (Argentina),4-7-8-8-11-3-0-0-0-0,8-0-4-10-12-4-0-0-0-0,104.35,105.91
+EB,Cristian Chivu,Out Wide,XI-A,RCF,88046292831745,Didier Drogba,8-0-5-12-8-8-0-0-0-0,10-0-6-12-8-4-0-0-0-0,107.11,107.26
+EB,Cristian Chivu,Long Ball,XI-B,GK,88046292835047,Peter Schmeichel,0-2-0-0-0-0-0-8-12-10,0-1-0-0-0-4-0-12-8-9,107.72,108.49
+EB,Cristian Chivu,Long Ball,XI-B,LB,89138288138433,Philipp Lahm,0-5-4-8-10-8-8-0-0-0,0-4-4-6-12-8-8-0-0-0,107.34,107.48
+EB,Cristian Chivu,Long Ball,XI-B,LCB,88045755960770,Paolo Maldini,0-4-0-4-6-8-12-0-0-0,0-0-0-4-6-8-13-0-0-0,109.42,109.54
+EB,Cristian Chivu,Long Ball,XI-B,RCB,88045755964133,Fabio Cannavaro (Italy),0-0-0-5-7-8-12-0-0-0,0-0-0-2-7-8-13-0-0-0,108.46,108.53
+EB,Cristian Chivu,Long Ball,XI-B,RB,88046292831707,Albert Ferrer,0-2-0-8-8-10-12-0-0-0,0-4-4-5-11-11-8-0-0-0,104.99,105.68
+EB,Cristian Chivu,Long Ball,XI-B,DMF,88044145348029,Patrick Vieira,0-4-0-4-8-4-16-0-0-0,0-8-4-4-8-4-13-0-0-0,106.03,106.68
+EB,Cristian Chivu,Long Ball,XI-B,CMF,88046292698013,Clarence Seedorf,0-7-4-8-12-0-10-0-0-0,1-12-8-4-9-0-8-0-0-0,105.82,106.9
+EB,Cristian Chivu,Long Ball,XI-B,LMF,88041460993477,Pavel Nedved,4-8-12-10-5-0-0-0-0-0,4-3-12-11-8-0-0-0-0-0,106.69,106.12
+EB,Cristian Chivu,Long Ball,XI-B,RMF,88036360719793,David Beckham,0-11-7-8-9-0-4-0-0-0,4-8-8-8-11-0-1-0-0-0,106.2,106.5
+EB,Cristian Chivu,Long Ball,XI-B,LCF,89138556575063,Lionel Messi (Argentina),4-7-8-8-11-3-0-0-0-0,8-0-4-10-12-4-0-0-0-0,104.35,105.91
+EB,Cristian Chivu,Long Ball,XI-B,RCF,88046292831745,Didier Drogba,8-0-5-12-8-8-0-0-0-0,10-0-6-12-8-4-0-0-0-0,107.11,107.26
+EB,Cristian Chivu,Out Wide,BENCH,GK,88040387118039,Gianluigi Buffon,0-0-0-0-0-0-0-7-12-12,0-0-0-0-0-4-0-12-8-10,107.23,107.88
+EB,Cristian Chivu,Out Wide,BENCH,LB,88046292699239,Alessandro Costacurta,0-3-0-6-11-6-12-0-0-0,0-4-0-4-12-6-12-0-0-0,103.72,103.83
+EB,Cristian Chivu,Out Wide,BENCH,LCB,89138288270047,Marcel Desailly,0-0-0-4-4-8-14-0-0-0,0-0-0-3-5-9-13-0-0-0,107.99,107.7
+EB,Cristian Chivu,Out Wide,BENCH,RCB,88040387251641,Carles Puyol,0-0-0-3-11-8-12-0-0-0,0-0-0-3-11-9-11-0-0-0,106.29,106.09
+EB,Cristian Chivu,Out Wide,BENCH,RB,88044145351392,Lilian Thuram,0-4-0-8-7-7-13-0-0-0,0-4-4-7-12-7-8-0-0-0,106.23,107.43
+EB,Cristian Chivu,Out Wide,BENCH,DMF,88039581948642,Claude Makelele,0-4-0-4-7-7-15-0-0-0,1-9-8-4-8-7-7-0-0-0,106.04,105.97
+EB,Cristian Chivu,Out Wide,BENCH,CMF,88039581811611,Edgar Davids,0-5-2-4-6-6-16-0-0-0,0-8-4-4-8-6-13-0-0-0,101.88,103.62
+EB,Cristian Chivu,Out Wide,BENCH,LMF,89138556700485,Jude Bellingham,4-5-8-12-8-0-4-0-0-0,4-8-8-13-5-0-0-0-0-0,107.67,107.78
+EB,Cristian Chivu,Out Wide,BENCH,RMF,88039581945332,Bryan Robson,0-9-4-7-12-0-9-0-0-0,0-12-8-6-8-0-8-0-0-0,104.16,104.91
+EB,Cristian Chivu,Out Wide,BENCH,LCF,89136140651034,Zlatan Ibrahimović,8-0-3-12-9-8-0-0-0-0,8-0-6-12-10-4-0-0-0-0,109.65,109.74
+EB,Cristian Chivu,Out Wide,BENCH,RCF,88045487427597,Diego Costa,7-0-4-12-8-8-0-0-0-0,8-0-4-11-9-7-0-0-0-0,107.92,107.93
+EB,Cristian Chivu,Out Wide,BENCH,DMF,88045755829779,Daniele De Rossi,0-4-0-4-8-8-15-0-0-0,0-7-4-4-8-7-13-0-0-0,106.0,106.54
+EB,José Mourinho,Long Ball Counter,XI-A,GK,88046292835047,Peter Schmeichel,0-2-0-0-0-0-0-8-12-10,0-1-0-0-0-4-0-12-8-9,107.65,108.42
+EB,José Mourinho,Long Ball Counter,XI-A,LB,89138288138433,Philipp Lahm,0-5-4-8-10-8-8-0-0-0,0-4-4-6-12-8-8-0-0-0,107.2,107.33
+EB,José Mourinho,Long Ball Counter,XI-A,LCB,88045755960770,Paolo Maldini,0-4-0-4-6-8-12-0-0-0,0-0-0-4-6-8-13-0-0-0,109.42,109.54
+EB,José Mourinho,Long Ball Counter,XI-A,RCB,88045755964133,Fabio Cannavaro (Italy),0-0-0-5-7-8-12-0-0-0,0-0-0-2-7-8-13-0-0-0,108.46,108.53
+EB,José Mourinho,Long Ball Counter,XI-A,RB,88046292831707,Albert Ferrer,0-2-0-8-8-10-12-0-0-0,0-4-4-5-11-11-8-0-0-0,104.84,105.53
+EB,José Mourinho,Long Ball Counter,XI-A,DMF,88044145348029,Patrick Vieira,0-4-0-4-8-4-16-0-0-0,0-8-4-4-8-4-13-0-0-0,105.92,106.57
+EB,José Mourinho,Long Ball Counter,XI-A,CMF,88039581948642,Claude Makelele,0-4-0-4-7-7-15-0-0-0,1-9-8-4-8-7-7-0-0-0,100.93,104.42
+EB,José Mourinho,Long Ball Counter,XI-A,AMF,88045755960774,Tomas Rosicky,7-8-8-10-7-0-0-0-0-0,7-6-8-11-7-0-1-0-0-0,106.56,106.39
+EB,José Mourinho,Long Ball Counter,XI-A,LWF,88041460993477,Pavel Nedved,4-8-12-10-5-0-0-0-0-0,4-3-12-11-8-0-0-0-0-0,105.78,106.13
+EB,José Mourinho,Long Ball Counter,XI-A,CF,89138556575063,Lionel Messi (Argentina),4-7-8-8-11-3-0-0-0-0,8-0-4-10-12-4-0-0-0-0,104.67,106.23
+EB,José Mourinho,Long Ball Counter,XI-A,RWF,88046292831669,Luis Figo,5-8-8-12-8-0-0-0-0-0,5-3-12-11-8-0-0-0-0-0,108.19,108.56
+EB,José Mourinho,Quick Counter,XI-B,GK,88046292835047,Peter Schmeichel,0-2-0-0-0-0-0-8-12-10,0-1-0-0-0-4-0-12-8-9,106.65,107.09
+EB,José Mourinho,Quick Counter,XI-B,LB,89138288138433,Philipp Lahm,0-5-4-8-10-8-8-0-0-0,0-4-4-6-12-8-8-0-0-0,105.96,106.1
+EB,José Mourinho,Quick Counter,XI-B,LCB,88045755960770,Paolo Maldini,0-4-0-4-6-8-12-0-0-0,0-0-0-4-6-8-13-0-0-0,108.29,108.41
+EB,José Mourinho,Quick Counter,XI-B,RCB,88045755964133,Fabio Cannavaro (Italy),0-0-0-5-7-8-12-0-0-0,0-0-0-2-7-8-13-0-0-0,107.14,107.2
+EB,José Mourinho,Quick Counter,XI-B,RB,88046292831707,Albert Ferrer,0-2-0-8-8-10-12-0-0-0,0-4-4-5-11-11-8-0-0-0,103.8,104.39
+EB,José Mourinho,Quick Counter,XI-B,DMF,88044145348029,Patrick Vieira,0-4-0-4-8-4-16-0-0-0,0-8-4-4-8-4-13-0-0-0,105.11,105.43
+EB,José Mourinho,Quick Counter,XI-B,CMF,88039581948642,Claude Makelele,0-4-0-4-7-7-15-0-0-0,1-9-8-4-8-7-7-0-0-0,99.92,102.9
+EB,José Mourinho,Quick Counter,XI-B,AMF,88045755960774,Tomas Rosicky,7-8-8-10-7-0-0-0-0-0,7-6-8-11-7-0-1-0-0-0,105.22,104.87
+EB,José Mourinho,Quick Counter,XI-B,LWF,88041460993477,Pavel Nedved,4-8-12-10-5-0-0-0-0-0,4-3-12-11-8-0-0-0-0-0,104.44,104.96
+EB,José Mourinho,Quick Counter,XI-B,CF,89138556575063,Lionel Messi (Argentina),4-7-8-8-11-3-0-0-0-0,8-0-4-10-12-4-0-0-0-0,103.34,104.95
+EB,José Mourinho,Quick Counter,XI-B,RWF,88046292831669,Luis Figo,5-8-8-12-8-0-0-0-0-0,5-3-12-11-8-0-0-0-0-0,106.64,107.01
+EB,José Mourinho,Long Ball Counter,BENCH,GK,88040387118039,Gianluigi Buffon,0-0-0-0-0-0-0-7-12-12,0-0-0-0-0-4-0-12-8-10,107.16,107.81
+EB,José Mourinho,Long Ball Counter,BENCH,LB,88046292699239,Alessandro Costacurta,0-3-0-6-11-6-12-0-0-0,0-4-0-4-12-6-12-0-0-0,103.58,103.69
+EB,José Mourinho,Long Ball Counter,BENCH,LCB,89138288270047,Marcel Desailly,0-0-0-4-4-8-14-0-0-0,0-0-0-3-5-9-13-0-0-0,107.99,107.7
+EB,José Mourinho,Long Ball Counter,BENCH,RCB,88040387251641,Carles Puyol,0-0-0-3-11-8-12-0-0-0,0-0-0-3-11-9-11-0-0-0,106.29,106.09
+EB,José Mourinho,Long Ball Counter,BENCH,RB,88044145351392,Lilian Thuram,0-4-0-8-7-7-13-0-0-0,0-4-4-7-12-7-8-0-0-0,106.09,107.28
+EB,José Mourinho,Long Ball Counter,BENCH,DMF,88045755829779,Daniele De Rossi,0-4-0-4-8-8-15-0-0-0,0-7-4-4-8-7-13-0-0-0,105.89,106.43
+EB,José Mourinho,Long Ball Counter,BENCH,CMF,88039581811611,Edgar Davids,0-5-2-4-6-6-16-0-0-0,0-8-4-4-8-6-13-0-0-0,101.62,103.36
+EB,José Mourinho,Long Ball Counter,BENCH,AMF,88046292831706,Dennis Bergkamp,4-8-11-13-3-0-0-0-0-0,4-8-8-14-6-0-0-0-0-0,106.47,106.61
+EB,José Mourinho,Long Ball Counter,BENCH,LWF,88045755863174,Eden Hazard,2-8-8-12-8-0-0-0-0-0,4-4-12-10-8-0-0-0-0-0,108.94,108.94
+EB,José Mourinho,Long Ball Counter,BENCH,CF,88046292831745,Didier Drogba,8-0-5-12-8-8-0-0-0-0,10-0-6-12-8-4-0-0-0-0,107.43,107.58
+EB,José Mourinho,Long Ball Counter,BENCH,RWF,88047366601026,Lamine Yamal Barcelona,2-4-12-13-6-0-0-0-0-0,4-4-12-11-8-1-0-0-0-0,107.87,108.2
+EB,José Mourinho,Long Ball Counter,BENCH,LCB,88039581945329,Franco Baresi,0-0-0-3-11-10-10-0-0-0,0-0-0-3-11-11-9-0-0-0,107.06,106.91
+EB,Niko Kovač,Possession Game,XI-A,GK,88046292835047,Peter Schmeichel,0-2-0-0-0-0-0-8-12-10,0-1-0-0-0-4-0-12-8-9,107.66,108.43
+EB,Niko Kovač,Possession Game,XI-A,LB,89138288138433,Philipp Lahm,0-5-4-8-10-8-8-0-0-0,0-4-4-6-12-8-8-0-0-0,107.25,107.38
+EB,Niko Kovač,Possession Game,XI-A,LCB,88045755960770,Paolo Maldini,0-4-0-4-6-8-12-0-0-0,0-0-0-4-6-8-13-0-0-0,109.35,109.48
+EB,Niko Kovač,Possession Game,XI-A,RCB,88045755964133,Fabio Cannavaro (Italy),0-0-0-5-7-8-12-0-0-0,0-0-0-2-7-8-13-0-0-0,108.39,108.46
+EB,Niko Kovač,Possession Game,XI-A,RB,88046292831707,Albert Ferrer,0-2-0-8-8-10-12-0-0-0,0-4-4-5-11-11-8-0-0-0,104.89,105.58
+EB,Niko Kovač,Possession Game,XI-A,DMF,88044145348029,Patrick Vieira,0-4-0-4-8-4-16-0-0-0,0-8-4-4-8-4-13-0-0-0,105.93,106.58
+EB,Niko Kovač,Possession Game,XI-A,CMF,88039581948642,Claude Makelele,0-4-0-4-7-7-15-0-0-0,1-9-8-4-8-7-7-0-0-0,101.02,104.51
+EB,Niko Kovač,Possession Game,XI-A,SS,89138556575063,Lionel Messi (Argentina),4-7-8-8-11-3-0-0-0-0,8-0-4-10-12-4-0-0-0-0,110.33,109.53
+EB,Niko Kovač,Possession Game,XI-A,LWF,88041460993477,Pavel Nedved,4-8-12-10-5-0-0-0-0-0,4-3-12-11-8-0-0-0-0-0,105.79,106.15
+EB,Niko Kovač,Possession Game,XI-A,CF,88046292831745,Didier Drogba,8-0-5-12-8-8-0-0-0-0,10-0-6-12-8-4-0-0-0-0,107.2,107.34
+EB,Niko Kovač,Possession Game,XI-A,RWF,88047366601026,Lamine Yamal Barcelona,2-4-12-13-6-0-0-0-0-0,4-4-12-11-8-1-0-0-0-0,107.89,108.21
+EB,Niko Kovač,Out Wide,XI-B,GK,88046292835047,Peter Schmeichel,0-2-0-0-0-0-0-8-12-10,0-1-0-0-0-4-0-12-8-9,107.64,108.43
+EB,Niko Kovač,Out Wide,XI-B,LB,89138288138433,Philipp Lahm,0-5-4-8-10-8-8-0-0-0,0-4-4-6-12-8-8-0-0-0,107.22,107.38
+EB,Niko Kovač,Out Wide,XI-B,LCB,88045755960770,Paolo Maldini,0-4-0-4-6-8-12-0-0-0,0-0-0-4-6-8-13-0-0-0,109.22,109.34
+EB,Niko Kovač,Out Wide,XI-B,RCB,88045755964133,Fabio Cannavaro (Italy),0-0-0-5-7-8-12-0-0-0,0-0-0-2-7-8-13-0-0-0,108.38,108.44
+EB,Niko Kovač,Out Wide,XI-B,RB,88046292831707,Albert Ferrer,0-2-0-8-8-10-12-0-0-0,0-4-4-5-11-11-8-0-0-0,104.89,105.39
+EB,Niko Kovač,Out Wide,XI-B,DMF,88044145348029,Patrick Vieira,0-4-0-4-8-4-16-0-0-0,0-8-4-4-8-4-13-0-0-0,105.93,106.58
+EB,Niko Kovač,Out Wide,XI-B,CMF,88039581948642,Claude Makelele,0-4-0-4-7-7-15-0-0-0,1-9-8-4-8-7-7-0-0-0,101.02,104.5
+EB,Niko Kovač,Out Wide,XI-B,SS,89138556575063,Lionel Messi (Argentina),4-7-8-8-11-3-0-0-0-0,8-0-4-10-12-4-0-0-0-0,110.28,109.53
+EB,Niko Kovač,Out Wide,XI-B,LWF,88041460993477,Pavel Nedved,4-8-12-10-5-0-0-0-0-0,4-3-12-11-8-0-0-0-0-0,105.63,105.99
+EB,Niko Kovač,Out Wide,XI-B,CF,88046292831745,Didier Drogba,8-0-5-12-8-8-0-0-0-0,10-0-6-12-8-4-0-0-0-0,107.2,107.34
+EB,Niko Kovač,Out Wide,XI-B,RWF,88047366601026,Lamine Yamal Barcelona,2-4-12-13-6-0-0-0-0-0,4-4-12-11-8-1-0-0-0-0,107.89,108.21
+EB,Niko Kovač,Possession Game,BENCH,GK,88040387118039,Gianluigi Buffon,0-0-0-0-0-0-0-7-12-12,0-0-0-0-0-4-0-12-8-10,107.17,107.83
+EB,Niko Kovač,Possession Game,BENCH,LB,88046292699239,Alessandro Costacurta,0-3-0-6-11-6-12-0-0-0,0-4-0-4-12-6-12-0-0-0,103.63,103.74
+EB,Niko Kovač,Possession Game,BENCH,LCB,89138288270047,Marcel Desailly,0-0-0-4-4-8-14-0-0-0,0-0-0-3-5-9-13-0-0-0,107.92,107.64
+EB,Niko Kovač,Possession Game,BENCH,RCB,88040387251641,Carles Puyol,0-0-0-3-11-8-12-0-0-0,0-0-0-3-11-9-11-0-0-0,106.22,106.02
+EB,Niko Kovač,Possession Game,BENCH,RB,88044145351392,Lilian Thuram,0-4-0-8-7-7-13-0-0-0,0-4-4-7-12-7-8-0-0-0,106.14,107.33
+EB,Niko Kovač,Possession Game,BENCH,DMF,88045755829779,Daniele De Rossi,0-4-0-4-8-8-15-0-0-0,0-7-4-4-8-7-13-0-0-0,105.9,106.44
+EB,Niko Kovač,Possession Game,BENCH,CMF,88039581811611,Edgar Davids,0-5-2-4-6-6-16-0-0-0,0-8-4-4-8-6-13-0-0-0,101.71,103.44
+EB,Niko Kovač,Possession Game,BENCH,SS,88046292831706,Dennis Bergkamp,4-8-11-13-3-0-0-0-0-0,4-8-8-14-6-0-0-0-0-0,107.57,107.67
+EB,Niko Kovač,Possession Game,BENCH,LWF,88045755863174,Eden Hazard,2-8-8-12-8-0-0-0-0-0,4-4-12-10-8-0-0-0-0-0,108.95,108.95
+EB,Niko Kovač,Possession Game,BENCH,CF,89136140651034,Zlatan Ibrahimović,8-0-3-12-9-8-0-0-0-0,8-0-6-12-10-4-0-0-0-0,109.74,109.82
+EB,Niko Kovač,Possession Game,BENCH,RWF,88046292831669,Luis Figo,5-8-8-12-8-0-0-0-0-0,5-3-12-11-8-0-0-0-0-0,108.2,108.57
+EB,Niko Kovač,Possession Game,BENCH,LCB,88045755960808,Frank Rijkaard,0-3-0-7-9-8-12-0-0-0,0-0-0-7-10-8-12-0-0-0,108.48,108.35
+EB,Antonio Conte,Quick Counter,XI-A,GK,88046292835047,Peter Schmeichel,0-2-0-0-0-0-0-8-12-10,0-1-0-0-0-4-0-12-8-9,107.72,108.48
+EB,Antonio Conte,Quick Counter,XI-A,LB,89138288138433,Philipp Lahm,0-5-4-8-10-8-8-0-0-0,0-4-4-6-12-8-8-0-0-0,107.31,107.44
+EB,Antonio Conte,Quick Counter,XI-A,LCB,88045755960770,Paolo Maldini,0-4-0-4-6-8-12-0-0-0,0-0-0-4-6-8-13-0-0-0,109.62,109.75
+EB,Antonio Conte,Quick Counter,XI-A,RCB,88045755964133,Fabio Cannavaro (Italy),0-0-0-5-7-8-12-0-0-0,0-0-0-2-7-8-13-0-0-0,108.66,108.73
+EB,Antonio Conte,Quick Counter,XI-A,RB,88046292831707,Albert Ferrer,0-2-0-8-8-10-12-0-0-0,0-4-4-5-11-11-8-0-0-0,104.95,105.64
+EB,Antonio Conte,Quick Counter,XI-A,DMF,88044145348029,Patrick Vieira,0-4-0-4-8-4-16-0-0-0,0-8-4-4-8-4-13-0-0-0,106.05,106.71
+EB,Antonio Conte,Quick Counter,XI-A,LCMF,88039581948642,Claude Makelele,0-4-0-4-7-7-15-0-0-0,1-9-8-4-8-7-7-0-0-0,100.98,104.47
+EB,Antonio Conte,Quick Counter,XI-A,RCMF,88046292698013,Clarence Seedorf,0-7-4-8-12-0-10-0-0-0,1-12-8-4-9-0-8-0-0-0,105.61,106.7
+EB,Antonio Conte,Quick Counter,XI-A,LWF,88045755863174,Eden Hazard,2-8-8-12-8-0-0-0-0-0,4-4-12-10-8-0-0-0-0-0,108.84,108.84
+EB,Antonio Conte,Quick Counter,XI-A,CF,88046292831745,Didier Drogba,8-0-5-12-8-8-0-0-0-0,10-0-6-12-8-4-0-0-0-0,107.19,107.33
+EB,Antonio Conte,Quick Counter,XI-A,RWF,89136409091415,Lionel Messi,3-8-13-9-6-0-0-0-0-0,4-4-12-11-8-1-0-0-0-0,108.94,109.31
+EB,Antonio Conte,Out Wide,XI-B,GK,88046292835047,Peter Schmeichel,0-2-0-0-0-0-0-8-12-10,0-1-0-0-0-4-0-12-8-9,107.69,108.48
+EB,Antonio Conte,Out Wide,XI-B,LB,89138288138433,Philipp Lahm,0-5-4-8-10-8-8-0-0-0,0-4-4-6-12-8-8-0-0-0,107.28,107.44
+EB,Antonio Conte,Out Wide,XI-B,LCB,88045755960770,Paolo Maldini,0-4-0-4-6-8-12-0-0-0,0-0-0-4-6-8-13-0-0-0,109.49,109.61
+EB,Antonio Conte,Out Wide,XI-B,RCB,88045755964133,Fabio Cannavaro (Italy),0-0-0-5-7-8-12-0-0-0,0-0-0-2-7-8-13-0-0-0,108.65,108.72
+EB,Antonio Conte,Out Wide,XI-B,RB,88046292831707,Albert Ferrer,0-2-0-8-8-10-12-0-0-0,0-4-4-5-11-11-8-0-0-0,104.95,105.45
+EB,Antonio Conte,Out Wide,XI-B,DMF,88044145348029,Patrick Vieira,0-4-0-4-8-4-16-0-0-0,0-8-4-4-8-4-13-0-0-0,106.05,106.71
+EB,Antonio Conte,Out Wide,XI-B,LCMF,88039581948642,Claude Makelele,0-4-0-4-7-7-15-0-0-0,1-9-8-4-8-7-7-0-0-0,100.98,104.46
+EB,Antonio Conte,Out Wide,XI-B,RCMF,88046292698013,Clarence Seedorf,0-7-4-8-12-0-10-0-0-0,1-12-8-4-9-0-8-0-0-0,105.56,106.61
+EB,Antonio Conte,Out Wide,XI-B,LWF,88045755863174,Eden Hazard,2-8-8-12-8-0-0-0-0-0,4-4-12-10-8-0-0-0-0-0,108.74,108.84
+EB,Antonio Conte,Out Wide,XI-B,CF,88046292831745,Didier Drogba,8-0-5-12-8-8-0-0-0-0,10-0-6-12-8-4-0-0-0-0,107.19,107.33
+EB,Antonio Conte,Out Wide,XI-B,RWF,89136409091415,Lionel Messi,3-8-13-9-6-0-0-0-0-0,4-4-12-11-8-1-0-0-0-0,108.78,109.31
+EB,Antonio Conte,Quick Counter,BENCH,GK,88040387118039,Gianluigi Buffon,0-0-0-0-0-0-0-7-12-12,0-0-0-0-0-4-0-12-8-10,107.23,107.88
+EB,Antonio Conte,Quick Counter,BENCH,LB,88046292699239,Alessandro Costacurta,0-3-0-6-11-6-12-0-0-0,0-4-0-4-12-6-12-0-0-0,103.69,103.8
+EB,Antonio Conte,Quick Counter,BENCH,LCB,89138288270047,Marcel Desailly,0-0-0-4-4-8-14-0-0-0,0-0-0-3-5-9-13-0-0-0,108.2,107.91
+EB,Antonio Conte,Quick Counter,BENCH,RCB,88040387251641,Carles Puyol,0-0-0-3-11-8-12-0-0-0,0-0-0-3-11-9-11-0-0-0,106.5,106.29
+EB,Antonio Conte,Quick Counter,BENCH,RB,88044145351392,Lilian Thuram,0-4-0-8-7-7-13-0-0-0,0-4-4-7-12-7-8-0-0-0,106.2,107.39
+EB,Antonio Conte,Quick Counter,BENCH,DMF,88045755829779,Daniele De Rossi,0-4-0-4-8-8-15-0-0-0,0-7-4-4-8-7-13-0-0-0,106.03,106.56
+EB,Antonio Conte,Quick Counter,BENCH,LCMF,88039581811611,Edgar Davids,0-5-2-4-6-6-16-0-0-0,0-8-4-4-8-6-13-0-0-0,101.67,103.41
+EB,Antonio Conte,Quick Counter,BENCH,RCMF,88044413653830,Bastian Schweinsteiger,0-5-4-8-10-0-12-0-0-0,0-12-8-5-8-0-7-0-0-0,103.96,105.49
+EB,Antonio Conte,Quick Counter,BENCH,LWF,88046292831669,Luis Figo,5-8-8-12-8-0-0-0-0-0,5-3-12-11-8-0-0-0-0-0,108.09,108.46
+EB,Antonio Conte,Quick Counter,BENCH,CF,89136140651034,Zlatan Ibrahimović,8-0-3-12-9-8-0-0-0-0,8-0-6-12-10-4-0-0-0-0,109.73,109.81
+EB,Antonio Conte,Quick Counter,BENCH,RWF,88047366601026,Lamine Yamal Barcelona,2-4-12-13-6-0-0-0-0-0,4-4-12-11-8-1-0-0-0-0,107.78,108.1
+EB,Antonio Conte,Quick Counter,BENCH,LCB,88045755960808,Frank Rijkaard,0-3-0-7-9-8-12-0-0-0,0-0-0-7-10-8-12-0-0-0,108.76,108.62
+EB,R. Rodríguez,Possession Game,XI-A,GK,88046292835047,Peter Schmeichel,0-2-0-0-0-0-0-8-12-10,0-1-0-0-0-4-0-12-8-9,107.62,108.42
+EB,R. Rodríguez,Possession Game,XI-A,LB,88046292699239,Alessandro Costacurta,0-3-0-6-11-6-12-0-0-0,0-4-0-4-12-6-12-0-0-0,103.33,103.44
+EB,R. Rodríguez,Possession Game,XI-A,LCB,88045755960770,Paolo Maldini,0-4-0-4-6-8-12-0-0-0,0-0-0-4-6-8-13-0-0-0,109.18,109.3
+EB,R. Rodríguez,Possession Game,XI-A,RCB,88045755964133,Fabio Cannavaro (Italy),0-0-0-5-7-8-12-0-0-0,0-0-0-2-7-8-13-0-0-0,108.2,108.27
+EB,R. Rodríguez,Possession Game,XI-A,RB,88046292831707,Albert Ferrer,0-2-0-8-8-10-12-0-0-0,0-4-4-5-11-11-8-0-0-0,104.84,105.34
+EB,R. Rodríguez,Possession Game,XI-A,DMF,88046292831741,Xabi Alonso (Madrid),0-8-8-4-6-7-10-0-0-0,0-7-4-4-8-7-12-0-0-0,104.74,105.37
+EB,R. Rodríguez,Possession Game,XI-A,LCMF,88039581945277,Patrick Vieira Arsenal,0-4-2-4-8-5-16-0-0-0,0-8-7-4-8-5-12-0-0-0,100.56,102.69
+EB,R. Rodríguez,Possession Game,XI-A,RCMF,88039581948642,Claude Makelele,0-4-0-4-7-7-15-0-0-0,1-9-8-4-8-7-7-0-0-0,100.71,104.09
+EB,R. Rodríguez,Possession Game,XI-A,AMF,88046292831706,Dennis Bergkamp,4-8-11-13-3-0-0-0-0-0,4-8-8-14-6-0-0-0-0-0,106.16,106.33
+EB,R. Rodríguez,Possession Game,XI-A,LCF,88046292831745,Didier Drogba,8-0-5-12-8-8-0-0-0-0,10-0-6-12-8-4-0-0-0-0,107.06,107.21
+EB,R. Rodríguez,Possession Game,XI-A,RCF,88039045074413,Karl-Heinz Rummenigge,8-0-5-15-4-4-0-0-0-0,10-0-4-12-8-4-0-0-0-0,107.58,107.9
+EB,R. Rodríguez,Overload,XI-B,GK,88046292835047,Peter Schmeichel,0-2-0-0-0-0-0-8-12-10,0-1-0-0-0-4-0-12-8-9,106.82,107.67
+EB,R. Rodríguez,Overload,XI-B,LB,88046292699239,Alessandro Costacurta,0-3-0-6-11-6-12-0-0-0,0-4-0-4-12-6-12-0-0-0,102.95,103.06
+EB,R. Rodríguez,Overload,XI-B,LCB,88045755960770,Paolo Maldini,0-4-0-4-6-8-12-0-0-0,0-0-0-4-6-8-13-0-0-0,108.77,108.89
+EB,R. Rodríguez,Overload,XI-B,RCB,88045755964133,Fabio Cannavaro (Italy),0-0-0-5-7-8-12-0-0-0,0-0-0-2-7-8-13-0-0-0,107.8,107.87
+EB,R. Rodríguez,Overload,XI-B,RB,88046292831707,Albert Ferrer,0-2-0-8-8-10-12-0-0-0,0-4-4-5-11-11-8-0-0-0,104.08,104.54
+EB,R. Rodríguez,Overload,XI-B,DMF,88046292831741,Xabi Alonso (Madrid),0-8-8-4-6-7-10-0-0-0,0-7-4-4-8-7-12-0-0-0,103.86,104.42
+EB,R. Rodríguez,Overload,XI-B,LCMF,88039581945277,Patrick Vieira Arsenal,0-4-2-4-8-5-16-0-0-0,0-8-7-4-8-5-12-0-0-0,100.41,102.43
+EB,R. Rodríguez,Overload,XI-B,RCMF,88039581948642,Claude Makelele,0-4-0-4-7-7-15-0-0-0,1-9-8-4-8-7-7-0-0-0,100.11,102.99
+EB,R. Rodríguez,Overload,XI-B,AMF,88046292831706,Dennis Bergkamp,4-8-11-13-3-0-0-0-0-0,4-8-8-14-6-0-0-0-0-0,105.52,105.6
+EB,R. Rodríguez,Overload,XI-B,LCF,88046292831745,Didier Drogba,8-0-5-12-8-8-0-0-0-0,10-0-6-12-8-4-0-0-0-0,106.33,106.33
+EB,R. Rodríguez,Overload,XI-B,RCF,88039045074413,Karl-Heinz Rummenigge,8-0-5-15-4-4-0-0-0-0,10-0-4-12-8-4-0-0-0-0,106.89,107.1
+EB,R. Rodríguez,Possession Game,BENCH,GK,88040387118039,Gianluigi Buffon,0-0-0-0-0-0-0-7-12-12,0-0-0-0-0-4-0-12-8-10,107.13,107.78
+EB,R. Rodríguez,Possession Game,BENCH,LB,89138288138433,Philipp Lahm,0-5-4-8-10-8-8-0-0-0,0-4-4-6-12-8-8-0-0-0,107.17,107.16
+EB,R. Rodríguez,Possession Game,BENCH,LCB,89138288270047,Marcel Desailly,0-0-0-4-4-8-14-0-0-0,0-0-0-3-5-9-13-0-0-0,107.65,107.51
+EB,R. Rodríguez,Possession Game,BENCH,RCB,88040387251641,Carles Puyol,0-0-0-3-11-8-12-0-0-0,0-0-0-3-11-9-11-0-0-0,106.16,105.95
+EB,R. Rodríguez,Possession Game,BENCH,RB,88044145351392,Lilian Thuram,0-4-0-8-7-7-13-0-0-0,0-4-4-7-12-7-8-0-0-0,105.94,107.16
+EB,R. Rodríguez,Possession Game,BENCH,DMF,88045755829779,Daniele De Rossi,0-4-0-4-8-8-15-0-0-0,0-7-4-4-8-7-13-0-0-0,105.44,106.1
+EB,R. Rodríguez,Possession Game,BENCH,LCMF,88039581811611,Edgar Davids,0-5-2-4-6-6-16-0-0-0,0-8-4-4-8-6-13-0-0-0,101.26,103.26
+EB,R. Rodríguez,Possession Game,BENCH,RCMF,88044413653830,Bastian Schweinsteiger,0-5-4-8-10-0-12-0-0-0,0-12-8-5-8-0-7-0-0-0,103.79,105.0
+EB,R. Rodríguez,Possession Game,BENCH,AMF,89138288136169,Andres Iniesta,4-5-8-12-8-0-4-0-0-0,4-8-11-8-8-0-1-0-0-0,107.08,107.77
+EB,R. Rodríguez,Possession Game,BENCH,LCF,89136140651034,Zlatan Ibrahimović,8-0-3-12-9-8-0-0-0-0,8-0-6-12-10-4-0-0-0-0,109.73,109.75
+EB,R. Rodríguez,Possession Game,BENCH,RCF,89138556575063,Lionel Messi (Argentina),4-7-8-8-11-3-0-0-0-0,8-0-4-10-12-4-0-0-0-0,104.03,105.94
+EB,R. Rodríguez,Possession Game,BENCH,LCB,88039581945329,Franco Baresi,0-0-0-3-11-10-10-0-0-0,0-0-0-3-11-11-9-0-0-0,106.95,106.74
+EB,Didier Deschamps,Long Ball Counter,XI-A,GK,88046292835047,Peter Schmeichel,0-2-0-0-0-0-0-8-12-10,0-1-0-0-0-4-0-12-8-9,107.65,108.44
+EB,Didier Deschamps,Long Ball Counter,XI-A,LB,89138288138433,Philipp Lahm,0-5-4-8-10-8-8-0-0-0,0-4-4-6-12-8-8-0-0-0,107.42,107.58
+EB,Didier Deschamps,Long Ball Counter,XI-A,LCB,88045755960770,Paolo Maldini,0-4-0-4-6-8-12-0-0-0,0-0-0-4-6-8-13-0-0-0,109.34,109.46
+EB,Didier Deschamps,Long Ball Counter,XI-A,RCB,88045755964133,Fabio Cannavaro (Italy),0-0-0-5-7-8-12-0-0-0,0-0-0-2-7-8-13-0-0-0,108.5,108.56
+EB,Didier Deschamps,Long Ball Counter,XI-A,RB,88033139494357,Javier Zanetti,0-6-8-8-8-6-8-0-0-0,0-4-8-4-12-6-8-0-0-0,103.61,103.84
+EB,Didier Deschamps,Long Ball Counter,XI-A,DMF,88045755829779,Daniele De Rossi,0-4-0-4-8-8-15-0-0-0,0-7-4-4-8-7-13-0-0-0,105.82,106.44
+EB,Didier Deschamps,Long Ball Counter,XI-A,CMF,88039581948642,Claude Makelele,0-4-0-4-7-7-15-0-0-0,1-9-8-4-8-7-7-0-0-0,101.05,104.53
+EB,Didier Deschamps,Long Ball Counter,XI-A,LAMF,88041460993477,Pavel Nedved,4-8-12-10-5-0-0-0-0-0,4-3-12-11-8-0-0-0-0-0,105.61,104.53
+EB,Didier Deschamps,Long Ball Counter,XI-A,RAMF,89138556700485,Jude Bellingham,4-5-8-12-8-0-4-0-0-0,4-8-8-13-5-0-0-0-0-0,106.79,107.38
+EB,Didier Deschamps,Long Ball Counter,XI-A,LCF,88046292831745,Didier Drogba,8-0-5-12-8-8-0-0-0-0,10-0-6-12-8-4-0-0-0-0,107.28,107.43
+EB,Didier Deschamps,Long Ball Counter,XI-A,RCF,88039045074413,Karl-Heinz Rummenigge,8-0-5-15-4-4-0-0-0-0,10-0-4-12-8-4-0-0-0-0,107.87,108.09
+EB,Didier Deschamps,Possession Game,XI-B,GK,88046292835047,Peter Schmeichel,0-2-0-0-0-0-0-8-12-10,0-1-0-0-0-4-0-12-8-9,107.65,108.44
+EB,Didier Deschamps,Possession Game,XI-B,LB,89138288138433,Philipp Lahm,0-5-4-8-10-8-8-0-0-0,0-4-4-6-12-8-8-0-0-0,107.42,107.58
+EB,Didier Deschamps,Possession Game,XI-B,LCB,88045755960770,Paolo Maldini,0-4-0-4-6-8-12-0-0-0,0-0-0-4-6-8-13-0-0-0,109.34,109.46
+EB,Didier Deschamps,Possession Game,XI-B,RCB,88045755964133,Fabio Cannavaro (Italy),0-0-0-5-7-8-12-0-0-0,0-0-0-2-7-8-13-0-0-0,108.5,108.56
+EB,Didier Deschamps,Possession Game,XI-B,RB,88033139494357,Javier Zanetti,0-6-8-8-8-6-8-0-0-0,0-4-8-4-12-6-8-0-0-0,103.61,103.84
+EB,Didier Deschamps,Possession Game,XI-B,DMF,88045755829779,Daniele De Rossi,0-4-0-4-8-8-15-0-0-0,0-7-4-4-8-7-13-0-0-0,105.82,106.44
+EB,Didier Deschamps,Possession Game,XI-B,CMF,88039581948642,Claude Makelele,0-4-0-4-7-7-15-0-0-0,1-9-8-4-8-7-7-0-0-0,101.05,104.53
+EB,Didier Deschamps,Possession Game,XI-B,LAMF,88041460993477,Pavel Nedved,4-8-12-10-5-0-0-0-0-0,4-3-12-11-8-0-0-0-0-0,105.61,104.53
+EB,Didier Deschamps,Possession Game,XI-B,RAMF,89138556700485,Jude Bellingham,4-5-8-12-8-0-4-0-0-0,4-8-8-13-5-0-0-0-0-0,106.79,107.38
+EB,Didier Deschamps,Possession Game,XI-B,LCF,88046292831745,Didier Drogba,8-0-5-12-8-8-0-0-0-0,10-0-6-12-8-4-0-0-0-0,107.28,107.43
+EB,Didier Deschamps,Possession Game,XI-B,RCF,88039045074413,Karl-Heinz Rummenigge,8-0-5-15-4-4-0-0-0-0,10-0-4-12-8-4-0-0-0-0,107.87,108.09
+EB,Didier Deschamps,Long Ball Counter,BENCH,GK,88040387118039,Gianluigi Buffon,0-0-0-0-0-0-0-7-12-12,0-0-0-0-0-4-0-12-8-10,107.19,107.84
+EB,Didier Deschamps,Long Ball Counter,BENCH,LB,88046292699239,Alessandro Costacurta,0-3-0-6-11-6-12-0-0-0,0-4-0-4-12-6-12-0-0-0,103.61,103.93
+EB,Didier Deschamps,Long Ball Counter,BENCH,LCB,89138288270047,Marcel Desailly,0-0-0-4-4-8-14-0-0-0,0-0-0-3-5-9-13-0-0-0,107.83,107.75
+EB,Didier Deschamps,Long Ball Counter,BENCH,RCB,88040387251641,Carles Puyol,0-0-0-3-11-8-12-0-0-0,0-0-0-3-11-9-11-0-0-0,106.32,106.11
+EB,Didier Deschamps,Long Ball Counter,BENCH,RB,88046292831707,Albert Ferrer,0-2-0-8-8-10-12-0-0-0,0-4-4-5-11-11-8-0-0-0,105.09,105.59
+EB,Didier Deschamps,Long Ball Counter,BENCH,DMF,88044145348029,Patrick Vieira,0-4-0-4-8-4-16-0-0-0,0-8-4-4-8-4-13-0-0-0,105.96,106.62
+EB,Didier Deschamps,Long Ball Counter,BENCH,CMF,88039581811611,Edgar Davids,0-5-2-4-6-6-16-0-0-0,0-8-4-4-8-6-13-0-0-0,101.53,103.47
+EB,Didier Deschamps,Long Ball Counter,BENCH,LAMF,88046292831706,Dennis Bergkamp,4-8-11-13-3-0-0-0-0-0,4-8-8-14-6-0-0-0-0-0,106.38,106.53
+EB,Didier Deschamps,Long Ball Counter,BENCH,RAMF,89138288136169,Andres Iniesta,4-5-8-12-8-0-4-0-0-0,4-8-11-8-8-0-1-0-0-0,107.36,108.23
+EB,Didier Deschamps,Long Ball Counter,BENCH,LCF,89136140651034,Zlatan Ibrahimović,8-0-3-12-9-8-0-0-0-0,8-0-6-12-10-4-0-0-0-0,109.83,109.91
+EB,Didier Deschamps,Long Ball Counter,BENCH,RCF,89138556575063,Lionel Messi (Argentina),4-7-8-8-11-3-0-0-0-0,8-0-4-10-12-4-0-0-0-0,104.49,106.08
+EB,Didier Deschamps,Long Ball Counter,BENCH,LCB,88039581945329,Franco Baresi,0-0-0-3-11-10-10-0-0-0,0-0-0-3-11-11-9-0-0-0,107.11,106.91
+EB,Xabi Alonso,Quick Counter,XI-A,GK,88046292835047,Peter Schmeichel,0-2-0-0-0-0-0-8-12-10,0-1-0-0-0-4-0-12-8-9,107.64,108.43
+EB,Xabi Alonso,Quick Counter,XI-A,LB,89138288138433,Philipp Lahm,0-5-4-8-10-8-8-0-0-0,0-4-4-6-12-8-8-0-0-0,107.22,107.38
+EB,Xabi Alonso,Quick Counter,XI-A,LCB,88045755960770,Paolo Maldini,0-4-0-4-6-8-12-0-0-0,0-0-0-4-6-8-13-0-0-0,109.23,109.35
+EB,Xabi Alonso,Quick Counter,XI-A,RCB,88045755964133,Fabio Cannavaro (Italy),0-0-0-5-7-8-12-0-0-0,0-0-0-2-7-8-13-0-0-0,108.39,108.46
+EB,Xabi Alonso,Quick Counter,XI-A,RB,88046292831707,Albert Ferrer,0-2-0-8-8-10-12-0-0-0,0-4-4-5-11-11-8-0-0-0,104.89,105.39
+EB,Xabi Alonso,Quick Counter,XI-A,DMF,88045755829779,Daniele De Rossi,0-4-0-4-8-8-15-0-0-0,0-7-4-4-8-7-13-0-0-0,105.79,106.42
+EB,Xabi Alonso,Quick Counter,XI-A,CMF,88039581948642,Claude Makelele,0-4-0-4-7-7-15-0-0-0,1-9-8-4-8-7-7-0-0-0,101.06,104.55
+EB,Xabi Alonso,Quick Counter,XI-A,AMF,88046292831706,Dennis Bergkamp,4-8-11-13-3-0-0-0-0-0,4-8-8-14-6-0-0-0-0-0,106.47,106.61
+EB,Xabi Alonso,Quick Counter,XI-A,LWF,88041460993477,Pavel Nedved,4-8-12-10-5-0-0-0-0-0,4-3-12-11-8-0-0-0-0-0,105.77,106.12
+EB,Xabi Alonso,Quick Counter,XI-A,CF,88039045074413,Karl-Heinz Rummenigge,8-0-5-15-4-4-0-0-0-0,10-0-4-12-8-4-0-0-0-0,108.13,108.35
+EB,Xabi Alonso,Quick Counter,XI-A,RWF,88047366601026,Lamine Yamal Barcelona,2-4-12-13-6-0-0-0-0-0,4-4-12-11-8-1-0-0-0-0,108.02,108.35
+EB,Xabi Alonso,Out Wide,XI-B,GK,88046292835047,Peter Schmeichel,0-2-0-0-0-0-0-8-12-10,0-1-0-0-0-4-0-12-8-9,107.64,108.43
+EB,Xabi Alonso,Out Wide,XI-B,LB,89138288138433,Philipp Lahm,0-5-4-8-10-8-8-0-0-0,0-4-4-6-12-8-8-0-0-0,107.22,107.38
+EB,Xabi Alonso,Out Wide,XI-B,LCB,88045755960770,Paolo Maldini,0-4-0-4-6-8-12-0-0-0,0-0-0-4-6-8-13-0-0-0,109.23,109.35
+EB,Xabi Alonso,Out Wide,XI-B,RCB,88045755964133,Fabio Cannavaro (Italy),0-0-0-5-7-8-12-0-0-0,0-0-0-2-7-8-13-0-0-0,108.39,108.46
+EB,Xabi Alonso,Out Wide,XI-B,RB,88046292831707,Albert Ferrer,0-2-0-8-8-10-12-0-0-0,0-4-4-5-11-11-8-0-0-0,104.89,105.39
+EB,Xabi Alonso,Out Wide,XI-B,DMF,88045755829779,Daniele De Rossi,0-4-0-4-8-8-15-0-0-0,0-7-4-4-8-7-13-0-0-0,105.79,106.42
+EB,Xabi Alonso,Out Wide,XI-B,CMF,88039581948642,Claude Makelele,0-4-0-4-7-7-15-0-0-0,1-9-8-4-8-7-7-0-0-0,101.06,104.55
+EB,Xabi Alonso,Out Wide,XI-B,AMF,88046292831706,Dennis Bergkamp,4-8-11-13-3-0-0-0-0-0,4-8-8-14-6-0-0-0-0-0,106.47,106.61
+EB,Xabi Alonso,Out Wide,XI-B,LWF,88041460993477,Pavel Nedved,4-8-12-10-5-0-0-0-0-0,4-3-12-11-8-0-0-0-0-0,105.77,106.12
+EB,Xabi Alonso,Out Wide,XI-B,CF,88039045074413,Karl-Heinz Rummenigge,8-0-5-15-4-4-0-0-0-0,10-0-4-12-8-4-0-0-0-0,108.13,108.35
+EB,Xabi Alonso,Out Wide,XI-B,RWF,88047366601026,Lamine Yamal Barcelona,2-4-12-13-6-0-0-0-0-0,4-4-12-11-8-1-0-0-0-0,108.02,108.35
+EB,Xabi Alonso,Quick Counter,BENCH,GK,88040387118039,Gianluigi Buffon,0-0-0-0-0-0-0-7-12-12,0-0-0-0-0-4-0-12-8-10,107.17,107.83
+EB,Xabi Alonso,Quick Counter,BENCH,LB,88046292699239,Alessandro Costacurta,0-3-0-6-11-6-12-0-0-0,0-4-0-4-12-6-12-0-0-0,103.42,103.74
+EB,Xabi Alonso,Quick Counter,BENCH,LCB,89138288270047,Marcel Desailly,0-0-0-4-4-8-14-0-0-0,0-0-0-3-5-9-13-0-0-0,107.72,107.64
+EB,Xabi Alonso,Quick Counter,BENCH,RCB,88040387251641,Carles Puyol,0-0-0-3-11-8-12-0-0-0,0-0-0-3-11-9-11-0-0-0,106.21,106.0
+EB,Xabi Alonso,Quick Counter,BENCH,RB,88044145351392,Lilian Thuram,0-4-0-8-7-7-13-0-0-0,0-4-4-7-12-7-8-0-0-0,106.01,107.23
+EB,Xabi Alonso,Quick Counter,BENCH,DMF,88044145348029,Patrick Vieira,0-4-0-4-8-4-16-0-0-0,0-8-4-4-8-4-13-0-0-0,105.94,106.6
+EB,Xabi Alonso,Quick Counter,BENCH,CMF,88039581811611,Edgar Davids,0-5-2-4-6-6-16-0-0-0,0-8-4-4-8-6-13-0-0-0,101.54,103.48
+EB,Xabi Alonso,Quick Counter,BENCH,AMF,89138288136169,Andres Iniesta,4-5-8-12-8-0-4-0-0-0,4-8-11-8-8-0-1-0-0-0,107.45,108.31
+EB,Xabi Alonso,Quick Counter,BENCH,LWF,88045755863174,Eden Hazard,2-8-8-12-8-0-0-0-0-0,4-4-12-10-8-0-0-0-0-0,108.98,109.08
+EB,Xabi Alonso,Quick Counter,BENCH,CF,88046292831745,Didier Drogba,8-0-5-12-8-8-0-0-0-0,10-0-6-12-8-4-0-0-0-0,107.54,107.69
+EB,Xabi Alonso,Quick Counter,BENCH,RWF,88046292831669,Luis Figo,5-8-8-12-8-0-0-0-0-0,5-3-12-11-8-0-0-0-0-0,108.07,108.44
+EB,Xabi Alonso,Quick Counter,BENCH,LCB,88039581945329,Franco Baresi,0-0-0-3-11-10-10-0-0-0,0-0-0-3-11-11-9-0-0-0,107.0,106.8
+EB,Pep Guardiola,Out Wide,XI-A,GK,88046292835047,Peter Schmeichel,0-2-0-0-0-0-0-8-12-10,0-1-0-0-0-4-0-12-8-9,107.66,108.43
+EB,Pep Guardiola,Out Wide,XI-A,LB,88046292699239,Alessandro Costacurta,0-3-0-6-11-6-12-0-0-0,0-4-0-4-12-6-12-0-0-0,103.64,103.75
+EB,Pep Guardiola,Out Wide,XI-A,LCB,88045755960770,Paolo Maldini,0-4-0-4-6-8-12-0-0-0,0-0-0-4-6-8-13-0-0-0,109.34,109.46
+EB,Pep Guardiola,Out Wide,XI-A,RCB,88045755964133,Fabio Cannavaro (Italy),0-0-0-5-7-8-12-0-0-0,0-0-0-2-7-8-13-0-0-0,108.38,108.44
+EB,Pep Guardiola,Out Wide,XI-A,RB,88044145351392,Lilian Thuram,0-4-0-8-7-7-13-0-0-0,0-4-4-7-12-7-8-0-0-0,106.15,107.34
+EB,Pep Guardiola,Out Wide,XI-A,DMF,88045755829779,Daniele De Rossi,0-4-0-4-8-8-15-0-0-0,0-7-4-4-8-7-13-0-0-0,105.9,106.44
+EB,Pep Guardiola,Out Wide,XI-A,CMF,88039581948642,Claude Makelele,0-4-0-4-7-7-15-0-0-0,1-9-8-4-8-7-7-0-0-0,101.04,104.53
+EB,Pep Guardiola,Out Wide,XI-A,AMF,88046292831706,Dennis Bergkamp,4-8-11-13-3-0-0-0-0-0,4-8-8-14-6-0-0-0-0-0,106.54,106.69
+EB,Pep Guardiola,Out Wide,XI-A,LWF,88045755863174,Eden Hazard,2-8-8-12-8-0-0-0-0-0,4-4-12-10-8-0-0-0-0-0,109.01,109.01
+EB,Pep Guardiola,Out Wide,XI-A,CF,88046292831745,Didier Drogba,8-0-5-12-8-8-0-0-0-0,10-0-6-12-8-4-0-0-0-0,107.22,107.37
+EB,Pep Guardiola,Out Wide,XI-A,RWF,88046292831669,Luis Figo,5-8-8-12-8-0-0-0-0-0,5-3-12-11-8-0-0-0-0-0,108.26,108.63
+EB,Pep Guardiola,Overload,XI-B,GK,88046292835047,Peter Schmeichel,0-2-0-0-0-0-0-8-12-10,0-1-0-0-0-4-0-12-8-9,107.66,108.43
+EB,Pep Guardiola,Overload,XI-B,LB,88046292699239,Alessandro Costacurta,0-3-0-6-11-6-12-0-0-0,0-4-0-4-12-6-12-0-0-0,103.64,103.75
+EB,Pep Guardiola,Overload,XI-B,LCB,88045755960770,Paolo Maldini,0-4-0-4-6-8-12-0-0-0,0-0-0-4-6-8-13-0-0-0,109.34,109.46
+EB,Pep Guardiola,Overload,XI-B,RCB,88045755964133,Fabio Cannavaro (Italy),0-0-0-5-7-8-12-0-0-0,0-0-0-2-7-8-13-0-0-0,108.38,108.44
+EB,Pep Guardiola,Overload,XI-B,RB,88044145351392,Lilian Thuram,0-4-0-8-7-7-13-0-0-0,0-4-4-7-12-7-8-0-0-0,106.15,107.34
+EB,Pep Guardiola,Overload,XI-B,DMF,88045755829779,Daniele De Rossi,0-4-0-4-8-8-15-0-0-0,0-7-4-4-8-7-13-0-0-0,105.9,106.44
+EB,Pep Guardiola,Overload,XI-B,CMF,88039581948642,Claude Makelele,0-4-0-4-7-7-15-0-0-0,1-9-8-4-8-7-7-0-0-0,101.04,104.53
+EB,Pep Guardiola,Overload,XI-B,AMF,88046292831706,Dennis Bergkamp,4-8-11-13-3-0-0-0-0-0,4-8-8-14-6-0-0-0-0-0,106.54,106.69
+EB,Pep Guardiola,Overload,XI-B,LWF,88045755863174,Eden Hazard,2-8-8-12-8-0-0-0-0-0,4-4-12-10-8-0-0-0-0-0,109.01,109.01
+EB,Pep Guardiola,Overload,XI-B,CF,88046292831745,Didier Drogba,8-0-5-12-8-8-0-0-0-0,10-0-6-12-8-4-0-0-0-0,107.22,107.37
+EB,Pep Guardiola,Overload,XI-B,RWF,88046292831669,Luis Figo,5-8-8-12-8-0-0-0-0-0,5-3-12-11-8-0-0-0-0-0,108.26,108.63
+EB,Pep Guardiola,Out Wide,BENCH,GK,88040387118039,Gianluigi Buffon,0-0-0-0-0-0-0-7-12-12,0-0-0-0-0-4-0-12-8-10,107.17,107.83
+EB,Pep Guardiola,Out Wide,BENCH,LB,89138288138433,Philipp Lahm,0-5-4-8-10-8-8-0-0-0,0-4-4-6-12-8-8-0-0-0,107.26,107.39
+EB,Pep Guardiola,Out Wide,BENCH,LCB,89138288270047,Marcel Desailly,0-0-0-4-4-8-14-0-0-0,0-0-0-3-5-9-13-0-0-0,107.91,107.62
+EB,Pep Guardiola,Out Wide,BENCH,RCB,88040387251641,Carles Puyol,0-0-0-3-11-8-12-0-0-0,0-0-0-3-11-9-11-0-0-0,106.21,106.0
+EB,Pep Guardiola,Out Wide,BENCH,RB,88046292831707,Albert Ferrer,0-2-0-8-8-10-12-0-0-0,0-4-4-5-11-11-8-0-0-0,104.91,105.59
+EB,Pep Guardiola,Out Wide,BENCH,DMF,88044145348029,Patrick Vieira,0-4-0-4-8-4-16-0-0-0,0-8-4-4-8-4-13-0-0-0,105.93,106.58
+EB,Pep Guardiola,Out Wide,BENCH,CMF,88039581811611,Edgar Davids,0-5-2-4-6-6-16-0-0-0,0-8-4-4-8-6-13-0-0-0,101.73,103.47
+EB,Pep Guardiola,Out Wide,BENCH,AMF,89138288136169,Andres Iniesta,4-5-8-12-8-0-4-0-0-0,4-8-11-8-8-0-1-0-0-0,107.51,108.37
+EB,Pep Guardiola,Out Wide,BENCH,LWF,88041460993477,Pavel Nedved,4-8-12-10-5-0-0-0-0-0,4-3-12-11-8-0-0-0-0-0,105.85,106.21
+EB,Pep Guardiola,Out Wide,BENCH,CF,89136140651034,Zlatan Ibrahimović,8-0-3-12-9-8-0-0-0-0,8-0-6-12-10-4-0-0-0-0,109.76,109.85
+EB,Pep Guardiola,Out Wide,BENCH,RWF,88047366601026,Lamine Yamal Barcelona,2-4-12-13-6-0-0-0-0-0,4-4-12-11-8-1-0-0-0-0,107.95,108.28
+EB,Pep Guardiola,Out Wide,BENCH,LCB,88045755960808,Frank Rijkaard,0-3-0-7-9-8-12-0-0-0,0-0-0-7-10-8-12-0-0-0,108.47,108.33
+ALL,Hansi Flick,Possession Game,XI-A,GK,88046292835047,Peter Schmeichel,0-2-0-0-0-0-0-8-12-10,0-1-0-0-0-4-0-12-8-9,107.65,108.42
+ALL,Hansi Flick,Possession Game,XI-A,LB,88046292699239,Alessandro Costacurta,0-3-0-6-11-6-12-0-0-0,0-4-0-4-12-6-12-0-0-0,103.6,103.71
+ALL,Hansi Flick,Possession Game,XI-A,LCB,88045755960770,Paolo Maldini,0-4-0-4-6-8-12-0-0-0,0-0-0-4-6-8-13-0-0-0,109.35,109.48
+ALL,Hansi Flick,Possession Game,XI-A,RCB,88045755964133,Fabio Cannavaro (Italy),0-0-0-5-7-8-12-0-0-0,0-0-0-2-7-8-13-0-0-0,108.39,108.46
+ALL,Hansi Flick,Possession Game,XI-A,RB,88046292831707,Albert Ferrer,0-2-0-8-8-10-12-0-0-0,0-4-4-5-11-11-8-0-0-0,104.87,105.55
+ALL,Hansi Flick,Possession Game,XI-A,DMF,88044145348029,Patrick Vieira,0-4-0-4-8-4-16-0-0-0,0-8-4-4-8-4-13-0-0-0,105.88,106.54
+ALL,Hansi Flick,Possession Game,XI-A,LCMF,106804025634652,Moises Caicedo,0-12-8-7-4-2-8-0-0-0,1-12-8-4-8-1-7-0-0-0,104.32,104.82
+ALL,Hansi Flick,Possession Game,XI-A,RCMF,88039581948642,Claude Makelele,0-4-0-4-7-7-15-0-0-0,1-9-8-4-8-7-7-0-0-0,100.99,104.48
+ALL,Hansi Flick,Possession Game,XI-A,LWF,88045755863174,Eden Hazard,2-8-8-12-8-0-0-0-0-0,4-4-12-10-8-0-0-0-0-0,109.08,109.08
+ALL,Hansi Flick,Possession Game,XI-A,CF,88039045074413,Karl-Heinz Rummenigge,8-0-5-15-4-4-0-0-0-0,10-0-4-12-8-4-0-0-0-0,108.22,108.55
+ALL,Hansi Flick,Possession Game,XI-A,RWF,89136409091415,Lionel Messi,3-8-13-9-6-0-0-0-0-0,4-4-12-11-8-1-0-0-0-0,109.19,109.55
+ALL,Hansi Flick,Quick Counter,XI-B,GK,88046292835047,Peter Schmeichel,0-2-0-0-0-0-0-8-12-10,0-1-0-0-0-4-0-12-8-9,107.65,108.42
+ALL,Hansi Flick,Quick Counter,XI-B,LB,88046292699239,Alessandro Costacurta,0-3-0-6-11-6-12-0-0-0,0-4-0-4-12-6-12-0-0-0,103.6,103.71
+ALL,Hansi Flick,Quick Counter,XI-B,LCB,88045755960770,Paolo Maldini,0-4-0-4-6-8-12-0-0-0,0-0-0-4-6-8-13-0-0-0,109.35,109.48
+ALL,Hansi Flick,Quick Counter,XI-B,RCB,88045755964133,Fabio Cannavaro (Italy),0-0-0-5-7-8-12-0-0-0,0-0-0-2-7-8-13-0-0-0,108.39,108.46
+ALL,Hansi Flick,Quick Counter,XI-B,RB,88046292831707,Albert Ferrer,0-2-0-8-8-10-12-0-0-0,0-4-4-5-11-11-8-0-0-0,104.87,105.55
+ALL,Hansi Flick,Quick Counter,XI-B,DMF,88044145348029,Patrick Vieira,0-4-0-4-8-4-16-0-0-0,0-8-4-4-8-4-13-0-0-0,105.88,106.54
+ALL,Hansi Flick,Quick Counter,XI-B,LCMF,106804025634652,Moises Caicedo,0-12-8-7-4-2-8-0-0-0,1-12-8-4-8-1-7-0-0-0,104.32,104.82
+ALL,Hansi Flick,Quick Counter,XI-B,RCMF,88039581948642,Claude Makelele,0-4-0-4-7-7-15-0-0-0,1-9-8-4-8-7-7-0-0-0,100.99,104.48
+ALL,Hansi Flick,Quick Counter,XI-B,LWF,88045755863174,Eden Hazard,2-8-8-12-8-0-0-0-0-0,4-4-12-10-8-0-0-0-0-0,109.08,109.08
+ALL,Hansi Flick,Quick Counter,XI-B,CF,88039045074413,Karl-Heinz Rummenigge,8-0-5-15-4-4-0-0-0-0,10-0-4-12-8-4-0-0-0-0,108.22,108.55
+ALL,Hansi Flick,Quick Counter,XI-B,RWF,89136409091415,Lionel Messi,3-8-13-9-6-0-0-0-0-0,4-4-12-11-8-1-0-0-0-0,109.19,109.55
+ALL,Hansi Flick,Possession Game,BENCH,GK,106763491781983,Thibaut Courtois,0-1-0-0-0-0-0-8-12-11,0-0-0-0-0-4-0-12-8-10,105.34,105.77
+ALL,Hansi Flick,Possession Game,BENCH,LB,89138288138433,Philipp Lahm,0-5-4-8-10-8-8-0-0-0,0-4-4-6-12-8-8-0-0-0,107.22,107.36
+ALL,Hansi Flick,Possession Game,BENCH,LCB,89138288270047,Marcel Desailly,0-0-0-4-4-8-14-0-0-0,0-0-0-3-5-9-13-0-0-0,107.92,107.64
+ALL,Hansi Flick,Possession Game,BENCH,RCB,88040387251641,Carles Puyol,0-0-0-3-11-8-12-0-0-0,0-0-0-3-11-9-11-0-0-0,106.22,106.02
+ALL,Hansi Flick,Possession Game,BENCH,RB,88044145351392,Lilian Thuram,0-4-0-8-7-7-13-0-0-0,0-4-4-7-12-7-8-0-0-0,106.11,107.31
+ALL,Hansi Flick,Possession Game,BENCH,DMF,88045755829779,Daniele De Rossi,0-4-0-4-8-8-15-0-0-0,0-7-4-4-8-7-13-0-0-0,105.86,106.39
+ALL,Hansi Flick,Possession Game,BENCH,LCMF,88039581811611,Edgar Davids,0-5-2-4-6-6-16-0-0-0,0-8-4-4-8-6-13-0-0-0,101.69,103.42
+ALL,Hansi Flick,Possession Game,BENCH,RCMF,88044413653830,Bastian Schweinsteiger,0-5-4-8-10-0-12-0-0-0,0-12-8-5-8-0-7-0-0-0,103.97,105.5
+ALL,Hansi Flick,Possession Game,BENCH,LWF,88046292831669,Luis Figo,5-8-8-12-8-0-0-0-0-0,5-3-12-11-8-0-0-0-0-0,108.34,108.71
+ALL,Hansi Flick,Possession Game,BENCH,CF,88046292831745,Didier Drogba,8-0-5-12-8-8-0-0-0-0,10-0-6-12-8-4-0-0-0-0,107.63,107.78
+ALL,Hansi Flick,Possession Game,BENCH,RWF,88047366601026,Lamine Yamal Barcelona,2-4-12-13-6-0-0-0-0-0,4-4-12-11-8-1-0-0-0-0,108.02,108.35
+ALL,Hansi Flick,Possession Game,BENCH,GK,106804025554930,Alisson Becker,0-1-0-0-0-0-0-7-11-12,0-1-0-0-0-4-0-12-8-9,106.5,107.02
+ALL,Arsène Wenger,Possession Game,XI-A,GK,88046292835047,Peter Schmeichel,0-2-0-0-0-0-0-8-12-10,0-1-0-0-0-4-0-12-8-9,107.73,108.5
+ALL,Arsène Wenger,Possession Game,XI-A,LB,88046292699239,Alessandro Costacurta,0-3-0-6-11-6-12-0-0-0,0-4-0-4-12-6-12-0-0-0,103.6,103.71
+ALL,Arsène Wenger,Possession Game,XI-A,LCB,88045755960770,Paolo Maldini,0-4-0-4-6-8-12-0-0-0,0-0-0-4-6-8-13-0-0-0,109.38,109.5
+ALL,Arsène Wenger,Possession Game,XI-A,RCB,88045755964133,Fabio Cannavaro (Italy),0-0-0-5-7-8-12-0-0-0,0-0-0-2-7-8-13-0-0-0,108.42,108.48
+ALL,Arsène Wenger,Possession Game,XI-A,RB,88046292831707,Albert Ferrer,0-2-0-8-8-10-12-0-0-0,0-4-4-5-11-11-8-0-0-0,104.87,105.55
+ALL,Arsène Wenger,Possession Game,XI-A,DMF,106804025634652,Moises Caicedo,0-12-8-7-4-2-8-0-0-0,1-12-8-4-8-1-7-0-0-0,104.12,104.35
+ALL,Arsène Wenger,Possession Game,XI-A,LCMF,88044413653830,Bastian Schweinsteiger,0-5-4-8-10-0-12-0-0-0,0-12-8-5-8-0-7-0-0-0,104.08,105.61
+ALL,Arsène Wenger,Possession Game,XI-A,RCMF,88039581948642,Claude Makelele,0-4-0-4-7-7-15-0-0-0,1-9-8-4-8-7-7-0-0-0,101.1,104.59
+ALL,Arsène Wenger,Possession Game,XI-A,AMF,89138288136169,Andres Iniesta,4-5-8-12-8-0-4-0-0-0,4-8-11-8-8-0-1-0-0-0,107.51,108.37
+ALL,Arsène Wenger,Possession Game,XI-A,LCF,89138556575063,Lionel Messi (Argentina),4-7-8-8-11-3-0-0-0-0,8-0-4-10-12-4-0-0-0-0,104.46,106.02
+ALL,Arsène Wenger,Possession Game,XI-A,RCF,88039045074413,Karl-Heinz Rummenigge,8-0-5-15-4-4-0-0-0-0,10-0-4-12-8-4-0-0-0-0,107.81,108.14
+ALL,Arsène Wenger,Quick Counter,XI-B,GK,88046292835047,Peter Schmeichel,0-2-0-0-0-0-0-8-12-10,0-1-0-0-0-4-0-12-8-9,107.7,108.5
+ALL,Arsène Wenger,Quick Counter,XI-B,LB,88046292699239,Alessandro Costacurta,0-3-0-6-11-6-12-0-0-0,0-4-0-4-12-6-12-0-0-0,103.39,103.71
+ALL,Arsène Wenger,Quick Counter,XI-B,LCB,88045755960770,Paolo Maldini,0-4-0-4-6-8-12-0-0-0,0-0-0-4-6-8-13-0-0-0,109.24,109.37
+ALL,Arsène Wenger,Quick Counter,XI-B,RCB,88045755964133,Fabio Cannavaro (Italy),0-0-0-5-7-8-12-0-0-0,0-0-0-2-7-8-13-0-0-0,108.4,108.47
+ALL,Arsène Wenger,Quick Counter,XI-B,RB,88046292831707,Albert Ferrer,0-2-0-8-8-10-12-0-0-0,0-4-4-5-11-11-8-0-0-0,104.87,105.37
+ALL,Arsène Wenger,Quick Counter,XI-B,DMF,106804025634652,Moises Caicedo,0-12-8-7-4-2-8-0-0-0,1-12-8-4-8-1-7-0-0-0,104.06,104.35
+ALL,Arsène Wenger,Quick Counter,XI-B,LCMF,88044413653830,Bastian Schweinsteiger,0-5-4-8-10-0-12-0-0-0,0-12-8-5-8-0-7-0-0-0,104.0,105.27
+ALL,Arsène Wenger,Quick Counter,XI-B,RCMF,88039581948642,Claude Makelele,0-4-0-4-7-7-15-0-0-0,1-9-8-4-8-7-7-0-0-0,101.1,104.58
+ALL,Arsène Wenger,Quick Counter,XI-B,AMF,89138288136169,Andres Iniesta,4-5-8-12-8-0-4-0-0-0,4-8-11-8-8-0-1-0-0-0,107.34,108.2
+ALL,Arsène Wenger,Quick Counter,XI-B,LCF,89138556575063,Lionel Messi (Argentina),4-7-8-8-11-3-0-0-0-0,8-0-4-10-12-4-0-0-0-0,104.43,106.02
+ALL,Arsène Wenger,Quick Counter,XI-B,RCF,88039045074413,Karl-Heinz Rummenigge,8-0-5-15-4-4-0-0-0-0,10-0-4-12-8-4-0-0-0-0,107.81,108.03
+ALL,Arsène Wenger,Possession Game,BENCH,GK,106763491781983,Thibaut Courtois,0-1-0-0-0-0-0-8-12-11,0-0-0-0-0-4-0-12-8-10,105.42,105.85
+ALL,Arsène Wenger,Possession Game,BENCH,LB,89138288138433,Philipp Lahm,0-5-4-8-10-8-8-0-0-0,0-4-4-6-12-8-8-0-0-0,107.22,107.36
+ALL,Arsène Wenger,Possession Game,BENCH,LCB,89138288270047,Marcel Desailly,0-0-0-4-4-8-14-0-0-0,0-0-0-3-5-9-13-0-0-0,107.95,107.66
+ALL,Arsène Wenger,Possession Game,BENCH,RCB,88040387251641,Carles Puyol,0-0-0-3-11-8-12-0-0-0,0-0-0-3-11-9-11-0-0-0,106.25,106.05
+ALL,Arsène Wenger,Possession Game,BENCH,RB,88044145351392,Lilian Thuram,0-4-0-8-7-7-13-0-0-0,0-4-4-7-12-7-8-0-0-0,106.11,107.31
+ALL,Arsène Wenger,Possession Game,BENCH,DMF,88044145348029,Patrick Vieira,0-4-0-4-8-4-16-0-0-0,0-8-4-4-8-4-13-0-0-0,105.95,106.61
+ALL,Arsène Wenger,Possession Game,BENCH,LCMF,88039581811611,Edgar Davids,0-5-2-4-6-6-16-0-0-0,0-8-4-4-8-6-13-0-0-0,101.8,103.53
+ALL,Arsène Wenger,Possession Game,BENCH,RCMF,88046292698013,Clarence Seedorf,0-7-4-8-12-0-10-0-0-0,1-12-8-4-9-0-8-0-0-0,105.73,106.82
+ALL,Arsène Wenger,Possession Game,BENCH,AMF,88046292831706,Dennis Bergkamp,4-8-11-13-3-0-0-0-0-0,4-8-8-14-6-0-0-0-0-0,106.54,106.69
+ALL,Arsène Wenger,Possession Game,BENCH,LCF,88046292831745,Didier Drogba,8-0-5-12-8-8-0-0-0-0,10-0-6-12-8-4-0-0-0-0,107.22,107.37
+ALL,Arsène Wenger,Possession Game,BENCH,RCF,89136140651034,Zlatan Ibrahimović,8-0-3-12-9-8-0-0-0-0,8-0-6-12-10-4-0-0-0-0,109.76,109.85
+ALL,Arsène Wenger,Possession Game,BENCH,GK,106804025554930,Alisson Becker,0-1-0-0-0-0-0-7-11-12,0-1-0-0-0-4-0-12-8-9,106.58,107.1
+ALL,Mikel Arteta,Overload,XI-A,GK,88046292835047,Peter Schmeichel,0-2-0-0-0-0-0-8-12-10,0-1-0-0-0-4-0-12-8-9,107.65,108.42
+ALL,Mikel Arteta,Overload,XI-A,LB,89138288138433,Philipp Lahm,0-5-4-8-10-8-8-0-0-0,0-4-4-6-12-8-8-0-0-0,107.26,107.39
+ALL,Mikel Arteta,Overload,XI-A,LCB,88045755960770,Paolo Maldini,0-4-0-4-6-8-12-0-0-0,0-0-0-4-6-8-13-0-0-0,109.34,109.46
+ALL,Mikel Arteta,Overload,XI-A,RCB,88045755964133,Fabio Cannavaro (Italy),0-0-0-5-7-8-12-0-0-0,0-0-0-2-7-8-13-0-0-0,108.38,108.44
+ALL,Mikel Arteta,Overload,XI-A,RB,88046292831707,Albert Ferrer,0-2-0-8-8-10-12-0-0-0,0-4-4-5-11-11-8-0-0-0,104.91,105.59
+ALL,Mikel Arteta,Overload,XI-A,DMF,88044145348029,Patrick Vieira,0-4-0-4-8-4-16-0-0-0,0-8-4-4-8-4-13-0-0-0,105.88,106.54
+ALL,Mikel Arteta,Overload,XI-A,CMF,88039581948642,Claude Makelele,0-4-0-4-7-7-15-0-0-0,1-9-8-4-8-7-7-0-0-0,101.02,104.51
+ALL,Mikel Arteta,Overload,XI-A,AMF,88046292831706,Dennis Bergkamp,4-8-11-13-3-0-0-0-0-0,4-8-8-14-6-0-0-0-0-0,106.56,106.71
+ALL,Mikel Arteta,Overload,XI-A,LWF,88041460993477,Pavel Nedved,4-8-12-10-5-0-0-0-0-0,4-3-12-11-8-0-0-0-0-0,105.93,106.28
+ALL,Mikel Arteta,Overload,XI-A,CF,89138556575063,Lionel Messi (Argentina),4-7-8-8-11-3-0-0-0-0,8-0-4-10-12-4-0-0-0-0,104.58,106.13
+ALL,Mikel Arteta,Overload,XI-A,RWF,88046292831669,Luis Figo,5-8-8-12-8-0-0-0-0-0,5-3-12-11-8-0-0-0-0-0,108.34,108.71
+ALL,Mikel Arteta,Long Ball Counter,XI-B,GK,88046292835047,Peter Schmeichel,0-2-0-0-0-0-0-8-12-10,0-1-0-0-0-4-0-12-8-9,107.65,108.42
+ALL,Mikel Arteta,Long Ball Counter,XI-B,LB,89138288138433,Philipp Lahm,0-5-4-8-10-8-8-0-0-0,0-4-4-6-12-8-8-0-0-0,107.26,107.39
+ALL,Mikel Arteta,Long Ball Counter,XI-B,LCB,88045755960770,Paolo Maldini,0-4-0-4-6-8-12-0-0-0,0-0-0-4-6-8-13-0-0-0,109.34,109.46
+ALL,Mikel Arteta,Long Ball Counter,XI-B,RCB,88045755964133,Fabio Cannavaro (Italy),0-0-0-5-7-8-12-0-0-0,0-0-0-2-7-8-13-0-0-0,108.38,108.44
+ALL,Mikel Arteta,Long Ball Counter,XI-B,RB,88046292831707,Albert Ferrer,0-2-0-8-8-10-12-0-0-0,0-4-4-5-11-11-8-0-0-0,104.91,105.59
+ALL,Mikel Arteta,Long Ball Counter,XI-B,DMF,88044145348029,Patrick Vieira,0-4-0-4-8-4-16-0-0-0,0-8-4-4-8-4-13-0-0-0,105.88,106.54
+ALL,Mikel Arteta,Long Ball Counter,XI-B,CMF,88039581948642,Claude Makelele,0-4-0-4-7-7-15-0-0-0,1-9-8-4-8-7-7-0-0-0,101.02,104.51
+ALL,Mikel Arteta,Long Ball Counter,XI-B,AMF,88046292831706,Dennis Bergkamp,4-8-11-13-3-0-0-0-0-0,4-8-8-14-6-0-0-0-0-0,106.56,106.71
+ALL,Mikel Arteta,Long Ball Counter,XI-B,LWF,88041460993477,Pavel Nedved,4-8-12-10-5-0-0-0-0-0,4-3-12-11-8-0-0-0-0-0,105.93,106.28
+ALL,Mikel Arteta,Long Ball Counter,XI-B,CF,89138556575063,Lionel Messi (Argentina),4-7-8-8-11-3-0-0-0-0,8-0-4-10-12-4-0-0-0-0,104.58,106.13
+ALL,Mikel Arteta,Long Ball Counter,XI-B,RWF,88046292831669,Luis Figo,5-8-8-12-8-0-0-0-0-0,5-3-12-11-8-0-0-0-0-0,108.34,108.71
+ALL,Mikel Arteta,Overload,BENCH,GK,106763491781983,Thibaut Courtois,0-1-0-0-0-0-0-8-12-11,0-0-0-0-0-4-0-12-8-10,105.34,105.77
+ALL,Mikel Arteta,Overload,BENCH,LB,88046292699239,Alessandro Costacurta,0-3-0-6-11-6-12-0-0-0,0-4-0-4-12-6-12-0-0-0,103.64,103.75
+ALL,Mikel Arteta,Overload,BENCH,LCB,89138288270047,Marcel Desailly,0-0-0-4-4-8-14-0-0-0,0-0-0-3-5-9-13-0-0-0,107.91,107.62
+ALL,Mikel Arteta,Overload,BENCH,RCB,88040387251641,Carles Puyol,0-0-0-3-11-8-12-0-0-0,0-0-0-3-11-9-11-0-0-0,106.21,106.0
+ALL,Mikel Arteta,Overload,BENCH,RB,88044145351392,Lilian Thuram,0-4-0-8-7-7-13-0-0-0,0-4-4-7-12-7-8-0-0-0,106.15,107.34
+ALL,Mikel Arteta,Overload,BENCH,DMF,88045755829779,Daniele De Rossi,0-4-0-4-8-8-15-0-0-0,0-7-4-4-8-7-13-0-0-0,105.86,106.39
+ALL,Mikel Arteta,Overload,BENCH,CMF,88039581811611,Edgar Davids,0-5-2-4-6-6-16-0-0-0,0-8-4-4-8-6-13-0-0-0,101.71,103.45
+ALL,Mikel Arteta,Overload,BENCH,AMF,89138288136169,Andres Iniesta,4-5-8-12-8-0-4-0-0-0,4-8-11-8-8-0-1-0-0-0,107.53,108.4
+ALL,Mikel Arteta,Overload,BENCH,LWF,88045755863174,Eden Hazard,2-8-8-12-8-0-0-0-0-0,4-4-12-10-8-0-0-0-0-0,109.08,109.08
+ALL,Mikel Arteta,Overload,BENCH,CF,88046292831745,Didier Drogba,8-0-5-12-8-8-0-0-0-0,10-0-6-12-8-4-0-0-0-0,107.33,107.48
+ALL,Mikel Arteta,Overload,BENCH,RWF,88047366601026,Lamine Yamal Barcelona,2-4-12-13-6-0-0-0-0-0,4-4-12-11-8-1-0-0-0-0,108.02,108.35
+ALL,Mikel Arteta,Overload,BENCH,GK,106804025554930,Alisson Becker,0-1-0-0-0-0-0-7-11-12,0-1-0-0-0-4-0-12-8-9,106.5,107.02
+ALL,Jürgen Klopp,Quick Counter,XI-A,GK,88046292835047,Peter Schmeichel,0-2-0-0-0-0-0-8-12-10,0-1-0-0-0-4-0-12-8-9,107.66,108.43
+ALL,Jürgen Klopp,Quick Counter,XI-A,LB,89138288138433,Philipp Lahm,0-5-4-8-10-8-8-0-0-0,0-4-4-6-12-8-8-0-0-0,107.48,107.61
+ALL,Jürgen Klopp,Quick Counter,XI-A,LCB,88045755960770,Paolo Maldini,0-4-0-4-6-8-12-0-0-0,0-0-0-4-6-8-13-0-0-0,109.67,109.79
+ALL,Jürgen Klopp,Quick Counter,XI-A,RCB,88045755964133,Fabio Cannavaro (Italy),0-0-0-5-7-8-12-0-0-0,0-0-0-2-7-8-13-0-0-0,108.7,108.77
+ALL,Jürgen Klopp,Quick Counter,XI-A,RB,88046292831707,Albert Ferrer,0-2-0-8-8-10-12-0-0-0,0-4-4-5-11-11-8-0-0-0,105.13,105.81
+ALL,Jürgen Klopp,Quick Counter,XI-A,DMF,106804025634652,Moises Caicedo,0-12-8-7-4-2-8-0-0-0,1-12-8-4-8-1-7-0-0-0,104.36,104.6
+ALL,Jürgen Klopp,Quick Counter,XI-A,LCMF,88039581948642,Claude Makelele,0-4-0-4-7-7-15-0-0-0,1-9-8-4-8-7-7-0-0-0,101.1,104.6
+ALL,Jürgen Klopp,Quick Counter,XI-A,RCMF,88039581945277,Patrick Vieira Arsenal,0-4-2-4-8-5-16-0-0-0,0-8-7-4-8-5-12-0-0-0,100.83,103.37
+ALL,Jürgen Klopp,Quick Counter,XI-A,LWF,88041460993477,Pavel Nedved,4-8-12-10-5-0-0-0-0-0,4-3-12-11-8-0-0-0-0-0,105.67,106.02
+ALL,Jürgen Klopp,Quick Counter,XI-A,CF,88039045074413,Karl-Heinz Rummenigge,8-0-5-15-4-4-0-0-0-0,10-0-4-12-8-4-0-0-0-0,107.69,108.02
+ALL,Jürgen Klopp,Quick Counter,XI-A,RWF,88047366601026,Lamine Yamal Barcelona,2-4-12-13-6-0-0-0-0-0,4-4-12-11-8-1-0-0-0-0,107.76,108.09
+ALL,Jürgen Klopp,Overload,XI-B,GK,88046292835047,Peter Schmeichel,0-2-0-0-0-0-0-8-12-10,0-1-0-0-0-4-0-12-8-9,106.66,107.1
+ALL,Jürgen Klopp,Overload,XI-B,LB,89138288138433,Philipp Lahm,0-5-4-8-10-8-8-0-0-0,0-4-4-6-12-8-8-0-0-0,106.24,106.38
+ALL,Jürgen Klopp,Overload,XI-B,LCB,88045755960770,Paolo Maldini,0-4-0-4-6-8-12-0-0-0,0-0-0-4-6-8-13-0-0-0,108.53,108.66
+ALL,Jürgen Klopp,Overload,XI-B,RCB,88045755964133,Fabio Cannavaro (Italy),0-0-0-5-7-8-12-0-0-0,0-0-0-2-7-8-13-0-0-0,107.45,107.52
+ALL,Jürgen Klopp,Overload,XI-B,RB,88046292831707,Albert Ferrer,0-2-0-8-8-10-12-0-0-0,0-4-4-5-11-11-8-0-0-0,104.09,104.73
+ALL,Jürgen Klopp,Overload,XI-B,DMF,106804025634652,Moises Caicedo,0-12-8-7-4-2-8-0-0-0,1-12-8-4-8-1-7-0-0-0,103.09,103.29
+ALL,Jürgen Klopp,Overload,XI-B,LCMF,88039581948642,Claude Makelele,0-4-0-4-7-7-15-0-0-0,1-9-8-4-8-7-7-0-0-0,100.21,103.19
+ALL,Jürgen Klopp,Overload,XI-B,RCMF,88039581945277,Patrick Vieira Arsenal,0-4-2-4-8-5-16-0-0-0,0-8-7-4-8-5-12-0-0-0,100.19,102.32
+ALL,Jürgen Klopp,Overload,XI-B,LWF,88041460993477,Pavel Nedved,4-8-12-10-5-0-0-0-0-0,4-3-12-11-8-0-0-0-0-0,104.33,104.85
+ALL,Jürgen Klopp,Overload,XI-B,CF,88039045074413,Karl-Heinz Rummenigge,8-0-5-15-4-4-0-0-0-0,10-0-4-12-8-4-0-0-0-0,106.45,106.78
+ALL,Jürgen Klopp,Overload,XI-B,RWF,88047366601026,Lamine Yamal Barcelona,2-4-12-13-6-0-0-0-0-0,4-4-12-11-8-1-0-0-0-0,106.57,106.91
+ALL,Jürgen Klopp,Quick Counter,BENCH,GK,106804025554930,Alisson Becker,0-1-0-0-0-0-0-7-11-12,0-1-0-0-0-4-0-12-8-9,106.51,107.03
+ALL,Jürgen Klopp,Quick Counter,BENCH,LB,88046292699239,Alessandro Costacurta,0-3-0-6-11-6-12-0-0-0,0-4-0-4-12-6-12-0-0-0,103.86,103.97
+ALL,Jürgen Klopp,Quick Counter,BENCH,LCB,89138288270047,Marcel Desailly,0-0-0-4-4-8-14-0-0-0,0-0-0-3-5-9-13-0-0-0,108.24,107.95
+ALL,Jürgen Klopp,Quick Counter,BENCH,RCB,88040387251641,Carles Puyol,0-0-0-3-11-8-12-0-0-0,0-0-0-3-11-9-11-0-0-0,106.54,106.33
+ALL,Jürgen Klopp,Quick Counter,BENCH,RB,88044145351392,Lilian Thuram,0-4-0-8-7-7-13-0-0-0,0-4-4-7-12-7-8-0-0-0,106.37,107.56
+ALL,Jürgen Klopp,Quick Counter,BENCH,DMF,88045755829779,Daniele De Rossi,0-4-0-4-8-8-15-0-0-0,0-7-4-4-8-7-13-0-0-0,106.17,106.71
+ALL,Jürgen Klopp,Quick Counter,BENCH,LCMF,88039581811611,Edgar Davids,0-5-2-4-6-6-16-0-0-0,0-8-4-4-8-6-13-0-0-0,101.8,103.53
+ALL,Jürgen Klopp,Quick Counter,BENCH,RCMF,88044413653830,Bastian Schweinsteiger,0-5-4-8-10-0-12-0-0-0,0-12-8-5-8-0-7-0-0-0,104.08,105.61
+ALL,Jürgen Klopp,Quick Counter,BENCH,LWF,88045755863174,Eden Hazard,2-8-8-12-8-0-0-0-0-0,4-4-12-10-8-0-0-0-0-0,108.83,108.83
+ALL,Jürgen Klopp,Quick Counter,BENCH,CF,88046292831745,Didier Drogba,8-0-5-12-8-8-0-0-0-0,10-0-6-12-8-4-0-0-0-0,107.1,107.25
+ALL,Jürgen Klopp,Quick Counter,BENCH,RWF,88046292831669,Luis Figo,5-8-8-12-8-0-0-0-0-0,5-3-12-11-8-0-0-0-0-0,108.08,108.45
+ALL,Jürgen Klopp,Quick Counter,BENCH,DMF,106763760292838,Aurélien Tchouameni,0-4-0-4-8-4-16-0-0-0,0-7-4-4-8-5-13-0-0-0,104.04,104.77
+ALL,Cristian Chivu,Out Wide,XI-A,GK,88046292835047,Peter Schmeichel,0-2-0-0-0-0-0-8-12-10,0-1-0-0-0-4-0-12-8-9,107.72,108.49
+ALL,Cristian Chivu,Out Wide,XI-A,LB,89138288138433,Philipp Lahm,0-5-4-8-10-8-8-0-0-0,0-4-4-6-12-8-8-0-0-0,107.34,107.48
+ALL,Cristian Chivu,Out Wide,XI-A,LCB,88045755960770,Paolo Maldini,0-4-0-4-6-8-12-0-0-0,0-0-0-4-6-8-13-0-0-0,109.42,109.54
+ALL,Cristian Chivu,Out Wide,XI-A,RCB,88045755964133,Fabio Cannavaro (Italy),0-0-0-5-7-8-12-0-0-0,0-0-0-2-7-8-13-0-0-0,108.46,108.53
+ALL,Cristian Chivu,Out Wide,XI-A,RB,88046292831707,Albert Ferrer,0-2-0-8-8-10-12-0-0-0,0-4-4-5-11-11-8-0-0-0,104.99,105.68
+ALL,Cristian Chivu,Out Wide,XI-A,DMF,88044145348029,Patrick Vieira,0-4-0-4-8-4-16-0-0-0,0-8-4-4-8-4-13-0-0-0,106.03,106.68
+ALL,Cristian Chivu,Out Wide,XI-A,CMF,106804025634652,Moises Caicedo,0-12-8-7-4-2-8-0-0-0,1-12-8-4-8-1-7-0-0-0,104.52,105.02
+ALL,Cristian Chivu,Out Wide,XI-A,LMF,88041460993477,Pavel Nedved,4-8-12-10-5-0-0-0-0-0,4-3-12-11-8-0-0-0-0-0,106.69,106.12
+ALL,Cristian Chivu,Out Wide,XI-A,RMF,88036360719793,David Beckham,0-11-7-8-9-0-4-0-0-0,4-8-8-8-11-0-1-0-0-0,106.2,106.5
+ALL,Cristian Chivu,Out Wide,XI-A,LCF,89138556575063,Lionel Messi (Argentina),4-7-8-8-11-3-0-0-0-0,8-0-4-10-12-4-0-0-0-0,104.35,105.91
+ALL,Cristian Chivu,Out Wide,XI-A,RCF,88046292831745,Didier Drogba,8-0-5-12-8-8-0-0-0-0,10-0-6-12-8-4-0-0-0-0,107.11,107.26
+ALL,Cristian Chivu,Long Ball,XI-B,GK,88046292835047,Peter Schmeichel,0-2-0-0-0-0-0-8-12-10,0-1-0-0-0-4-0-12-8-9,107.72,108.49
+ALL,Cristian Chivu,Long Ball,XI-B,LB,89138288138433,Philipp Lahm,0-5-4-8-10-8-8-0-0-0,0-4-4-6-12-8-8-0-0-0,107.34,107.48
+ALL,Cristian Chivu,Long Ball,XI-B,LCB,88045755960770,Paolo Maldini,0-4-0-4-6-8-12-0-0-0,0-0-0-4-6-8-13-0-0-0,109.42,109.54
+ALL,Cristian Chivu,Long Ball,XI-B,RCB,88045755964133,Fabio Cannavaro (Italy),0-0-0-5-7-8-12-0-0-0,0-0-0-2-7-8-13-0-0-0,108.46,108.53
+ALL,Cristian Chivu,Long Ball,XI-B,RB,88046292831707,Albert Ferrer,0-2-0-8-8-10-12-0-0-0,0-4-4-5-11-11-8-0-0-0,104.99,105.68
+ALL,Cristian Chivu,Long Ball,XI-B,DMF,88044145348029,Patrick Vieira,0-4-0-4-8-4-16-0-0-0,0-8-4-4-8-4-13-0-0-0,106.03,106.68
+ALL,Cristian Chivu,Long Ball,XI-B,CMF,106804025634652,Moises Caicedo,0-12-8-7-4-2-8-0-0-0,1-12-8-4-8-1-7-0-0-0,104.52,105.02
+ALL,Cristian Chivu,Long Ball,XI-B,LMF,88041460993477,Pavel Nedved,4-8-12-10-5-0-0-0-0-0,4-3-12-11-8-0-0-0-0-0,106.69,106.12
+ALL,Cristian Chivu,Long Ball,XI-B,RMF,88036360719793,David Beckham,0-11-7-8-9-0-4-0-0-0,4-8-8-8-11-0-1-0-0-0,106.2,106.5
+ALL,Cristian Chivu,Long Ball,XI-B,LCF,89138556575063,Lionel Messi (Argentina),4-7-8-8-11-3-0-0-0-0,8-0-4-10-12-4-0-0-0-0,104.35,105.91
+ALL,Cristian Chivu,Long Ball,XI-B,RCF,88046292831745,Didier Drogba,8-0-5-12-8-8-0-0-0-0,10-0-6-12-8-4-0-0-0-0,107.11,107.26
+ALL,Cristian Chivu,Out Wide,BENCH,GK,106763491781983,Thibaut Courtois,0-1-0-0-0-0-0-8-12-11,0-0-0-0-0-4-0-12-8-10,105.4,105.84
+ALL,Cristian Chivu,Out Wide,BENCH,LB,106804025623648,Josko Gvardiol,0-7-4-11-11-0-8-0-0-0,0-4-4-11-12-3-8-0-0-0,104.52,104.61
+ALL,Cristian Chivu,Out Wide,BENCH,LCB,89138288270047,Marcel Desailly,0-0-0-4-4-8-14-0-0-0,0-0-0-3-5-9-13-0-0-0,107.99,107.7
+ALL,Cristian Chivu,Out Wide,BENCH,RCB,88040387251641,Carles Puyol,0-0-0-3-11-8-12-0-0-0,0-0-0-3-11-9-11-0-0-0,106.29,106.09
+ALL,Cristian Chivu,Out Wide,BENCH,RB,88044145351392,Lilian Thuram,0-4-0-8-7-7-13-0-0-0,0-4-4-7-12-7-8-0-0-0,106.23,107.43
+ALL,Cristian Chivu,Out Wide,BENCH,DMF,88039581948642,Claude Makelele,0-4-0-4-7-7-15-0-0-0,1-9-8-4-8-7-7-0-0-0,106.04,105.97
+ALL,Cristian Chivu,Out Wide,BENCH,CMF,88039581811611,Edgar Davids,0-5-2-4-6-6-16-0-0-0,0-8-4-4-8-6-13-0-0-0,101.88,103.62
+ALL,Cristian Chivu,Out Wide,BENCH,LMF,88046292698013,Clarence Seedorf,0-7-4-8-12-0-10-0-0-0,1-12-8-4-9-0-8-0-0-0,105.7,106.48
+ALL,Cristian Chivu,Out Wide,BENCH,RMF,89138556700485,Jude Bellingham,4-5-8-12-8-0-4-0-0-0,4-8-8-13-5-0-0-0-0-0,107.66,107.77
+ALL,Cristian Chivu,Out Wide,BENCH,LCF,89136140651034,Zlatan Ibrahimović,8-0-3-12-9-8-0-0-0-0,8-0-6-12-10-4-0-0-0-0,109.65,109.74
+ALL,Cristian Chivu,Out Wide,BENCH,RCF,88045487427597,Diego Costa,7-0-4-12-8-8-0-0-0-0,8-0-4-11-9-7-0-0-0-0,107.92,107.93
+ALL,Cristian Chivu,Out Wide,BENCH,GK,106804025554930,Alisson Becker,0-1-0-0-0-0-0-7-11-12,0-1-0-0-0-4-0-12-8-9,106.57,107.08
+ALL,José Mourinho,Long Ball Counter,XI-A,GK,88046292835047,Peter Schmeichel,0-2-0-0-0-0-0-8-12-10,0-1-0-0-0-4-0-12-8-9,107.65,108.42
+ALL,José Mourinho,Long Ball Counter,XI-A,LB,89138288138433,Philipp Lahm,0-5-4-8-10-8-8-0-0-0,0-4-4-6-12-8-8-0-0-0,107.2,107.33
+ALL,José Mourinho,Long Ball Counter,XI-A,LCB,88045755960770,Paolo Maldini,0-4-0-4-6-8-12-0-0-0,0-0-0-4-6-8-13-0-0-0,109.42,109.54
+ALL,José Mourinho,Long Ball Counter,XI-A,RCB,88045755964133,Fabio Cannavaro (Italy),0-0-0-5-7-8-12-0-0-0,0-0-0-2-7-8-13-0-0-0,108.46,108.53
+ALL,José Mourinho,Long Ball Counter,XI-A,RB,88046292831707,Albert Ferrer,0-2-0-8-8-10-12-0-0-0,0-4-4-5-11-11-8-0-0-0,104.84,105.53
+ALL,José Mourinho,Long Ball Counter,XI-A,DMF,88044145348029,Patrick Vieira,0-4-0-4-8-4-16-0-0-0,0-8-4-4-8-4-13-0-0-0,105.92,106.57
+ALL,José Mourinho,Long Ball Counter,XI-A,CMF,88039581948642,Claude Makelele,0-4-0-4-7-7-15-0-0-0,1-9-8-4-8-7-7-0-0-0,100.93,104.42
+ALL,José Mourinho,Long Ball Counter,XI-A,AMF,88045755960774,Tomas Rosicky,7-8-8-10-7-0-0-0-0-0,7-6-8-11-7-0-1-0-0-0,106.56,106.39
+ALL,José Mourinho,Long Ball Counter,XI-A,LWF,88041460993477,Pavel Nedved,4-8-12-10-5-0-0-0-0-0,4-3-12-11-8-0-0-0-0-0,105.78,106.13
+ALL,José Mourinho,Long Ball Counter,XI-A,CF,89138556575063,Lionel Messi (Argentina),4-7-8-8-11-3-0-0-0-0,8-0-4-10-12-4-0-0-0-0,104.67,106.23
+ALL,José Mourinho,Long Ball Counter,XI-A,RWF,88046292831669,Luis Figo,5-8-8-12-8-0-0-0-0-0,5-3-12-11-8-0-0-0-0-0,108.19,108.56
+ALL,José Mourinho,Quick Counter,XI-B,GK,88046292835047,Peter Schmeichel,0-2-0-0-0-0-0-8-12-10,0-1-0-0-0-4-0-12-8-9,106.65,107.09
+ALL,José Mourinho,Quick Counter,XI-B,LB,89138288138433,Philipp Lahm,0-5-4-8-10-8-8-0-0-0,0-4-4-6-12-8-8-0-0-0,105.96,106.1
+ALL,José Mourinho,Quick Counter,XI-B,LCB,88045755960770,Paolo Maldini,0-4-0-4-6-8-12-0-0-0,0-0-0-4-6-8-13-0-0-0,108.29,108.41
+ALL,José Mourinho,Quick Counter,XI-B,RCB,88045755964133,Fabio Cannavaro (Italy),0-0-0-5-7-8-12-0-0-0,0-0-0-2-7-8-13-0-0-0,107.14,107.2
+ALL,José Mourinho,Quick Counter,XI-B,RB,88046292831707,Albert Ferrer,0-2-0-8-8-10-12-0-0-0,0-4-4-5-11-11-8-0-0-0,103.8,104.39
+ALL,José Mourinho,Quick Counter,XI-B,DMF,88044145348029,Patrick Vieira,0-4-0-4-8-4-16-0-0-0,0-8-4-4-8-4-13-0-0-0,105.11,105.43
+ALL,José Mourinho,Quick Counter,XI-B,CMF,88039581948642,Claude Makelele,0-4-0-4-7-7-15-0-0-0,1-9-8-4-8-7-7-0-0-0,99.92,102.9
+ALL,José Mourinho,Quick Counter,XI-B,AMF,88045755960774,Tomas Rosicky,7-8-8-10-7-0-0-0-0-0,7-6-8-11-7-0-1-0-0-0,105.22,104.87
+ALL,José Mourinho,Quick Counter,XI-B,LWF,88041460993477,Pavel Nedved,4-8-12-10-5-0-0-0-0-0,4-3-12-11-8-0-0-0-0-0,104.44,104.96
+ALL,José Mourinho,Quick Counter,XI-B,CF,89138556575063,Lionel Messi (Argentina),4-7-8-8-11-3-0-0-0-0,8-0-4-10-12-4-0-0-0-0,103.34,104.95
+ALL,José Mourinho,Quick Counter,XI-B,RWF,88046292831669,Luis Figo,5-8-8-12-8-0-0-0-0-0,5-3-12-11-8-0-0-0-0-0,106.64,107.01
+ALL,José Mourinho,Long Ball Counter,BENCH,GK,106804025554930,Alisson Becker,0-1-0-0-0-0-0-7-11-12,0-1-0-0-0-4-0-12-8-9,106.5,107.02
+ALL,José Mourinho,Long Ball Counter,BENCH,LB,88046292699239,Alessandro Costacurta,0-3-0-6-11-6-12-0-0-0,0-4-0-4-12-6-12-0-0-0,103.58,103.69
+ALL,José Mourinho,Long Ball Counter,BENCH,LCB,89138288270047,Marcel Desailly,0-0-0-4-4-8-14-0-0-0,0-0-0-3-5-9-13-0-0-0,107.99,107.7
+ALL,José Mourinho,Long Ball Counter,BENCH,RCB,88040387251641,Carles Puyol,0-0-0-3-11-8-12-0-0-0,0-0-0-3-11-9-11-0-0-0,106.29,106.09
+ALL,José Mourinho,Long Ball Counter,BENCH,RB,88044145351392,Lilian Thuram,0-4-0-8-7-7-13-0-0-0,0-4-4-7-12-7-8-0-0-0,106.09,107.28
+ALL,José Mourinho,Long Ball Counter,BENCH,DMF,88045755829779,Daniele De Rossi,0-4-0-4-8-8-15-0-0-0,0-7-4-4-8-7-13-0-0-0,105.89,106.43
+ALL,José Mourinho,Long Ball Counter,BENCH,CMF,88039581811611,Edgar Davids,0-5-2-4-6-6-16-0-0-0,0-8-4-4-8-6-13-0-0-0,101.62,103.36
+ALL,José Mourinho,Long Ball Counter,BENCH,AMF,88046292831706,Dennis Bergkamp,4-8-11-13-3-0-0-0-0-0,4-8-8-14-6-0-0-0-0-0,106.47,106.61
+ALL,José Mourinho,Long Ball Counter,BENCH,LWF,88045755863174,Eden Hazard,2-8-8-12-8-0-0-0-0-0,4-4-12-10-8-0-0-0-0-0,108.94,108.94
+ALL,José Mourinho,Long Ball Counter,BENCH,CF,88046292831745,Didier Drogba,8-0-5-12-8-8-0-0-0-0,10-0-6-12-8-4-0-0-0-0,107.43,107.58
+ALL,José Mourinho,Long Ball Counter,BENCH,RWF,88047366601026,Lamine Yamal Barcelona,2-4-12-13-6-0-0-0-0-0,4-4-12-11-8-1-0-0-0-0,107.87,108.2
+ALL,José Mourinho,Long Ball Counter,BENCH,GK,106763491781983,Thibaut Courtois,0-1-0-0-0-0-0-8-12-11,0-0-0-0-0-4-0-12-8-10,105.34,105.77
+ALL,Niko Kovač,Possession Game,XI-A,GK,88046292835047,Peter Schmeichel,0-2-0-0-0-0-0-8-12-10,0-1-0-0-0-4-0-12-8-9,107.66,108.43
+ALL,Niko Kovač,Possession Game,XI-A,LB,89138288138433,Philipp Lahm,0-5-4-8-10-8-8-0-0-0,0-4-4-6-12-8-8-0-0-0,107.25,107.38
+ALL,Niko Kovač,Possession Game,XI-A,LCB,88045755960770,Paolo Maldini,0-4-0-4-6-8-12-0-0-0,0-0-0-4-6-8-13-0-0-0,109.35,109.48
+ALL,Niko Kovač,Possession Game,XI-A,RCB,88045755964133,Fabio Cannavaro (Italy),0-0-0-5-7-8-12-0-0-0,0-0-0-2-7-8-13-0-0-0,108.39,108.46
+ALL,Niko Kovač,Possession Game,XI-A,RB,88046292831707,Albert Ferrer,0-2-0-8-8-10-12-0-0-0,0-4-4-5-11-11-8-0-0-0,104.89,105.58
+ALL,Niko Kovač,Possession Game,XI-A,DMF,88044145348029,Patrick Vieira,0-4-0-4-8-4-16-0-0-0,0-8-4-4-8-4-13-0-0-0,105.93,106.58
+ALL,Niko Kovač,Possession Game,XI-A,CMF,106804025634652,Moises Caicedo,0-12-8-7-4-2-8-0-0-0,1-12-8-4-8-1-7-0-0-0,104.34,104.84
+ALL,Niko Kovač,Possession Game,XI-A,SS,89138556575063,Lionel Messi (Argentina),4-7-8-8-11-3-0-0-0-0,8-0-4-10-12-4-0-0-0-0,110.33,109.53
+ALL,Niko Kovač,Possession Game,XI-A,LWF,88041460993477,Pavel Nedved,4-8-12-10-5-0-0-0-0-0,4-3-12-11-8-0-0-0-0-0,105.79,106.15
+ALL,Niko Kovač,Possession Game,XI-A,CF,88046292831745,Didier Drogba,8-0-5-12-8-8-0-0-0-0,10-0-6-12-8-4-0-0-0-0,107.2,107.34
+ALL,Niko Kovač,Possession Game,XI-A,RWF,88047366601026,Lamine Yamal Barcelona,2-4-12-13-6-0-0-0-0-0,4-4-12-11-8-1-0-0-0-0,107.89,108.21
+ALL,Niko Kovač,Out Wide,XI-B,GK,88046292835047,Peter Schmeichel,0-2-0-0-0-0-0-8-12-10,0-1-0-0-0-4-0-12-8-9,107.64,108.43
+ALL,Niko Kovač,Out Wide,XI-B,LB,89138288138433,Philipp Lahm,0-5-4-8-10-8-8-0-0-0,0-4-4-6-12-8-8-0-0-0,107.22,107.38
+ALL,Niko Kovač,Out Wide,XI-B,LCB,88045755960770,Paolo Maldini,0-4-0-4-6-8-12-0-0-0,0-0-0-4-6-8-13-0-0-0,109.22,109.34
+ALL,Niko Kovač,Out Wide,XI-B,RCB,88045755964133,Fabio Cannavaro (Italy),0-0-0-5-7-8-12-0-0-0,0-0-0-2-7-8-13-0-0-0,108.38,108.44
+ALL,Niko Kovač,Out Wide,XI-B,RB,88046292831707,Albert Ferrer,0-2-0-8-8-10-12-0-0-0,0-4-4-5-11-11-8-0-0-0,104.89,105.39
+ALL,Niko Kovač,Out Wide,XI-B,DMF,88044145348029,Patrick Vieira,0-4-0-4-8-4-16-0-0-0,0-8-4-4-8-4-13-0-0-0,105.93,106.58
+ALL,Niko Kovač,Out Wide,XI-B,CMF,106804025634652,Moises Caicedo,0-12-8-7-4-2-8-0-0-0,1-12-8-4-8-1-7-0-0-0,104.26,104.84
+ALL,Niko Kovač,Out Wide,XI-B,SS,89138556575063,Lionel Messi (Argentina),4-7-8-8-11-3-0-0-0-0,8-0-4-10-12-4-0-0-0-0,110.28,109.53
+ALL,Niko Kovač,Out Wide,XI-B,LWF,88041460993477,Pavel Nedved,4-8-12-10-5-0-0-0-0-0,4-3-12-11-8-0-0-0-0-0,105.63,105.99
+ALL,Niko Kovač,Out Wide,XI-B,CF,88046292831745,Didier Drogba,8-0-5-12-8-8-0-0-0-0,10-0-6-12-8-4-0-0-0-0,107.2,107.34
+ALL,Niko Kovač,Out Wide,XI-B,RWF,88047366601026,Lamine Yamal Barcelona,2-4-12-13-6-0-0-0-0-0,4-4-12-11-8-1-0-0-0-0,107.89,108.21
+ALL,Niko Kovač,Possession Game,BENCH,GK,106763491781983,Thibaut Courtois,0-1-0-0-0-0-0-8-12-11,0-0-0-0-0-4-0-12-8-10,105.35,105.79
+ALL,Niko Kovač,Possession Game,BENCH,LB,106804025623648,Josko Gvardiol,0-7-4-11-11-0-8-0-0-0,0-4-4-11-12-3-8-0-0-0,104.42,104.51
+ALL,Niko Kovač,Possession Game,BENCH,LCB,89138288270047,Marcel Desailly,0-0-0-4-4-8-14-0-0-0,0-0-0-3-5-9-13-0-0-0,107.92,107.64
+ALL,Niko Kovač,Possession Game,BENCH,RCB,88040387251641,Carles Puyol,0-0-0-3-11-8-12-0-0-0,0-0-0-3-11-9-11-0-0-0,106.22,106.02
+ALL,Niko Kovač,Possession Game,BENCH,RB,88044145351392,Lilian Thuram,0-4-0-8-7-7-13-0-0-0,0-4-4-7-12-7-8-0-0-0,106.14,107.33
+ALL,Niko Kovač,Possession Game,BENCH,DMF,88039581948642,Claude Makelele,0-4-0-4-7-7-15-0-0-0,1-9-8-4-8-7-7-0-0-0,105.94,105.88
+ALL,Niko Kovač,Possession Game,BENCH,CMF,88039581811611,Edgar Davids,0-5-2-4-6-6-16-0-0-0,0-8-4-4-8-6-13-0-0-0,101.71,103.44
+ALL,Niko Kovač,Possession Game,BENCH,SS,88046292831706,Dennis Bergkamp,4-8-11-13-3-0-0-0-0-0,4-8-8-14-6-0-0-0-0-0,107.57,107.67
+ALL,Niko Kovač,Possession Game,BENCH,LWF,88045755863174,Eden Hazard,2-8-8-12-8-0-0-0-0-0,4-4-12-10-8-0-0-0-0-0,108.95,108.95
+ALL,Niko Kovač,Possession Game,BENCH,CF,89136140651034,Zlatan Ibrahimović,8-0-3-12-9-8-0-0-0-0,8-0-6-12-10-4-0-0-0-0,109.74,109.82
+ALL,Niko Kovač,Possession Game,BENCH,RWF,88046292831669,Luis Figo,5-8-8-12-8-0-0-0-0-0,5-3-12-11-8-0-0-0-0-0,108.2,108.57
+ALL,Niko Kovač,Possession Game,BENCH,GK,106804025554930,Alisson Becker,0-1-0-0-0-0-0-7-11-12,0-1-0-0-0-4-0-12-8-9,106.51,107.03
+ALL,Antonio Conte,Quick Counter,XI-A,GK,88046292835047,Peter Schmeichel,0-2-0-0-0-0-0-8-12-10,0-1-0-0-0-4-0-12-8-9,107.72,108.48
+ALL,Antonio Conte,Quick Counter,XI-A,LB,89138288138433,Philipp Lahm,0-5-4-8-10-8-8-0-0-0,0-4-4-6-12-8-8-0-0-0,107.31,107.44
+ALL,Antonio Conte,Quick Counter,XI-A,LCB,88045755960770,Paolo Maldini,0-4-0-4-6-8-12-0-0-0,0-0-0-4-6-8-13-0-0-0,109.62,109.75
+ALL,Antonio Conte,Quick Counter,XI-A,RCB,88045755964133,Fabio Cannavaro (Italy),0-0-0-5-7-8-12-0-0-0,0-0-0-2-7-8-13-0-0-0,108.66,108.73
+ALL,Antonio Conte,Quick Counter,XI-A,RB,88046292831707,Albert Ferrer,0-2-0-8-8-10-12-0-0-0,0-4-4-5-11-11-8-0-0-0,104.95,105.64
+ALL,Antonio Conte,Quick Counter,XI-A,DMF,88044145348029,Patrick Vieira,0-4-0-4-8-4-16-0-0-0,0-8-4-4-8-4-13-0-0-0,106.05,106.71
+ALL,Antonio Conte,Quick Counter,XI-A,LCMF,88039581948642,Claude Makelele,0-4-0-4-7-7-15-0-0-0,1-9-8-4-8-7-7-0-0-0,100.98,104.47
+ALL,Antonio Conte,Quick Counter,XI-A,RCMF,106804025634652,Moises Caicedo,0-12-8-7-4-2-8-0-0-0,1-12-8-4-8-1-7-0-0-0,104.31,104.81
+ALL,Antonio Conte,Quick Counter,XI-A,LWF,88045755863174,Eden Hazard,2-8-8-12-8-0-0-0-0-0,4-4-12-10-8-0-0-0-0-0,108.84,108.84
+ALL,Antonio Conte,Quick Counter,XI-A,CF,88046292831745,Didier Drogba,8-0-5-12-8-8-0-0-0-0,10-0-6-12-8-4-0-0-0-0,107.19,107.33
+ALL,Antonio Conte,Quick Counter,XI-A,RWF,88047366601026,Lamine Yamal Barcelona,2-4-12-13-6-0-0-0-0-0,4-4-12-11-8-1-0-0-0-0,107.78,108.1
+ALL,Antonio Conte,Out Wide,XI-B,GK,88046292835047,Peter Schmeichel,0-2-0-0-0-0-0-8-12-10,0-1-0-0-0-4-0-12-8-9,107.69,108.48
+ALL,Antonio Conte,Out Wide,XI-B,LB,89138288138433,Philipp Lahm,0-5-4-8-10-8-8-0-0-0,0-4-4-6-12-8-8-0-0-0,107.28,107.44
+ALL,Antonio Conte,Out Wide,XI-B,LCB,88045755960770,Paolo Maldini,0-4-0-4-6-8-12-0-0-0,0-0-0-4-6-8-13-0-0-0,109.49,109.61
+ALL,Antonio Conte,Out Wide,XI-B,RCB,88045755964133,Fabio Cannavaro (Italy),0-0-0-5-7-8-12-0-0-0,0-0-0-2-7-8-13-0-0-0,108.65,108.72
+ALL,Antonio Conte,Out Wide,XI-B,RB,88046292831707,Albert Ferrer,0-2-0-8-8-10-12-0-0-0,0-4-4-5-11-11-8-0-0-0,104.95,105.45
+ALL,Antonio Conte,Out Wide,XI-B,DMF,88044145348029,Patrick Vieira,0-4-0-4-8-4-16-0-0-0,0-8-4-4-8-4-13-0-0-0,106.05,106.71
+ALL,Antonio Conte,Out Wide,XI-B,LCMF,88039581948642,Claude Makelele,0-4-0-4-7-7-15-0-0-0,1-9-8-4-8-7-7-0-0-0,100.98,104.46
+ALL,Antonio Conte,Out Wide,XI-B,RCMF,106804025634652,Moises Caicedo,0-12-8-7-4-2-8-0-0-0,1-12-8-4-8-1-7-0-0-0,104.22,104.81
+ALL,Antonio Conte,Out Wide,XI-B,LWF,88045755863174,Eden Hazard,2-8-8-12-8-0-0-0-0-0,4-4-12-10-8-0-0-0-0-0,108.74,108.84
+ALL,Antonio Conte,Out Wide,XI-B,CF,88046292831745,Didier Drogba,8-0-5-12-8-8-0-0-0-0,10-0-6-12-8-4-0-0-0-0,107.19,107.33
+ALL,Antonio Conte,Out Wide,XI-B,RWF,88047366601026,Lamine Yamal Barcelona,2-4-12-13-6-0-0-0-0-0,4-4-12-11-8-1-0-0-0-0,107.78,108.1
+ALL,Antonio Conte,Quick Counter,BENCH,GK,106763491781983,Thibaut Courtois,0-1-0-0-0-0-0-8-12-11,0-0-0-0-0-4-0-12-8-10,105.4,105.84
+ALL,Antonio Conte,Quick Counter,BENCH,LB,106804025623648,Josko Gvardiol,0-7-4-11-11-0-8-0-0-0,0-4-4-11-12-3-8-0-0-0,104.49,104.57
+ALL,Antonio Conte,Quick Counter,BENCH,LCB,89138288270047,Marcel Desailly,0-0-0-4-4-8-14-0-0-0,0-0-0-3-5-9-13-0-0-0,108.2,107.91
+ALL,Antonio Conte,Quick Counter,BENCH,RCB,88040387251641,Carles Puyol,0-0-0-3-11-8-12-0-0-0,0-0-0-3-11-9-11-0-0-0,106.5,106.29
+ALL,Antonio Conte,Quick Counter,BENCH,RB,88044145351392,Lilian Thuram,0-4-0-8-7-7-13-0-0-0,0-4-4-7-12-7-8-0-0-0,106.2,107.39
+ALL,Antonio Conte,Quick Counter,BENCH,DMF,88045755829779,Daniele De Rossi,0-4-0-4-8-8-15-0-0-0,0-7-4-4-8-7-13-0-0-0,106.03,106.56
+ALL,Antonio Conte,Quick Counter,BENCH,LCMF,88039581811611,Edgar Davids,0-5-2-4-6-6-16-0-0-0,0-8-4-4-8-6-13-0-0-0,101.67,103.41
+ALL,Antonio Conte,Quick Counter,BENCH,RCMF,88044413653830,Bastian Schweinsteiger,0-5-4-8-10-0-12-0-0-0,0-12-8-5-8-0-7-0-0-0,103.96,105.49
+ALL,Antonio Conte,Quick Counter,BENCH,LWF,88046292831669,Luis Figo,5-8-8-12-8-0-0-0-0-0,5-3-12-11-8-0-0-0-0-0,108.09,108.46
+ALL,Antonio Conte,Quick Counter,BENCH,CF,89136140651034,Zlatan Ibrahimović,8-0-3-12-9-8-0-0-0-0,8-0-6-12-10-4-0-0-0-0,109.73,109.81
+ALL,Antonio Conte,Quick Counter,BENCH,RWF,106802415006264,Bukayo Saka,7-4-8-12-7-0-0-0-0-0,7-4-11-8-8-1-0-0-0-0,104.12,104.05
+ALL,Antonio Conte,Quick Counter,BENCH,GK,106804025554930,Alisson Becker,0-1-0-0-0-0-0-7-11-12,0-1-0-0-0-4-0-12-8-9,106.57,107.08
+ALL,R. Rodríguez,Possession Game,XI-A,GK,88046292835047,Peter Schmeichel,0-2-0-0-0-0-0-8-12-10,0-1-0-0-0-4-0-12-8-9,107.62,108.42
+ALL,R. Rodríguez,Possession Game,XI-A,LB,88046292699239,Alessandro Costacurta,0-3-0-6-11-6-12-0-0-0,0-4-0-4-12-6-12-0-0-0,103.33,103.44
+ALL,R. Rodríguez,Possession Game,XI-A,LCB,88045755960770,Paolo Maldini,0-4-0-4-6-8-12-0-0-0,0-0-0-4-6-8-13-0-0-0,109.18,109.3
+ALL,R. Rodríguez,Possession Game,XI-A,RCB,88045755964133,Fabio Cannavaro (Italy),0-0-0-5-7-8-12-0-0-0,0-0-0-2-7-8-13-0-0-0,108.2,108.27
+ALL,R. Rodríguez,Possession Game,XI-A,RB,88046292831707,Albert Ferrer,0-2-0-8-8-10-12-0-0-0,0-4-4-5-11-11-8-0-0-0,104.84,105.34
+ALL,R. Rodríguez,Possession Game,XI-A,DMF,106804025634652,Moises Caicedo,0-12-8-7-4-2-8-0-0-0,1-12-8-4-8-1-7-0-0-0,103.89,104.08
+ALL,R. Rodríguez,Possession Game,XI-A,LCMF,88039581945277,Patrick Vieira Arsenal,0-4-2-4-8-5-16-0-0-0,0-8-7-4-8-5-12-0-0-0,100.56,102.69
+ALL,R. Rodríguez,Possession Game,XI-A,RCMF,88039581948642,Claude Makelele,0-4-0-4-7-7-15-0-0-0,1-9-8-4-8-7-7-0-0-0,100.71,104.09
+ALL,R. Rodríguez,Possession Game,XI-A,AMF,88046292831706,Dennis Bergkamp,4-8-11-13-3-0-0-0-0-0,4-8-8-14-6-0-0-0-0-0,106.16,106.33
+ALL,R. Rodríguez,Possession Game,XI-A,LCF,88046292831745,Didier Drogba,8-0-5-12-8-8-0-0-0-0,10-0-6-12-8-4-0-0-0-0,107.06,107.21
+ALL,R. Rodríguez,Possession Game,XI-A,RCF,88039045074413,Karl-Heinz Rummenigge,8-0-5-15-4-4-0-0-0-0,10-0-4-12-8-4-0-0-0-0,107.58,107.9
+ALL,R. Rodríguez,Overload,XI-B,GK,88046292835047,Peter Schmeichel,0-2-0-0-0-0-0-8-12-10,0-1-0-0-0-4-0-12-8-9,106.82,107.67
+ALL,R. Rodríguez,Overload,XI-B,LB,88046292699239,Alessandro Costacurta,0-3-0-6-11-6-12-0-0-0,0-4-0-4-12-6-12-0-0-0,102.95,103.06
+ALL,R. Rodríguez,Overload,XI-B,LCB,88045755960770,Paolo Maldini,0-4-0-4-6-8-12-0-0-0,0-0-0-4-6-8-13-0-0-0,108.77,108.89
+ALL,R. Rodríguez,Overload,XI-B,RCB,88045755964133,Fabio Cannavaro (Italy),0-0-0-5-7-8-12-0-0-0,0-0-0-2-7-8-13-0-0-0,107.8,107.87
+ALL,R. Rodríguez,Overload,XI-B,RB,88046292831707,Albert Ferrer,0-2-0-8-8-10-12-0-0-0,0-4-4-5-11-11-8-0-0-0,104.08,104.54
+ALL,R. Rodríguez,Overload,XI-B,DMF,106804025634652,Moises Caicedo,0-12-8-7-4-2-8-0-0-0,1-12-8-4-8-1-7-0-0-0,102.81,103.14
+ALL,R. Rodríguez,Overload,XI-B,LCMF,88039581945277,Patrick Vieira Arsenal,0-4-2-4-8-5-16-0-0-0,0-8-7-4-8-5-12-0-0-0,100.41,102.43
+ALL,R. Rodríguez,Overload,XI-B,RCMF,88039581948642,Claude Makelele,0-4-0-4-7-7-15-0-0-0,1-9-8-4-8-7-7-0-0-0,100.11,102.99
+ALL,R. Rodríguez,Overload,XI-B,AMF,88046292831706,Dennis Bergkamp,4-8-11-13-3-0-0-0-0-0,4-8-8-14-6-0-0-0-0-0,105.52,105.6
+ALL,R. Rodríguez,Overload,XI-B,LCF,88046292831745,Didier Drogba,8-0-5-12-8-8-0-0-0-0,10-0-6-12-8-4-0-0-0-0,106.33,106.33
+ALL,R. Rodríguez,Overload,XI-B,RCF,88039045074413,Karl-Heinz Rummenigge,8-0-5-15-4-4-0-0-0-0,10-0-4-12-8-4-0-0-0-0,106.89,107.1
+ALL,R. Rodríguez,Possession Game,BENCH,GK,106763491781983,Thibaut Courtois,0-1-0-0-0-0-0-8-12-11,0-0-0-0-0-4-0-12-8-10,105.32,105.76
+ALL,R. Rodríguez,Possession Game,BENCH,LB,89138288138433,Philipp Lahm,0-5-4-8-10-8-8-0-0-0,0-4-4-6-12-8-8-0-0-0,107.17,107.16
+ALL,R. Rodríguez,Possession Game,BENCH,LCB,89138288270047,Marcel Desailly,0-0-0-4-4-8-14-0-0-0,0-0-0-3-5-9-13-0-0-0,107.65,107.51
+ALL,R. Rodríguez,Possession Game,BENCH,RCB,88040387251641,Carles Puyol,0-0-0-3-11-8-12-0-0-0,0-0-0-3-11-9-11-0-0-0,106.16,105.95
+ALL,R. Rodríguez,Possession Game,BENCH,RB,88044145351392,Lilian Thuram,0-4-0-8-7-7-13-0-0-0,0-4-4-7-12-7-8-0-0-0,105.94,107.16
+ALL,R. Rodríguez,Possession Game,BENCH,DMF,106763760292838,Aurélien Tchouameni,0-4-0-4-8-4-16-0-0-0,0-7-4-4-8-5-13-0-0-0,103.66,104.27
+ALL,R. Rodríguez,Possession Game,BENCH,LCMF,88039581811611,Edgar Davids,0-5-2-4-6-6-16-0-0-0,0-8-4-4-8-6-13-0-0-0,101.26,103.26
+ALL,R. Rodríguez,Possession Game,BENCH,RCMF,88044413653830,Bastian Schweinsteiger,0-5-4-8-10-0-12-0-0-0,0-12-8-5-8-0-7-0-0-0,103.79,105.0
+ALL,R. Rodríguez,Possession Game,BENCH,AMF,89138288136169,Andres Iniesta,4-5-8-12-8-0-4-0-0-0,4-8-11-8-8-0-1-0-0-0,107.08,107.77
+ALL,R. Rodríguez,Possession Game,BENCH,LCF,89136140651034,Zlatan Ibrahimović,8-0-3-12-9-8-0-0-0-0,8-0-6-12-10-4-0-0-0-0,109.73,109.75
+ALL,R. Rodríguez,Possession Game,BENCH,RCF,89138556575063,Lionel Messi (Argentina),4-7-8-8-11-3-0-0-0-0,8-0-4-10-12-4-0-0-0-0,104.03,105.94
+ALL,R. Rodríguez,Possession Game,BENCH,GK,106804025554930,Alisson Becker,0-1-0-0-0-0-0-7-11-12,0-1-0-0-0-4-0-12-8-9,106.46,106.98
+ALL,Didier Deschamps,Long Ball Counter,XI-A,GK,88046292835047,Peter Schmeichel,0-2-0-0-0-0-0-8-12-10,0-1-0-0-0-4-0-12-8-9,107.65,108.44
+ALL,Didier Deschamps,Long Ball Counter,XI-A,LB,89138288138433,Philipp Lahm,0-5-4-8-10-8-8-0-0-0,0-4-4-6-12-8-8-0-0-0,107.42,107.58
+ALL,Didier Deschamps,Long Ball Counter,XI-A,LCB,88045755960770,Paolo Maldini,0-4-0-4-6-8-12-0-0-0,0-0-0-4-6-8-13-0-0-0,109.34,109.46
+ALL,Didier Deschamps,Long Ball Counter,XI-A,RCB,88045755964133,Fabio Cannavaro (Italy),0-0-0-5-7-8-12-0-0-0,0-0-0-2-7-8-13-0-0-0,108.5,108.56
+ALL,Didier Deschamps,Long Ball Counter,XI-A,RB,88033139494357,Javier Zanetti,0-6-8-8-8-6-8-0-0-0,0-4-8-4-12-6-8-0-0-0,103.61,103.84
+ALL,Didier Deschamps,Long Ball Counter,XI-A,DMF,88044145348029,Patrick Vieira,0-4-0-4-8-4-16-0-0-0,0-8-4-4-8-4-13-0-0-0,105.96,106.62
+ALL,Didier Deschamps,Long Ball Counter,XI-A,CMF,88039581948642,Claude Makelele,0-4-0-4-7-7-15-0-0-0,1-9-8-4-8-7-7-0-0-0,101.05,104.53
+ALL,Didier Deschamps,Long Ball Counter,XI-A,LAMF,88041460993477,Pavel Nedved,4-8-12-10-5-0-0-0-0-0,4-3-12-11-8-0-0-0-0-0,105.61,104.53
+ALL,Didier Deschamps,Long Ball Counter,XI-A,RAMF,89138556700485,Jude Bellingham,4-5-8-12-8-0-4-0-0-0,4-8-8-13-5-0-0-0-0-0,106.79,107.38
+ALL,Didier Deschamps,Long Ball Counter,XI-A,LCF,88046292831745,Didier Drogba,8-0-5-12-8-8-0-0-0-0,10-0-6-12-8-4-0-0-0-0,107.28,107.43
+ALL,Didier Deschamps,Long Ball Counter,XI-A,RCF,88039045074413,Karl-Heinz Rummenigge,8-0-5-15-4-4-0-0-0-0,10-0-4-12-8-4-0-0-0-0,107.87,108.09
+ALL,Didier Deschamps,Possession Game,XI-B,GK,88046292835047,Peter Schmeichel,0-2-0-0-0-0-0-8-12-10,0-1-0-0-0-4-0-12-8-9,107.65,108.44
+ALL,Didier Deschamps,Possession Game,XI-B,LB,89138288138433,Philipp Lahm,0-5-4-8-10-8-8-0-0-0,0-4-4-6-12-8-8-0-0-0,107.42,107.58
+ALL,Didier Deschamps,Possession Game,XI-B,LCB,88045755960770,Paolo Maldini,0-4-0-4-6-8-12-0-0-0,0-0-0-4-6-8-13-0-0-0,109.34,109.46
+ALL,Didier Deschamps,Possession Game,XI-B,RCB,88045755964133,Fabio Cannavaro (Italy),0-0-0-5-7-8-12-0-0-0,0-0-0-2-7-8-13-0-0-0,108.5,108.56
+ALL,Didier Deschamps,Possession Game,XI-B,RB,88033139494357,Javier Zanetti,0-6-8-8-8-6-8-0-0-0,0-4-8-4-12-6-8-0-0-0,103.61,103.84
+ALL,Didier Deschamps,Possession Game,XI-B,DMF,88044145348029,Patrick Vieira,0-4-0-4-8-4-16-0-0-0,0-8-4-4-8-4-13-0-0-0,105.96,106.62
+ALL,Didier Deschamps,Possession Game,XI-B,CMF,88039581948642,Claude Makelele,0-4-0-4-7-7-15-0-0-0,1-9-8-4-8-7-7-0-0-0,101.05,104.53
+ALL,Didier Deschamps,Possession Game,XI-B,LAMF,88041460993477,Pavel Nedved,4-8-12-10-5-0-0-0-0-0,4-3-12-11-8-0-0-0-0-0,105.61,104.53
+ALL,Didier Deschamps,Possession Game,XI-B,RAMF,89138556700485,Jude Bellingham,4-5-8-12-8-0-4-0-0-0,4-8-8-13-5-0-0-0-0-0,106.79,107.38
+ALL,Didier Deschamps,Possession Game,XI-B,LCF,88046292831745,Didier Drogba,8-0-5-12-8-8-0-0-0-0,10-0-6-12-8-4-0-0-0-0,107.28,107.43
+ALL,Didier Deschamps,Possession Game,XI-B,RCF,88039045074413,Karl-Heinz Rummenigge,8-0-5-15-4-4-0-0-0-0,10-0-4-12-8-4-0-0-0-0,107.87,108.09
+ALL,Didier Deschamps,Long Ball Counter,BENCH,GK,106763491781983,Thibaut Courtois,0-1-0-0-0-0-0-8-12-11,0-0-0-0-0-4-0-12-8-10,105.35,105.79
+ALL,Didier Deschamps,Long Ball Counter,BENCH,LB,88046292699239,Alessandro Costacurta,0-3-0-6-11-6-12-0-0-0,0-4-0-4-12-6-12-0-0-0,103.61,103.93
+ALL,Didier Deschamps,Long Ball Counter,BENCH,LCB,89138288270047,Marcel Desailly,0-0-0-4-4-8-14-0-0-0,0-0-0-3-5-9-13-0-0-0,107.83,107.75
+ALL,Didier Deschamps,Long Ball Counter,BENCH,RCB,88040387251641,Carles Puyol,0-0-0-3-11-8-12-0-0-0,0-0-0-3-11-9-11-0-0-0,106.32,106.11
+ALL,Didier Deschamps,Long Ball Counter,BENCH,RB,88046292831707,Albert Ferrer,0-2-0-8-8-10-12-0-0-0,0-4-4-5-11-11-8-0-0-0,105.09,105.59
+ALL,Didier Deschamps,Long Ball Counter,BENCH,DMF,88045755829779,Daniele De Rossi,0-4-0-4-8-8-15-0-0-0,0-7-4-4-8-7-13-0-0-0,105.82,106.44
+ALL,Didier Deschamps,Long Ball Counter,BENCH,CMF,88039581811611,Edgar Davids,0-5-2-4-6-6-16-0-0-0,0-8-4-4-8-6-13-0-0-0,101.53,103.47
+ALL,Didier Deschamps,Long Ball Counter,BENCH,LAMF,88046292831706,Dennis Bergkamp,4-8-11-13-3-0-0-0-0-0,4-8-8-14-6-0-0-0-0-0,106.38,106.53
+ALL,Didier Deschamps,Long Ball Counter,BENCH,RAMF,89138288136169,Andres Iniesta,4-5-8-12-8-0-4-0-0-0,4-8-11-8-8-0-1-0-0-0,107.36,108.23
+ALL,Didier Deschamps,Long Ball Counter,BENCH,LCF,89136140651034,Zlatan Ibrahimović,8-0-3-12-9-8-0-0-0-0,8-0-6-12-10-4-0-0-0-0,109.83,109.91
+ALL,Didier Deschamps,Long Ball Counter,BENCH,RCF,89138556575063,Lionel Messi (Argentina),4-7-8-8-11-3-0-0-0-0,8-0-4-10-12-4-0-0-0-0,104.49,106.08
+ALL,Didier Deschamps,Long Ball Counter,BENCH,GK,106804025554930,Alisson Becker,0-1-0-0-0-0-0-7-11-12,0-1-0-0-0-4-0-12-8-9,106.49,107.0
+ALL,Xabi Alonso,Quick Counter,XI-A,GK,88046292835047,Peter Schmeichel,0-2-0-0-0-0-0-8-12-10,0-1-0-0-0-4-0-12-8-9,107.64,108.43
+ALL,Xabi Alonso,Quick Counter,XI-A,LB,89138288138433,Philipp Lahm,0-5-4-8-10-8-8-0-0-0,0-4-4-6-12-8-8-0-0-0,107.22,107.38
+ALL,Xabi Alonso,Quick Counter,XI-A,LCB,88045755960770,Paolo Maldini,0-4-0-4-6-8-12-0-0-0,0-0-0-4-6-8-13-0-0-0,109.23,109.35
+ALL,Xabi Alonso,Quick Counter,XI-A,RCB,88045755964133,Fabio Cannavaro (Italy),0-0-0-5-7-8-12-0-0-0,0-0-0-2-7-8-13-0-0-0,108.39,108.46
+ALL,Xabi Alonso,Quick Counter,XI-A,RB,88046292831707,Albert Ferrer,0-2-0-8-8-10-12-0-0-0,0-4-4-5-11-11-8-0-0-0,104.89,105.39
+ALL,Xabi Alonso,Quick Counter,XI-A,DMF,88044145348029,Patrick Vieira,0-4-0-4-8-4-16-0-0-0,0-8-4-4-8-4-13-0-0-0,105.94,106.6
+ALL,Xabi Alonso,Quick Counter,XI-A,CMF,88039581948642,Claude Makelele,0-4-0-4-7-7-15-0-0-0,1-9-8-4-8-7-7-0-0-0,101.06,104.55
+ALL,Xabi Alonso,Quick Counter,XI-A,AMF,88046292831706,Dennis Bergkamp,4-8-11-13-3-0-0-0-0-0,4-8-8-14-6-0-0-0-0-0,106.47,106.61
+ALL,Xabi Alonso,Quick Counter,XI-A,LWF,88041460993477,Pavel Nedved,4-8-12-10-5-0-0-0-0-0,4-3-12-11-8-0-0-0-0-0,105.77,106.12
+ALL,Xabi Alonso,Quick Counter,XI-A,CF,88039045074413,Karl-Heinz Rummenigge,8-0-5-15-4-4-0-0-0-0,10-0-4-12-8-4-0-0-0-0,108.13,108.35
+ALL,Xabi Alonso,Quick Counter,XI-A,RWF,106764028750090,Arda Güler,0-12-10-8-6-0-0-0-0-0,4-4-12-10-8-0-0-0-0-0,103.78,105.51
+ALL,Xabi Alonso,Out Wide,XI-B,GK,88046292835047,Peter Schmeichel,0-2-0-0-0-0-0-8-12-10,0-1-0-0-0-4-0-12-8-9,107.64,108.43
+ALL,Xabi Alonso,Out Wide,XI-B,LB,89138288138433,Philipp Lahm,0-5-4-8-10-8-8-0-0-0,0-4-4-6-12-8-8-0-0-0,107.22,107.38
+ALL,Xabi Alonso,Out Wide,XI-B,LCB,88045755960770,Paolo Maldini,0-4-0-4-6-8-12-0-0-0,0-0-0-4-6-8-13-0-0-0,109.23,109.35
+ALL,Xabi Alonso,Out Wide,XI-B,RCB,88045755964133,Fabio Cannavaro (Italy),0-0-0-5-7-8-12-0-0-0,0-0-0-2-7-8-13-0-0-0,108.39,108.46
+ALL,Xabi Alonso,Out Wide,XI-B,RB,88046292831707,Albert Ferrer,0-2-0-8-8-10-12-0-0-0,0-4-4-5-11-11-8-0-0-0,104.89,105.39
+ALL,Xabi Alonso,Out Wide,XI-B,DMF,88044145348029,Patrick Vieira,0-4-0-4-8-4-16-0-0-0,0-8-4-4-8-4-13-0-0-0,105.94,106.6
+ALL,Xabi Alonso,Out Wide,XI-B,CMF,88039581948642,Claude Makelele,0-4-0-4-7-7-15-0-0-0,1-9-8-4-8-7-7-0-0-0,101.06,104.55
+ALL,Xabi Alonso,Out Wide,XI-B,AMF,88046292831706,Dennis Bergkamp,4-8-11-13-3-0-0-0-0-0,4-8-8-14-6-0-0-0-0-0,106.47,106.61
+ALL,Xabi Alonso,Out Wide,XI-B,LWF,88041460993477,Pavel Nedved,4-8-12-10-5-0-0-0-0-0,4-3-12-11-8-0-0-0-0-0,105.77,106.12
+ALL,Xabi Alonso,Out Wide,XI-B,CF,88039045074413,Karl-Heinz Rummenigge,8-0-5-15-4-4-0-0-0-0,10-0-4-12-8-4-0-0-0-0,108.13,108.35
+ALL,Xabi Alonso,Out Wide,XI-B,RWF,106764028750090,Arda Güler,0-12-10-8-6-0-0-0-0-0,4-4-12-10-8-0-0-0-0-0,103.78,105.51
+ALL,Xabi Alonso,Quick Counter,BENCH,GK,106763491781983,Thibaut Courtois,0-1-0-0-0-0-0-8-12-11,0-0-0-0-0-4-0-12-8-10,105.34,105.77
+ALL,Xabi Alonso,Quick Counter,BENCH,LB,106804025623648,Josko Gvardiol,0-7-4-11-11-0-8-0-0-0,0-4-4-11-12-3-8-0-0-0,104.28,104.51
+ALL,Xabi Alonso,Quick Counter,BENCH,LCB,89138288270047,Marcel Desailly,0-0-0-4-4-8-14-0-0-0,0-0-0-3-5-9-13-0-0-0,107.72,107.64
+ALL,Xabi Alonso,Quick Counter,BENCH,RCB,88040387251641,Carles Puyol,0-0-0-3-11-8-12-0-0-0,0-0-0-3-11-9-11-0-0-0,106.21,106.0
+ALL,Xabi Alonso,Quick Counter,BENCH,RB,88044145351392,Lilian Thuram,0-4-0-8-7-7-13-0-0-0,0-4-4-7-12-7-8-0-0-0,106.01,107.23
+ALL,Xabi Alonso,Quick Counter,BENCH,DMF,88045755829779,Daniele De Rossi,0-4-0-4-8-8-15-0-0-0,0-7-4-4-8-7-13-0-0-0,105.79,106.42
+ALL,Xabi Alonso,Quick Counter,BENCH,CMF,88039581811611,Edgar Davids,0-5-2-4-6-6-16-0-0-0,0-8-4-4-8-6-13-0-0-0,101.54,103.48
+ALL,Xabi Alonso,Quick Counter,BENCH,AMF,89138288136169,Andres Iniesta,4-5-8-12-8-0-4-0-0-0,4-8-11-8-8-0-1-0-0-0,107.45,108.31
+ALL,Xabi Alonso,Quick Counter,BENCH,LWF,88045755863174,Eden Hazard,2-8-8-12-8-0-0-0-0-0,4-4-12-10-8-0-0-0-0-0,108.98,109.08
+ALL,Xabi Alonso,Quick Counter,BENCH,CF,88046292831745,Didier Drogba,8-0-5-12-8-8-0-0-0-0,10-0-6-12-8-4-0-0-0-0,107.54,107.69
+ALL,Xabi Alonso,Quick Counter,BENCH,RWF,88047366601026,Lamine Yamal Barcelona,2-4-12-13-6-0-0-0-0-0,4-4-12-11-8-1-0-0-0-0,108.02,108.35
+ALL,Xabi Alonso,Quick Counter,BENCH,GK,106804025554930,Alisson Becker,0-1-0-0-0-0-0-7-11-12,0-1-0-0-0-4-0-12-8-9,106.47,106.99
+ALL,Pep Guardiola,Out Wide,XI-A,GK,88046292835047,Peter Schmeichel,0-2-0-0-0-0-0-8-12-10,0-1-0-0-0-4-0-12-8-9,107.66,108.43
+ALL,Pep Guardiola,Out Wide,XI-A,LB,88046292699239,Alessandro Costacurta,0-3-0-6-11-6-12-0-0-0,0-4-0-4-12-6-12-0-0-0,103.64,103.75
+ALL,Pep Guardiola,Out Wide,XI-A,LCB,88045755960770,Paolo Maldini,0-4-0-4-6-8-12-0-0-0,0-0-0-4-6-8-13-0-0-0,109.34,109.46
+ALL,Pep Guardiola,Out Wide,XI-A,RCB,88045755964133,Fabio Cannavaro (Italy),0-0-0-5-7-8-12-0-0-0,0-0-0-2-7-8-13-0-0-0,108.38,108.44
+ALL,Pep Guardiola,Out Wide,XI-A,RB,88046292831707,Albert Ferrer,0-2-0-8-8-10-12-0-0-0,0-4-4-5-11-11-8-0-0-0,104.91,105.59
+ALL,Pep Guardiola,Out Wide,XI-A,DMF,88044145348029,Patrick Vieira,0-4-0-4-8-4-16-0-0-0,0-8-4-4-8-4-13-0-0-0,105.93,106.58
+ALL,Pep Guardiola,Out Wide,XI-A,CMF,88039581948642,Claude Makelele,0-4-0-4-7-7-15-0-0-0,1-9-8-4-8-7-7-0-0-0,101.04,104.53
+ALL,Pep Guardiola,Out Wide,XI-A,AMF,88046292831706,Dennis Bergkamp,4-8-11-13-3-0-0-0-0-0,4-8-8-14-6-0-0-0-0-0,106.54,106.69
+ALL,Pep Guardiola,Out Wide,XI-A,LWF,88045755863174,Eden Hazard,2-8-8-12-8-0-0-0-0-0,4-4-12-10-8-0-0-0-0-0,109.01,109.01
+ALL,Pep Guardiola,Out Wide,XI-A,CF,88046292831745,Didier Drogba,8-0-5-12-8-8-0-0-0-0,10-0-6-12-8-4-0-0-0-0,107.22,107.37
+ALL,Pep Guardiola,Out Wide,XI-A,RWF,88046292831669,Luis Figo,5-8-8-12-8-0-0-0-0-0,5-3-12-11-8-0-0-0-0-0,108.26,108.63
+ALL,Pep Guardiola,Overload,XI-B,GK,88046292835047,Peter Schmeichel,0-2-0-0-0-0-0-8-12-10,0-1-0-0-0-4-0-12-8-9,107.66,108.43
+ALL,Pep Guardiola,Overload,XI-B,LB,88046292699239,Alessandro Costacurta,0-3-0-6-11-6-12-0-0-0,0-4-0-4-12-6-12-0-0-0,103.64,103.75
+ALL,Pep Guardiola,Overload,XI-B,LCB,88045755960770,Paolo Maldini,0-4-0-4-6-8-12-0-0-0,0-0-0-4-6-8-13-0-0-0,109.34,109.46
+ALL,Pep Guardiola,Overload,XI-B,RCB,88045755964133,Fabio Cannavaro (Italy),0-0-0-5-7-8-12-0-0-0,0-0-0-2-7-8-13-0-0-0,108.38,108.44
+ALL,Pep Guardiola,Overload,XI-B,RB,88046292831707,Albert Ferrer,0-2-0-8-8-10-12-0-0-0,0-4-4-5-11-11-8-0-0-0,104.91,105.59
+ALL,Pep Guardiola,Overload,XI-B,DMF,88044145348029,Patrick Vieira,0-4-0-4-8-4-16-0-0-0,0-8-4-4-8-4-13-0-0-0,105.93,106.58
+ALL,Pep Guardiola,Overload,XI-B,CMF,88039581948642,Claude Makelele,0-4-0-4-7-7-15-0-0-0,1-9-8-4-8-7-7-0-0-0,101.04,104.53
+ALL,Pep Guardiola,Overload,XI-B,AMF,88046292831706,Dennis Bergkamp,4-8-11-13-3-0-0-0-0-0,4-8-8-14-6-0-0-0-0-0,106.54,106.69
+ALL,Pep Guardiola,Overload,XI-B,LWF,88045755863174,Eden Hazard,2-8-8-12-8-0-0-0-0-0,4-4-12-10-8-0-0-0-0-0,109.01,109.01
+ALL,Pep Guardiola,Overload,XI-B,CF,88046292831745,Didier Drogba,8-0-5-12-8-8-0-0-0-0,10-0-6-12-8-4-0-0-0-0,107.22,107.37
+ALL,Pep Guardiola,Overload,XI-B,RWF,88046292831669,Luis Figo,5-8-8-12-8-0-0-0-0-0,5-3-12-11-8-0-0-0-0-0,108.26,108.63
+ALL,Pep Guardiola,Out Wide,BENCH,GK,106763491781983,Thibaut Courtois,0-1-0-0-0-0-0-8-12-11,0-0-0-0-0-4-0-12-8-10,105.35,105.79
+ALL,Pep Guardiola,Out Wide,BENCH,LB,89138288138433,Philipp Lahm,0-5-4-8-10-8-8-0-0-0,0-4-4-6-12-8-8-0-0-0,107.26,107.39
+ALL,Pep Guardiola,Out Wide,BENCH,LCB,89138288270047,Marcel Desailly,0-0-0-4-4-8-14-0-0-0,0-0-0-3-5-9-13-0-0-0,107.91,107.62
+ALL,Pep Guardiola,Out Wide,BENCH,RCB,88040387251641,Carles Puyol,0-0-0-3-11-8-12-0-0-0,0-0-0-3-11-9-11-0-0-0,106.21,106.0
+ALL,Pep Guardiola,Out Wide,BENCH,RB,88044145351392,Lilian Thuram,0-4-0-8-7-7-13-0-0-0,0-4-4-7-12-7-8-0-0-0,106.15,107.34
+ALL,Pep Guardiola,Out Wide,BENCH,DMF,88045755829779,Daniele De Rossi,0-4-0-4-8-8-15-0-0-0,0-7-4-4-8-7-13-0-0-0,105.9,106.44
+ALL,Pep Guardiola,Out Wide,BENCH,CMF,88039581811611,Edgar Davids,0-5-2-4-6-6-16-0-0-0,0-8-4-4-8-6-13-0-0-0,101.73,103.47
+ALL,Pep Guardiola,Out Wide,BENCH,AMF,89138288136169,Andres Iniesta,4-5-8-12-8-0-4-0-0-0,4-8-11-8-8-0-1-0-0-0,107.51,108.37
+ALL,Pep Guardiola,Out Wide,BENCH,LWF,106801341253943,Vinicius Junior,5-6-10-12-7-0-0-0-0-0,5-6-12-9-8-1-0-0-0-0,108.3,108.19
+ALL,Pep Guardiola,Out Wide,BENCH,CF,89136140651034,Zlatan Ibrahimović,8-0-3-12-9-8-0-0-0-0,8-0-6-12-10-4-0-0-0-0,109.76,109.85
+ALL,Pep Guardiola,Out Wide,BENCH,RWF,88047366601026,Lamine Yamal Barcelona,2-4-12-13-6-0-0-0-0-0,4-4-12-11-8-1-0-0-0-0,107.95,108.28
+ALL,Pep Guardiola,Out Wide,BENCH,GK,106804025554930,Alisson Becker,0-1-0-0-0-0-0-7-11-12,0-1-0-0-0-4-0-12-8-9,106.51,107.03
