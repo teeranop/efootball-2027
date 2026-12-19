@@ -87,3 +87,4 @@ footer{padding-block:30px;font-size:14px;color:var(--mute)}
 .stack td{border:0;padding:0;text-align:left!important}.stack td[data-l]::before{content:attr(data-l);display:block;font-size:13px;color:var(--mute)}.stack .wide{grid-column:1/-1}
 }
 @media(prefers-reduced-motion:reduce){*{transition:none!important}}
+.boost{margin-bottom:8px;line-height:1.5}.boost b{color:var(--ink)}
