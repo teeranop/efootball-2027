@@ -140,7 +140,7 @@ ALL,Hansi Flick,DMF,88044145348029,Patrick Vieira,1,,Aurélien Tchouameni,106763
 ALL,Hansi Flick,CMF,89138556678367,Rodrigo (Rodri),1,,Edgar Davids,88039581811611,Edgar Davids,88039581811611,Edgar Davids,88039581811611,Edgar Davids,88039581811611
 ALL,Hansi Flick,AMF,88046292831708,Frank Lampard,1,,Arda Güler,106764028750090,Arda Güler,106764028750090,Arda Güler,106764028750090,Arda Güler,106764028750090
 ALL,Hansi Flick,LWF,106800804418912,Désiré Doué,1,,Marcus Rashford,106766981509166,Marcus Rashford,106766981509166,Marcus Rashford,106766981509166,Marcus Rashford,106766981509166
-ALL,Hansi Flick,CF,88045755964138,Andriy Shevchenko,1,,Lautaro Martinez,106750070073457,Lautaro Martinez,106750070073457,Lautaro Martinez,106750070073457,Lautaro Martinez,106750070073457
+ALL,Hansi Flick,CF,88045755964138,Andriy Shevchenko,1,,Sergio Aguero,88046292730790,Sergio Aguero,88046292730790,Sergio Aguero,88046292730790,Sergio Aguero,88046292730790
 ALL,Hansi Flick,RWF,88041460993477,Pavel Nedved,1,,Arda Güler,106764028750090,Arda Güler,106764028750090,Arda Güler,106764028750090,Arda Güler,106764028750090
 ALL,Arsène Wenger,GK,106804025554930,Alisson Becker,1,,Peter Schmeichel,88046292835047,Peter Schmeichel,88046292835047,Peter Schmeichel,88046292835047,Peter Schmeichel,88046292835047
 ALL,Arsène Wenger,LB,89138288138433,Philipp Lahm,1,,Roberto Carlos,88046292831692,Roberto Carlos,88046292831692,Roberto Carlos,88046292831692,Roberto Carlos,88046292831692
@@ -151,7 +151,7 @@ ALL,Arsène Wenger,DMF,88044145348029,Patrick Vieira,0,,,,,,,,,
 ALL,Arsène Wenger,LCMF,88044413653830,Bastian Schweinsteiger,1,,Declan Rice,106763760282015,Declan Rice,106763760282015,Declan Rice,106763760282015,Declan Rice,106763760282015
 ALL,Arsène Wenger,RCMF,106804025634652,Moises Caicedo,3,,Declan Rice,106763760282015,Pedri,106765907789861,Pedri,106765907789861,Pedri,106765907789861
 ALL,Arsène Wenger,AMF,88046292831708,Frank Lampard,1,,Bruno Fernandes Show Time,106768592071776,Bruno Fernandes Show Time,106768592071776,Bruno Fernandes Show Time,106768592071776,Bruno Fernandes Show Time,106768592071776
-ALL,Arsène Wenger,LCF,88039045074413,Karl-Heinz Rummenigge,1,,Lautaro Martinez,106750070073457,Lautaro Martinez,106750070073457,Lautaro Martinez,106750070073457,Lautaro Martinez,106750070073457
+ALL,Arsène Wenger,LCF,88039045074413,Karl-Heinz Rummenigge,1,,Sergio Aguero,88046292730790,Sergio Aguero,88046292730790,Sergio Aguero,88046292730790,Sergio Aguero,88046292730790
 ALL,Arsène Wenger,RCF,89138556575063,Lionel Messi (Argentina),1,,Johan Cruyff Barcelona,88039581945323,Johan Cruyff Barcelona,88039581945323,Johan Cruyff Barcelona,88039581945323,Johan Cruyff Barcelona,88039581945323
 ALL,Mikel Arteta,GK,106804025554930,Alisson Becker,1,,Peter Schmeichel,88046292835047,Peter Schmeichel,88046292835047,Peter Schmeichel,88046292835047,Peter Schmeichel,88046292835047
 ALL,Mikel Arteta,LB,89138288138433,Philipp Lahm,1,,Marc Cucurella,106787651045215,Marc Cucurella,106787651045215,Marc Cucurella,106787651045215,Marc Cucurella,106787651045215
@@ -228,7 +228,7 @@ ALL,R. Rodríguez,DMF,89138556678367,Rodrigo (Rodri),1,,Pedri,106765907789861,Pe
 ALL,R. Rodríguez,CMF,88045755889792,Gennaro Gattuso,3,,Patrick Vieira Arsenal,88039581945277,Patrick Vieira Arsenal,88039581945277,Pedri,106765907789861,Patrick Vieira Arsenal,88039581945277
 ALL,R. Rodríguez,AMF,106788187843931,Kevin De Bruyne,1,,Lionel Messi,89136409091415,Lionel Messi,89136409091415,Lionel Messi,89136409091415,Lionel Messi,89136409091415
 ALL,R. Rodríguez,LWF,106800804418912,Désiré Doué,1,,Vinicius Junior,106801341253943,Vinicius Junior,106801341253943,Vinicius Junior,106801341253943,Vinicius Junior,106801341253943
-ALL,R. Rodríguez,CF,88045755964138,Andriy Shevchenko,1,,Lautaro Martinez,106750070073457,Lautaro Martinez,106750070073457,Lautaro Martinez,106750070073457,Lautaro Martinez,106750070073457
+ALL,R. Rodríguez,CF,88045755964138,Andriy Shevchenko,1,,Sergio Aguero,88046292730790,Sergio Aguero,88046292730790,Sergio Aguero,88046292730790,Sergio Aguero,88046292730790
 ALL,R. Rodríguez,RWF,106802415006264,Bukayo Saka,1,,Lionel Messi,89136409091415,Lionel Messi,89136409091415,Lionel Messi,89136409091415,Lionel Messi,89136409091415
 ALL,Didier Deschamps,GK,106804025554930,Alisson Becker,1,,Peter Schmeichel,88046292835047,Peter Schmeichel,88046292835047,Peter Schmeichel,88046292835047,Peter Schmeichel,88046292835047
 ALL,Didier Deschamps,LB,89138288138433,Philipp Lahm,1,,Roberto Carlos,88046292831692,Roberto Carlos,88046292831692,Roberto Carlos,88046292831692,Roberto Carlos,88046292831692
@@ -239,7 +239,7 @@ ALL,Didier Deschamps,DMF,88044145348029,Patrick Vieira,1,,Aurélien Tchouameni,1
 ALL,Didier Deschamps,LCMF,106804025634652,Moises Caicedo,1,,Gennaro Gattuso,88045755889792,Gennaro Gattuso,88045755889792,Gennaro Gattuso,88045755889792,Gennaro Gattuso,88045755889792
 ALL,Didier Deschamps,RCMF,88039581948642,Claude Makelele,1,,Gennaro Gattuso,88045755889792,Gennaro Gattuso,88045755889792,Gennaro Gattuso,88045755889792,Gennaro Gattuso,88045755889792
 ALL,Didier Deschamps,AMF,106788187843931,Kevin De Bruyne,1,,Jamal Musiala,106773155552016,Jamal Musiala,106773155552016,Jamal Musiala,106773155552016,Jamal Musiala,106773155552016
-ALL,Didier Deschamps,LCF,88045755964138,Andriy Shevchenko,1,,Lautaro Martinez,106750070073457,Lautaro Martinez,106750070073457,Lautaro Martinez,106750070073457,Lautaro Martinez,106750070073457
+ALL,Didier Deschamps,LCF,88045755964138,Andriy Shevchenko,1,,Sergio Aguero,88046292730790,Sergio Aguero,88046292730790,Sergio Aguero,88046292730790,Sergio Aguero,88046292730790
 ALL,Didier Deschamps,RCF,89138556575063,Lionel Messi (Argentina),1,,Johan Cruyff Barcelona,88039581945323,Johan Cruyff Barcelona,88039581945323,Johan Cruyff Barcelona,88039581945323,Johan Cruyff Barcelona,88039581945323
 ALL,Xabi Alonso,GK,106804025554930,Alisson Becker,1,,Peter Schmeichel,88046292835047,Peter Schmeichel,88046292835047,Peter Schmeichel,88046292835047,Peter Schmeichel,88046292835047
 ALL,Xabi Alonso,LB,89138288138433,Philipp Lahm,1,,Roberto Carlos,88046292831692,Roberto Carlos,88046292831692,Roberto Carlos,88046292831692,Roberto Carlos,88046292831692

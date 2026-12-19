@@ -1,25 +1,25 @@
 <!doctype html>
 <html lang="th"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Build 155 ใบ · eFootball 2027 V3.5.1</title>
+<title>Build 158 ใบ · eFootball 2027 V3.5.1</title>
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Anuphan:wght@400;600;700&display=swap">
-<link rel="stylesheet" href="app.css?v=f25756c2"></head><body>
+<link rel="stylesheet" href="app.css?v=cb8a9b35"></head><body>
 <header class="site"></header>
 <main class="in">
-<div class="title"><h1>Build 155 ใบ</h1><p class="mute" id="sum"></p></div>
+<div class="title"><h1>Build 158 ใบ</h1><p class="mute" id="sum"></p></div>
 <div class="tools"><input type="search" id="q" placeholder="ค้นชื่อ สไตล์ หรือ Card ID" aria-label="ค้นการ์ด"><select id="pos" aria-label="ตำแหน่ง"></select>
 <select id="sort" aria-label="เรียงตาม"><option value="n">เรียงตามชื่อ</option><option value="o">พลังรวมสูงสุด</option><option value="g">เพิ่มจาก V3.4.9 มากสุด</option></select>
 <label class="chk"><input type="checkbox" id="use"> เฉพาะที่ใช้ในทีม</label><span id="count" class="mute" aria-live="polite"></span></div>
 <ul class="grid" id="list"></ul>
 </main>
 <footer class="in">พลังรวมคิดตามสูตรของ eFHUB ที่ตำแหน่งที่กำกับไว้ รวม Booster ของการ์ด ยังไม่รวมโค้ช</footer>
-<script src="data.js?v=f25756c2"></script><script src="app.js?v=f25756c2"></script>
+<script src="data.js?v=cb8a9b35"></script><script src="app.js?v=cb8a9b35"></script>
 <script>{
 const ids=Object.keys(K).sort((a,b)=>K[a].n.localeCompare(K[b].n)),avg=f=>(ids.reduce((s,i)=>s+K[i][f],0)/ids.length).toFixed(1);
 $('#sum').textContent=`แต้มที่ต้องลงในแต่ละหมวด ใช้ชื่อเดียวกับในเกม พลังรวมเฉลี่ย ${avg('o')} จาก ${avg('o0')} ตอนยังไม่ลงแต้ม`;
 $('#pos').innerHTML='<option value="">ทุกตำแหน่ง</option>'+'GK CB LB RB DMF CMF LMF RMF AMF LWF RWF SS CF'.split(' ').filter(p=>ids.some(i=>K[i].p===p)).map(p=>`<option>${p}</option>`).join('');
 $('#list').innerHTML=ids.map(i=>{
   const k=K[i],u=[k.xi?`ตัวจริง ${k.xi} ทีม`:'',k.bn?`สำรอง ${k.bn} ทีม`:''].filter(Boolean).join(' · ');
-  return `<li class="bcard" id="c${i}">${img(i)}<div><div class="h"><div><a href="https://efhub.com/players/${i}" target="_blank" rel="noopener">${esc(k.n)}</a><small>${esc([k.t,k.a,k.d].filter(Boolean).join(' · '))}</small></div><div class="r"><b class="num">${k.o.toFixed(1)}</b><small>${k.p}</small></div></div>${chips(k.b)}<small>ใช้ ${k.sp}/${k.bu} แต้ม · ${k.m?`<span class="no">ขาดขั้นต่ำ ${k.m}</span>`:'<span class="ok">ผ่านขั้นต่ำ</span>'} · ${sign(k.o-k.o9)} จาก V3.4.9${u?'<br>'+u:''}</small></div></li>`;
+  return `<li class="bcard" id="c${i}">${img(i)}<div><div class="h"><div><a href="https://efhub.com/players/${i}" target="_blank" rel="noopener">${esc(k.n)}</a><small>${esc([k.t,k.a,k.d].filter(Boolean).join(' · '))}</small></div><div class="r"><b class="num">${k.o.toFixed(1)}</b><small>${k.p}</small></div></div>${chips(k.b)}<small>ใช้ ${k.sp}/${k.bu} แต้ม · ${k.m?`<span class="no">ขาดขั้นต่ำ ${k.m}</span>`:'<span class="ok">ผ่านขั้นต่ำ</span>'} · ${k.o9==null?'การ์ดใหม่ในคลัง':sign(k.o-k.o9)+' จาก V3.4.9'}${u?'<br>'+u:''}</small></div></li>`;
 }).join('');
 const els=ids.map(i=>[$('#c'+i),K[i],[i,K[i].n,K[i].t,K[i].a,K[i].d,...K[i].pos].join(' ').toLowerCase()]);
 const draw=()=>{
@@ -28,6 +28,6 @@ const draw=()=>{
   $('#count').textContent=n?n+' ใบ':'ไม่พบการ์ดที่ตรงกับตัวกรอง';
 };
 $('#q').oninput=$('#pos').onchange=$('#use').onchange=draw;
-$('#sort').onchange=e=>{const v=e.target.value;els.sort(([,a],[,b])=>v==='n'?a.n.localeCompare(b.n):v==='o'?b.o-a.o:(b.o-b.o9)-(a.o-a.o9));$('#list').append(...els.map(x=>x[0]))};
+$('#sort').onchange=e=>{const v=e.target.value;els.sort(([,a],[,b])=>v==='n'?a.n.localeCompare(b.n):v==='o'?b.o-a.o:(b.o9==null?-99:b.o-b.o9)-(a.o9==null?-99:a.o-a.o9));$('#list').append(...els.map(x=>x[0]))};
 draw();
 }</script></body></html>
