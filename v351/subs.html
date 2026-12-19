@@ -1,0 +1,25 @@
+<!doctype html>
+<html lang="th"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>เปลี่ยนตัว · eFootball 2027 V3.5.1</title>
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Anuphan:wght@400;600;700&display=swap">
+<link rel="stylesheet" href="app.css?v=88b26015"></head><body>
+<header class="site"></header>
+<main class="in">
+<div class="title"><h1>เปลี่ยนตัว</h1><p class="mute">คนที่เหมาะจะลงแทนตัวจริงแต่ละคน แยกตามสกอร์ตอนนั้น</p></div>
+<div class="tools"><select id="pool" aria-label="กลุ่มการ์ด"></select><select id="coach" aria-label="โค้ช"></select></div>
+<table class="stack" id="plan" style="--c:2"><thead><tr><th>ตัวออก</th><th>กำลังนำ</th><th>เสมอ</th><th>กำลังตาม</th><th>เปลี่ยนตั้งแต่ครึ่งแรก</th></tr></thead><tbody></tbody></table>
+<section class="sec"><h2>คะแนนทดสอบทุกคู่</h2><p class="mute">คะแนนทีมหลังเปลี่ยนตัว ครึ่งหลังรวมผล Super-sub แล้ว</p>
+<div class="tools"><label class="chk"><input type="checkbox" id="ok" checked> เฉพาะคู่ที่ผ่านเกณฑ์</label><span id="count" class="mute" aria-live="polite"></span></div>
+<table class="stack" id="tests" style="--c:4"><thead><tr><th>ตัวออก</th><th>ตัวลง</th><th class="num">ครึ่งแรก</th><th class="num">ครึ่งหลัง</th><th class="num">เกมรุก</th><th class="num">เกมรับ</th><th>ผล</th></tr></thead><tbody></tbody></table></section>
+</main>
+<footer class="in">คะแนนเป็นผลจากโมเดล ยังไม่ได้ทดสอบในแมตช์จริง</footer>
+<script src="data.js?v=88b26015"></script><script src="app.js?v=88b26015"></script>
+<script>{
+const draw=()=>{
+  const t=team($('#pool').value,$('#coach').value),r=t.tests.filter(x=>!$('#ok').checked||x[4]);
+  $('#plan tbody').innerHTML=t.subs.map(([s,o,...v])=>`<tr><td class="wide">${who(o,gen(s))}</td>${v[0]?['กำลังนำ','เสมอ','กำลังตาม','ครึ่งแรก'].map((l,k)=>`<td data-l="${l}">${who(v[k])}</td>`).join(''):'<td class="wide" colspan="4"><i class="none">ไม่มีสำรองที่รักษาแผนไว้ได้ ควรเก็บไว้ในสนาม</i></td>'}</tr>`).join('');
+  $('#count').textContent=`${r.length} จาก ${t.tests.length} คู่`;
+  $('#tests tbody').innerHTML=r.map(([s,o,i,sup,ok,...n])=>`<tr><td class="wide">${who(o,gen(s)+' ออก')}</td><td class="wide">${who(i,sup?'ลงแทน · Super-sub':'ลงแทน')}</td>${['ครึ่งแรก','ครึ่งหลัง','เกมรุก','เกมรับ'].map((l,k)=>`<td class="num" data-l="${l}">${n[k].toFixed(2)}</td>`).join('')}<td class="wide ${ok?'ok':'no'}">${ok?'ผ่าน':'เสีย Link-up หรือหน้าที่'}</td></tr>`).join('');
+};
+filters(false,draw);$('#ok').onchange=draw;draw();
+}</script></body></html>
