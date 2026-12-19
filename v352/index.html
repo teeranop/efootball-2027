@@ -1,0 +1,93 @@
+<!doctype html>
+<html lang="th"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>ทีม · eFootball 2027 V3.5.2</title>
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Anuphan:wght@400;600;700&display=swap">
+<link rel="stylesheet" href="app.css?v=b4065206"></head><body>
+<header class="site"></header>
+<main class="in">
+<div class="tools"><div class="seg" id="pool"><button data-p="EB">Epic / Big Time</button><button data-p="ALL">รวม Show Time</button></div><small>เรียงตามพลังรวม แตะโค้ชเพื่อดูทีม</small></div>
+<div class="coaches" id="coaches"></div>
+<div class="thead" id="head"></div>
+<div class="seg" id="ver" style="margin-bottom:14px"></div>
+<div class="team"><div>
+<div class="pbar"><div class="seg" id="plan"></div><div class="seg" id="phase"><button data-f="a">ตอนรุก</button><button data-f="d">ตอนรับ</button></div></div>
+<div class="pitch" id="pitch"></div><p class="mute" style="padding-top:8px"><small>ตัวเลขสีเหลืองคือพลังรวมในทีมนี้ แตะนักเตะเพื่อดู Build</small></p>
+<section id="ins" style="padding-top:20px"></section></div>
+<div class="info"><section class="person" id="person"></section><section id="links"></section><section id="duty"></section></div></div>
+<section class="sec"><h2>ตัวสำรอง 12 คน</h2><div class="row-cards" id="bench"></div></section>
+<section class="sec"><h2>เปลี่ยนใครลงดี</h2><p class="mute">เลือกตามสกอร์ตอนนั้น ทุกคนในตารางรักษา Link-up และหน้าที่ของแผนไว้ได้</p>
+<table class="stack" id="subs"><thead><tr><th>ตัวออก</th><th>กำลังนำ</th><th>เสมอ</th><th>กำลังตาม</th></tr></thead><tbody></tbody></table>
+<p style="padding-top:12px"><a id="more">ดูพลังรวมทุกคู่ของทีมนี้</a></p></section>
+</main>
+<footer class="in">พลังรวมคิดตามสูตรของ eFHUB รวมโค้ชแล้ว · ตัวจริงและสำรองทุกคนผ่านค่าขั้นต่ำของตำแหน่งและ Playing Style ทำงานที่ตำแหน่งนั้น ยังไม่ได้ทดสอบในแมตช์จริง</footer>
+<script src="data.js?v=b4065206"></script><script src="app.js?v=b4065206"></script>
+<script>{
+const DUTY={link:'รับและเชื่อมบอล',depth:'วิ่งหลังแนวรับ',finish:'เข้าพื้นที่จบสกอร์',width:'รักษาความกว้างและเปิดบอล',outlet:'รับบอลแรกหรือพักบอล',launch:'จ่ายเริ่มเกม',hold:'คุมพื้นที่หลังบอล'};
+const ROW={GK:0,LB:1,CB:1,RB:1,DMF:2,CMF:3,LMF:3,RMF:3,AMF:4,SS:5,LWF:6,RWF:6,CF:6};
+const X={LB:13,RB:86,LCB:36,RCB:64,LCMF:29,RCMF:71,LMF:13,RMF:86,LAMF:29,RAMF:71,LWF:14,RWF:86,LCF:33,RCF:67};
+const st={p:'EB',c:'',j:0,f:'a',id:'',v:0};
+{const [p,c,j,v]=location.hash.slice(1).split('/').map(decodeURIComponent);if(POOL[p])st.p=p;if(team(st.p,c))st.c=c;if(j==='B')st.j=1;if(v==='433')st.v=1}
+const T=()=>{const t=team(st.p,st.c);return st.v&&t?.clip||t},all=s=>document.querySelectorAll(s);
+// Rows that are in use share the pitch height evenly. Players of one line stand side by side: double pivot, SS beside CF, AMF beside SS in 4-3-2-1.
+function spots(slots,shape){
+  const g=slots.map(gen),n=p=>g.filter(v=>v===p).length,row={...ROW},x={...X},dy={LWF:5,RWF:5,LB:-4,RB:-4,LMF:-2,RMF:-2};
+  const wide=n('LMF')+n('RMF')>0;
+  if(wide)for(const w of ['LWF','RWF']){row[w]=3;dy[w]=-2}                          // a winger without LMF/RMF still drops into the midfield line
+  if(wide){x.LCMF=37;x.RCMF=63}
+  if(n('DMF')===1&&n('CMF')===1){row.DMF=3;x.DMF=36;x.CMF=64;dy.DMF=3;dy.CMF=-1}
+  if(shape==='4-3-2-1'){row.SS=row.AMF;x.AMF=35;x.SS=65}
+  else if(n('SS')===1&&n('CF')===1&&!/1-1$/.test(shape)){row.SS=6;x.SS=34;x.CF=65;dy.SS=n('AMF')?0:5}
+  const rows=[...new Set(g.map(s=>row[s]))].sort((a,b)=>a-b);
+  const at=slots.map((s,i)=>[x[s]??50,91-rows.indexOf(row[g[i]])*(81/(rows.length-1))+(dy[s]||0)]);
+  slots.forEach((s,i)=>{const same=slots.map((v,k)=>k).filter(k=>slots[k]===s);if(same.length>1)at[i][0]=same.length===2?[34,66][same.indexOf(i)]:24+52/(same.length-1)*same.indexOf(i)});
+  return at;
+}
+function mark(){all('[data-id]').forEach(b=>press(b,b.dataset.id===st.id))}
+function person(open){
+  const t=T(),k=K[st.id],x=t.xi.findIndex(v=>v[1]===st.id),slot=(x<0?t.bench:t.xi).find(v=>v[1]===st.id)[0];
+  const [o,g]=t.o[st.id],s=t.subs.find(v=>v[1]===st.id),ins=t.plans[st.j].ins.find(r=>r[1]===st.id),el=$('#person'),max=Math.max(...k.b);
+  el.innerHTML=`<button class="x" aria-label="ปิด">×</button><div class="top">${img(st.id)}<div><h3>${esc(k.n)}</h3><small>${esc(k.t)} · ${x<0?'สำรอง':'ตัวจริง'} ${esc(gen(slot))}${k.f?` · ถนัด${k.f==='Left'?'ซ้าย':'ขวา'}`:''}</small><div class="big num">${o.toFixed(1)}</div><small>พลังรวมในทีมนี้ ${g===null||!g&&T().lost?'':`(${sign(g)} จาก ${T().lost?'แผนหลัก':'V3.5.1'})`}</small></div></div>
+  <div class="bars">${k.b.map((n,i)=>n?`<span>${esc(DB.cat[i])}</span><i><i style="width:${n/max*100}%"></i></i><b class="num">${n}</b>`:'').join('')}</div>
+  <dl><dt>Playing Style</dt><dd>${esc(k.a||'ไม่มี')}</dd>${ins?`<dt>คำสั่ง</dt><dd>${ins[0]}${ins[4]?' (ตอนนำช่วงท้าย)':''}</dd>`:''}${s?`<dt>เปลี่ยนเป็น</dt><dd>${esc([...new Set(s.slice(2).filter(Boolean))].map(i=>K[i].s).join(', ')||'ไม่มีสำรองที่ผ่านเกณฑ์')}</dd>`:''}</dl>
+  <a href="https://efhub.com/players/${st.id}" target="_blank" rel="noopener">ดูการ์ดบน eFHUB</a>`;
+  el.classList.toggle('open',!!open);el.querySelector('.x').onclick=()=>el.classList.remove('open');
+}
+function pitch(){
+  const t=T(),pl=t.plans[st.j],slots=(st.f==='a'?t.xi:pl.d).map(v=>v[0]),at=spots(slots,st.f==='a'?t.shape:pl.shape),box=$('#pitch');
+  const key=st.p+st.c+!!t.lost;if(box.dataset.k!==key){
+    box.dataset.k=key;
+    box.innerHTML='<svg viewBox="0 0 100 100" preserveAspectRatio="none" aria-hidden="true"><path d="M3 2H97V98H3ZM3 50H97M24 2V16H76V2M24 98V84H76V98M38 2V7H62V2M38 98V93H62V98"/><ellipse cx="50" cy="50" rx="12" ry="11"/></svg>'+t.xi.map(([,i])=>`<button class="pl" data-id="${i}"><span class="pic">${img(i)}<span class="o num">${Math.floor(t.o[i][0])}</span><span class="sl"></span></span><span class="nm">${esc(K[i].s)}</span></button>`).join('');
+    box.querySelectorAll('img').forEach(m=>m.loading='eager');
+  }
+  box.querySelectorAll('.pl').forEach((b,i)=>{b.style.left=at[i][0]+'%';b.style.top=at[i][1]+'%';b.querySelector('.sl').textContent=gen(slots[i]);b.setAttribute('aria-label',`${slots[i]} ${K[b.dataset.id].n} พลังรวม ${Math.floor(t.o[b.dataset.id][0])}`)});
+}
+function draw(){
+  if(!T())st.c=ranked(st.p)[0].coach;
+  const t=T(),pl=t.plans[st.j],rail=$('#coaches').scrollLeft;
+  if(!t.o[st.id])st.id=t.xi[t.xi.length-1][1];
+  history.replaceState(null,'','#'+[st.p,st.c,'AB'[st.j],...(t.lost?['433']:[])].map(encodeURIComponent).join('/'));
+  all('#pool button').forEach(b=>press(b,b.dataset.p===st.p));all('#phase button').forEach(b=>press(b,b.dataset.f===st.f));
+  $('#coaches').innerHTML=ranked(st.p).map(v=>`<button data-c="${esc(v.coach)}" aria-pressed="${v.coach===st.c}"><img src="https://efimg.com/efootballhub22/images/coach_cards/${v.img}.png" alt=""><span>${esc(v.coach.split(' ').slice(1).join(' '))}</span></button>`).join('');
+  $('#coaches').scrollLeft=rail;
+  $('#head').innerHTML=`<div><h1>${esc(t.coach)}</h1><p class="mute">${t.lost?'แบ็ก 4 · DMF 1 · CMF 2 · SS 1 หลังกองหน้า · CF 2 จากคลิป BigStarryGAMING':`ผัง ${esc(t.shape)} · อันดับ ${t.rank} จาก 12`}</p></div><div class="fig"><b>${t.ovr.toFixed(1)}</b><small>พลังรวมตัวจริงเฉลี่ย</small></div>`;
+  const main=team(st.p,st.c);$('#ver').hidden=!main.clip;
+  $('#ver').innerHTML=main.clip?[['แผนหลัก '+main.shape,0],[main.clip.shape,1]].map(([n,v])=>`<button data-v="${v}" aria-pressed="${v===+!!t.lost}">${esc(n)}</button>`).join(''):'';
+  $('#plan').innerHTML=t.plans.map((v,j)=>`<button data-j="${j}" aria-pressed="${j===st.j}">${'AB'[j]} · ${esc(v.style)}</button>`).join('');
+  $('#links').innerHTML=`<h2>Link-up ในแผน ${'AB'[st.j]}</h2><ul>${pl.links.map(([n,ids])=>`<li><b>${esc(n)}</b>${ids.map(i=>esc(K[i].s)).join(' + ')}</li>`).join('')}</ul>${t.lost?`<p class="mute" style="margin-top:8px">ผังนี้ไม่มี${st.c==='Hansi Flick'?'ปีก':' AMF'} จึงใช้ ${t.lost.map(esc).join(' และ ')} ไม่ได้</p>`:''}`;
+  $('#duty').innerHTML=`<h2>ใครทำหน้าที่อะไร</h2><ul>${pl.duty.map(([d,i])=>`<li><b>${DUTY[d]}</b>${i?esc(K[i].s):'ยังไม่มี'}</li>`).join('')}</ul><p class="mute" style="margin-top:8px">ตอนรับยืน ${esc(pl.shape)}${pl.off?` ${pl.d.filter(([s],i)=>s==='LWF'||s==='RWF').map(([s])=>esc(K[t.xi[pl.d.findIndex(v=>v[0]===s)][1]].s)+' ลงมาช่วยแดนกลางแต่ยังเป็น '+s).join(' และ ')||`(ต่างจากผังเป้าหมาย ${pl.off} จุด)`}`:''}</p>`;
+  $('#ins').innerHTML=`<h2>Individual Instructions แผน ${'AB'[st.j]}</h2>`+[['ตั้งก่อนเริ่มเกม',pl.ins.filter(r=>!r[4])],['เปิดระหว่างเกม',pl.ins.filter(r=>r[4])]].map(([h,rows],k)=>`<h3 class="ih">${h}</h3><ul class="ins">${rows.map(([w,i,why,cost])=>`<li><div class="who">${img(i)}<div><b>${w}</b>${esc(K[i].s)}</div></div><p>${why}<small>แลกกับ ${cost}</small></p></li>`).join('')}${k?`<li><div><b>Tight Marking</b>ตัวอันตรายของคู่แข่ง</div><p>เมื่อ AMF หรือ SS ของเขาได้บอลหน้าแนวรับบ่อย<small>แลกกับ กองหลังถูกดึงออกจากแนวได้</small></p></li>`:rows.length?'':'<li class="none">ไม่ต้องตั้ง สไตล์ของนักเตะทำงานให้แล้ว</li>'}</ul>${!k&&pl.note?`<p class="mute inote">${esc(K[pl.note[0]].s)}: ${esc(pl.note[1])}</p>`:''}`).join('')+'<p class="mute inote">ตั้งได้ฝั่งรุก 2 ช่อง ฝั่งรับ 2 ช่อง เป็นคำแนะนำจากคลิปและสไตล์การ์ด ยังไม่ได้ทดสอบในแมตช์จริง ถ้า Link-up ออกน้อยลง ให้เอาคำสั่งของคนในคู่นั้นออกก่อน</p>';
+  $('#bench').innerHTML=t.bench.map(([s,i])=>`<button class="mini" data-id="${i}">${img(i)}<span>${esc(K[i].s)}<small>${gen(s)} · ${t.o[i][0].toFixed(1)}</small></span></button>`).join('');
+  $('#subs tbody').innerHTML=t.subs.map(([s,o,a,b,c])=>`<tr><td class="wide">${who(o,gen(s))}</td>${a?[['กำลังนำ',a],['เสมอ',b],['กำลังตาม',c]].map(([l,i])=>`<td data-l="${l}">${esc(K[i].s)}</td>`).join(''):'<td class="wide" colspan="3"><i class="none">ไม่มีสำรองที่รักษาแผนไว้ได้ ควรเก็บไว้ในสนาม</i></td>'}</tr>`).join('');
+  $('#more').hidden=!!t.lost;$('#more').href='subs.html#'+new URLSearchParams({pool:st.p,coach:st.c});
+  pitch();person(false);mark();
+}
+const centre=()=>{const r=$('#coaches'),b=$('#coaches [aria-pressed=true]');r.scrollLeft=b.offsetLeft-r.offsetLeft-r.clientWidth/2+39};
+document.addEventListener('click',e=>{
+  const b=e.target.closest('button');if(!b)return;const d=b.dataset;
+  if(d.v){st.v=+d.v;draw()}else if(d.p){st.p=d.p;draw();centre()}else if(d.c){st.c=d.c;st.v=0;draw();centre()}else if(d.j){st.j=+d.j;draw()}
+  else if(d.f){st.f=d.f;all('#phase button').forEach(v=>press(v,v===b));pitch()}
+  else if(d.id){st.id=d.id;person(true);mark()}
+});
+document.addEventListener('keydown',e=>{if(e.key==='Escape')$('#person').classList.remove('open')});
+draw();centre();
+}</script></body></html>
