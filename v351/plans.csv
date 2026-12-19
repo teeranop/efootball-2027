@@ -1,0 +1,265 @@
+﻿pool,coach,slot,out_id,player,valid,switch,leading,leading_id,draw,draw_id,trailing,trailing_id,early,early_id
+EB,Hansi Flick,GK,88040387118039,Gianluigi Buffon,1,,Peter Schmeichel,88046292835047,Peter Schmeichel,88046292835047,Peter Schmeichel,88046292835047,Peter Schmeichel,88046292835047
+EB,Hansi Flick,LB,89138288138433,Philipp Lahm,1,,Roberto Carlos,88046292831692,Roberto Carlos,88046292831692,Roberto Carlos,88046292831692,Roberto Carlos,88046292831692
+EB,Hansi Flick,LCB,88045755960770,Paolo Maldini,1,,Raphael Varane,88045755869252,Raphael Varane,88045755869252,Raphael Varane,88045755869252,Raphael Varane,88045755869252
+EB,Hansi Flick,RCB,88045755964133,Fabio Cannavaro (Italy),3,,Carles Puyol,88040387251641,Sol Campbell,88046292831716,Carles Puyol,88040387251641,Sol Campbell,88046292831716
+EB,Hansi Flick,RB,88046292831707,Albert Ferrer,1,,Lilian Thuram,88044145351392,Lilian Thuram,88044145351392,Lilian Thuram,88044145351392,Lilian Thuram,88044145351392
+EB,Hansi Flick,DMF,88044145348029,Patrick Vieira,1,,Daniele De Rossi,88045755829779,Daniele De Rossi,88045755829779,Daniele De Rossi,88045755829779,Daniele De Rossi,88045755829779
+EB,Hansi Flick,CMF,89138556678367,Rodrigo (Rodri),1,,Edgar Davids,88039581811611,Edgar Davids,88039581811611,Edgar Davids,88039581811611,Edgar Davids,88039581811611
+EB,Hansi Flick,AMF,88046292831708,Frank Lampard,1,,Harry Kane England,88046024308919,Harry Kane England,88046024308919,Harry Kane England,88046024308919,Harry Kane England,88046024308919
+EB,Hansi Flick,LWF,88046292831669,Luis Figo,1,,Gareth Bale Madrid,88041729329832,Gareth Bale Madrid,88041729329832,Gareth Bale Madrid,88041729329832,Gareth Bale Madrid,88041729329832
+EB,Hansi Flick,CF,88039045074413,Karl-Heinz Rummenigge,1,,Filippo Inzaghi,88039581945284,Filippo Inzaghi,88039581945284,Filippo Inzaghi,88039581945284,Filippo Inzaghi,88039581945284
+EB,Hansi Flick,RWF,88041460993477,Pavel Nedved,1,,Lionel Messi,89136409091415,Lionel Messi,89136409091415,Lionel Messi,89136409091415,Lionel Messi,89136409091415
+EB,Arsène Wenger,GK,88040387118039,Gianluigi Buffon,1,,Peter Schmeichel,88046292835047,Peter Schmeichel,88046292835047,Peter Schmeichel,88046292835047,Peter Schmeichel,88046292835047
+EB,Arsène Wenger,LB,89138288138433,Philipp Lahm,1,,Roberto Carlos,88046292831692,Roberto Carlos,88046292831692,Roberto Carlos,88046292831692,Roberto Carlos,88046292831692
+EB,Arsène Wenger,LCB,88045755960770,Paolo Maldini,1,,Raphael Varane,88045755869252,Raphael Varane,88045755869252,Raphael Varane,88045755869252,Raphael Varane,88045755869252
+EB,Arsène Wenger,RCB,88045755964133,Fabio Cannavaro (Italy),2,,Sol Campbell,88046292831716,Sol Campbell,88046292831716,Sol Campbell,88046292831716,Sol Campbell,88046292831716
+EB,Arsène Wenger,RB,88033139494357,Javier Zanetti,1,,Albert Ferrer,88046292831707,Albert Ferrer,88046292831707,Albert Ferrer,88046292831707,Albert Ferrer,88046292831707
+EB,Arsène Wenger,DMF,88045755829779,Daniele De Rossi,1,,Yaya Touré,88046292727298,Yaya Touré,88046292727298,Yaya Touré,88046292727298,Yaya Touré,88046292727298
+EB,Arsène Wenger,LCMF,88044413653830,Bastian Schweinsteiger,1,,Bryan Robson,88039581945332,Bryan Robson,88039581945332,Bryan Robson,88039581945332,Bryan Robson,88039581945332
+EB,Arsène Wenger,RCMF,89138556678367,Rodrigo (Rodri),3,,Patrick Vieira Arsenal,88039581945277,Patrick Vieira Arsenal,88039581945277,Patrick Vieira Arsenal,88039581945277,Patrick Vieira Arsenal,88039581945277
+EB,Arsène Wenger,AMF,88046292831708,Frank Lampard,1,,Johan Cruyff (Hole Player 84395),88036092284395,Johan Cruyff (Hole Player 84395),88036092284395,Johan Cruyff (Hole Player 84395),88036092284395,Johan Cruyff (Hole Player 84395),88036092284395
+EB,Arsène Wenger,LCF,88045755964138,Andriy Shevchenko,1,,Karl-Heinz Rummenigge,88039045074413,Karl-Heinz Rummenigge,88039045074413,Karl-Heinz Rummenigge,88039045074413,Karl-Heinz Rummenigge,88039045074413
+EB,Arsène Wenger,RCF,89138556575063,Lionel Messi (Argentina),1,,Carlos Tevez,88047634878080,Carlos Tevez,88047634878080,Carlos Tevez,88047634878080,Carlos Tevez,88047634878080
+EB,Mikel Arteta,GK,88040387118039,Gianluigi Buffon,1,,Peter Schmeichel,88046292835047,Peter Schmeichel,88046292835047,Peter Schmeichel,88046292835047,Peter Schmeichel,88046292835047
+EB,Mikel Arteta,LB,89138288138433,Philipp Lahm,1,,Roberto Carlos,88046292831692,Roberto Carlos,88046292831692,Roberto Carlos,88046292831692,Roberto Carlos,88046292831692
+EB,Mikel Arteta,LCB,88045755960770,Paolo Maldini,1,,Raphael Varane,88045755869252,Raphael Varane,88045755869252,Raphael Varane,88045755869252,Raphael Varane,88045755869252
+EB,Mikel Arteta,RCB,88045755964133,Fabio Cannavaro (Italy),3,,Jaap Stam,88045755964131,Sol Campbell,88046292831716,Sol Campbell,88046292831716,Sol Campbell,88046292831716
+EB,Mikel Arteta,RB,88046292831707,Albert Ferrer,1,,Lilian Thuram,88044145351392,Lilian Thuram,88044145351392,Lilian Thuram,88044145351392,Lilian Thuram,88044145351392
+EB,Mikel Arteta,DMF,88044145348029,Patrick Vieira,1,,Yaya Touré,88046292727298,Yaya Touré,88046292727298,Yaya Touré,88046292727298,Yaya Touré,88046292727298
+EB,Mikel Arteta,CMF,88046292831708,Frank Lampard,0,,,,,,,,,
+EB,Mikel Arteta,AMF,88041460993477,Pavel Nedved,1,,Ronaldinho Brazil,89138288266704,Ronaldinho Brazil,89138288266704,Ronaldinho Brazil,89138288266704,Ronaldinho Brazil,89138288266704
+EB,Mikel Arteta,LWF,88045755863174,Eden Hazard,1,,Ronaldinho Brazil,89138288266704,Ronaldinho Brazil,89138288266704,Ronaldinho Brazil,89138288266704,Ronaldinho Brazil,89138288266704
+EB,Mikel Arteta,CF,89138556575063,Lionel Messi (Argentina),1,,Johan Cruyff Barcelona,88039581945323,Johan Cruyff Barcelona,88039581945323,Johan Cruyff Barcelona,88039581945323,Johan Cruyff Barcelona,88039581945323
+EB,Mikel Arteta,RWF,88046292831669,Luis Figo,1,,Lamine Yamal Barcelona,88047366601026,Lamine Yamal Barcelona,88047366601026,Lamine Yamal Barcelona,88047366601026,Lamine Yamal Barcelona,88047366601026
+EB,Jürgen Klopp,GK,88040387118039,Gianluigi Buffon,1,,Peter Schmeichel,88046292835047,Peter Schmeichel,88046292835047,Peter Schmeichel,88046292835047,Peter Schmeichel,88046292835047
+EB,Jürgen Klopp,LB,89138288138433,Philipp Lahm,1,,Roberto Carlos,88046292831692,Roberto Carlos,88046292831692,Roberto Carlos,88046292831692,Roberto Carlos,88046292831692
+EB,Jürgen Klopp,LCB,88045755960770,Paolo Maldini,2,,Frank Rijkaard,88045755960808,Frank Rijkaard,88045755960808,Frank Rijkaard,88045755960808,Frank Rijkaard,88045755960808
+EB,Jürgen Klopp,RCB,88045755964133,Fabio Cannavaro (Italy),4,,Jaap Stam,88045755964131,Sol Campbell,88046292831716,Sol Campbell,88046292831716,Sol Campbell,88046292831716
+EB,Jürgen Klopp,RB,88046292831707,Albert Ferrer,1,,Lilian Thuram,88044145351392,Lilian Thuram,88044145351392,Lilian Thuram,88044145351392,Lilian Thuram,88044145351392
+EB,Jürgen Klopp,DMF,88044145348029,Patrick Vieira,1,,Daniele De Rossi,88045755829779,Daniele De Rossi,88045755829779,Daniele De Rossi,88045755829779,Daniele De Rossi,88045755829779
+EB,Jürgen Klopp,LCMF,88039581948642,Claude Makelele,1,,Edgar Davids,88039581811611,Edgar Davids,88039581811611,Edgar Davids,88039581811611,Edgar Davids,88039581811611
+EB,Jürgen Klopp,RCMF,88045755889792,Gennaro Gattuso,1,,Edgar Davids,88039581811611,Edgar Davids,88039581811611,Edgar Davids,88039581811611,Edgar Davids,88039581811611
+EB,Jürgen Klopp,LWF,88041460993477,Pavel Nedved,1,,Ronaldinho Brazil,89138288266704,Ronaldinho Brazil,89138288266704,Ronaldinho Brazil,89138288266704,Ronaldinho Brazil,89138288266704
+EB,Jürgen Klopp,CF,88045755964138,Andriy Shevchenko,1,,Karl-Heinz Rummenigge,88039045074413,Karl-Heinz Rummenigge,88039045074413,Karl-Heinz Rummenigge,88039045074413,Karl-Heinz Rummenigge,88039045074413
+EB,Jürgen Klopp,RWF,88046292831669,Luis Figo,1,,Lionel Messi,89136409091415,Lionel Messi,89136409091415,Lionel Messi,89136409091415,Lionel Messi,89136409091415
+EB,Cristian Chivu,GK,88040387118039,Gianluigi Buffon,1,,Peter Schmeichel,88046292835047,Peter Schmeichel,88046292835047,Peter Schmeichel,88046292835047,Peter Schmeichel,88046292835047
+EB,Cristian Chivu,LB,89138288138433,Philipp Lahm,1,,Roberto Carlos,88046292831692,Roberto Carlos,88046292831692,Roberto Carlos,88046292831692,Roberto Carlos,88046292831692
+EB,Cristian Chivu,LCB,88045755960770,Paolo Maldini,1,,Raphael Varane,88045755869252,Raphael Varane,88045755869252,Raphael Varane,88045755869252,Raphael Varane,88045755869252
+EB,Cristian Chivu,RCB,88045755964133,Fabio Cannavaro (Italy),3,,Carles Puyol,88040387251641,Sol Campbell,88046292831716,Carles Puyol,88040387251641,Sol Campbell,88046292831716
+EB,Cristian Chivu,RB,88046292831707,Albert Ferrer,1,,Lilian Thuram,88044145351392,Lilian Thuram,88044145351392,Lilian Thuram,88044145351392,Lilian Thuram,88044145351392
+EB,Cristian Chivu,DMF,88044145348029,Patrick Vieira,1,,Daniele De Rossi,88045755829779,Daniele De Rossi,88045755829779,Daniele De Rossi,88045755829779,Daniele De Rossi,88045755829779
+EB,Cristian Chivu,CMF,88046292831708,Frank Lampard,1,,Jude Bellingham,89138556700485,Jude Bellingham,89138556700485,Jude Bellingham,89138556700485,Jude Bellingham,89138556700485
+EB,Cristian Chivu,LMF,88041460993477,Pavel Nedved,1,,Wesley Sneijder,88040387121974,Wesley Sneijder,88040387121974,Wesley Sneijder,88040387121974,Wesley Sneijder,88040387121974
+EB,Cristian Chivu,RMF,88036360719793,David Beckham,0,,,,,,,,,
+EB,Cristian Chivu,SS,89138556575063,Lionel Messi (Argentina),1,,Johan Cruyff Barcelona,88039581945323,Johan Cruyff Barcelona,88039581945323,Johan Cruyff Barcelona,88039581945323,Johan Cruyff Barcelona,88039581945323
+EB,Cristian Chivu,CF,88046292831745,Didier Drogba,1,,Luis Suarez,88045755861057,Luis Suarez,88045755861057,Luis Suarez,88045755861057,Luis Suarez,88045755861057
+EB,José Mourinho,GK,88040387118039,Gianluigi Buffon,1,,Peter Schmeichel,88046292835047,Peter Schmeichel,88046292835047,Peter Schmeichel,88046292835047,Peter Schmeichel,88046292835047
+EB,José Mourinho,LB,89138288138433,Philipp Lahm,1,,Roberto Carlos,88046292831692,Roberto Carlos,88046292831692,Roberto Carlos,88046292831692,Roberto Carlos,88046292831692
+EB,José Mourinho,LCB,88045755960770,Paolo Maldini,1,,Raphael Varane,88045755869252,Raphael Varane,88045755869252,Raphael Varane,88045755869252,Raphael Varane,88045755869252
+EB,José Mourinho,RCB,88045755964133,Fabio Cannavaro (Italy),3,,Sol Campbell,88046292831716,Sol Campbell,88046292831716,Carles Puyol,88040387251641,Sol Campbell,88046292831716
+EB,José Mourinho,RB,88046292831707,Albert Ferrer,1,,Lilian Thuram,88044145351392,Lilian Thuram,88044145351392,Lilian Thuram,88044145351392,Lilian Thuram,88044145351392
+EB,José Mourinho,DMF,88044145348029,Patrick Vieira,1,,Yaya Touré,88046292727298,Yaya Touré,88046292727298,Yaya Touré,88046292727298,Yaya Touré,88046292727298
+EB,José Mourinho,CMF,88046292831708,Frank Lampard,0,,,,,,,,,
+EB,José Mourinho,AMF,88045755960774,Tomas Rosicky,0,,,,,,,,,
+EB,José Mourinho,LWF,88041460993477,Pavel Nedved,1,,Gareth Bale Madrid,88041729329832,Gareth Bale Madrid,88041729329832,Gareth Bale Madrid,88041729329832,Gareth Bale Madrid,88041729329832
+EB,José Mourinho,CF,89138556575063,Lionel Messi (Argentina),1,,Johan Cruyff Barcelona,88039581945323,Johan Cruyff Barcelona,88039581945323,Johan Cruyff Barcelona,88039581945323,Johan Cruyff Barcelona,88039581945323
+EB,José Mourinho,RWF,88046292831669,Luis Figo,1,,Gareth Bale Madrid,88041729329832,Gareth Bale Madrid,88041729329832,Gareth Bale Madrid,88041729329832,Gareth Bale Madrid,88041729329832
+EB,Niko Kovač,GK,88040387118039,Gianluigi Buffon,1,,Peter Schmeichel,88046292835047,Peter Schmeichel,88046292835047,Peter Schmeichel,88046292835047,Peter Schmeichel,88046292835047
+EB,Niko Kovač,LB,89138288138433,Philipp Lahm,1,,Roberto Carlos,88046292831692,Roberto Carlos,88046292831692,Roberto Carlos,88046292831692,Roberto Carlos,88046292831692
+EB,Niko Kovač,LCB,88045755960770,Paolo Maldini,2,,Frank Rijkaard,88045755960808,Frank Rijkaard,88045755960808,Frank Rijkaard,88045755960808,Frank Rijkaard,88045755960808
+EB,Niko Kovač,RCB,88045755964133,Fabio Cannavaro (Italy),4,,Carles Puyol,88040387251641,Sol Campbell,88046292831716,Carles Puyol,88040387251641,Sol Campbell,88046292831716
+EB,Niko Kovač,RB,88033139494357,Javier Zanetti,1,,Albert Ferrer,88046292831707,Albert Ferrer,88046292831707,Albert Ferrer,88046292831707,Albert Ferrer,88046292831707
+EB,Niko Kovač,DMF,88045755829779,Daniele De Rossi,1,,Yaya Touré,88046292727298,Yaya Touré,88046292727298,Yaya Touré,88046292727298,Yaya Touré,88046292727298
+EB,Niko Kovač,LCMF,88039581945277,Patrick Vieira Arsenal,3,,Claude Makelele,88039581948642,Claude Makelele,88039581948642,Claude Makelele,88039581948642,Claude Makelele,88039581948642
+EB,Niko Kovač,RCMF,89138556678367,Rodrigo (Rodri),3,,Claude Makelele,88039581948642,Claude Makelele,88039581948642,Claude Makelele,88039581948642,Claude Makelele,88039581948642
+EB,Niko Kovač,AMF,88046292831708,Frank Lampard,1,,Jude Bellingham,89138556700485,Jude Bellingham,89138556700485,Jude Bellingham,89138556700485,Jude Bellingham,89138556700485
+EB,Niko Kovač,SS,89138556575063,Lionel Messi (Argentina),0,,,,,,,,,
+EB,Niko Kovač,CF,88046292831745,Didier Drogba,1,,Luis Suarez,88045755861057,Luis Suarez,88045755861057,Luis Suarez,88045755861057,Luis Suarez,88045755861057
+EB,Antonio Conte,GK,88046292835047,Peter Schmeichel,1,,Petr Cech,88045755829367,Petr Cech,88045755829367,Petr Cech,88045755829367,Petr Cech,88045755829367
+EB,Antonio Conte,LB,89138288138433,Philipp Lahm,1,,Roberto Carlos,88046292831692,Roberto Carlos,88046292831692,Roberto Carlos,88046292831692,Roberto Carlos,88046292831692
+EB,Antonio Conte,LCB,88045755960770,Paolo Maldini,1,,Raphael Varane,88045755869252,Raphael Varane,88045755869252,Raphael Varane,88045755869252,Raphael Varane,88045755869252
+EB,Antonio Conte,RCB,88045755964133,Fabio Cannavaro (Italy),3,,Jaap Stam,88045755964131,Sol Campbell,88046292831716,Sol Campbell,88046292831716,Sol Campbell,88046292831716
+EB,Antonio Conte,RB,88046292831707,Albert Ferrer,1,,Lilian Thuram,88044145351392,Lilian Thuram,88044145351392,Lilian Thuram,88044145351392,Lilian Thuram,88044145351392
+EB,Antonio Conte,DMF,88045755829779,Daniele De Rossi,1,,Yaya Touré,88046292727298,Yaya Touré,88046292727298,Yaya Touré,88046292727298,Yaya Touré,88046292727298
+EB,Antonio Conte,CMF,88046292831741,Xabi Alonso (Madrid),2,,Patrick Vieira Arsenal,88039581945277,Patrick Vieira Arsenal,88039581945277,Patrick Vieira Arsenal,88039581945277,Patrick Vieira Arsenal,88039581945277
+EB,Antonio Conte,AMF,88046292831708,Frank Lampard,0,,,,,,,,,
+EB,Antonio Conte,LWF,88045755863174,Eden Hazard,1,,Gareth Bale Madrid,88041729329832,Gareth Bale Madrid,88041729329832,Gareth Bale Madrid,88041729329832,Gareth Bale Madrid,88041729329832
+EB,Antonio Conte,CF,88046292831745,Didier Drogba,1,,Luis Suarez,88045755861057,Luis Suarez,88045755861057,Luis Suarez,88045755861057,Luis Suarez,88045755861057
+EB,Antonio Conte,RWF,88036360719793,David Beckham,2,,Lionel Messi,89136409091415,Lionel Messi,89136409091415,Lionel Messi,89136409091415,Lionel Messi,89136409091415
+EB,R. Rodríguez,GK,88040387118039,Gianluigi Buffon,1,,Peter Schmeichel,88046292835047,Peter Schmeichel,88046292835047,Peter Schmeichel,88046292835047,Peter Schmeichel,88046292835047
+EB,R. Rodríguez,LB,89138288138433,Philipp Lahm,1,,Roberto Carlos,88046292831692,Roberto Carlos,88046292831692,Roberto Carlos,88046292831692,Roberto Carlos,88046292831692
+EB,R. Rodríguez,LCB,88045755960770,Paolo Maldini,2,,Frank Rijkaard,88045755960808,Frank Rijkaard,88045755960808,Frank Rijkaard,88045755960808,Frank Rijkaard,88045755960808
+EB,R. Rodríguez,RCB,88045755964133,Fabio Cannavaro (Italy),3,,Sol Campbell,88046292831716,Sol Campbell,88046292831716,Sol Campbell,88046292831716,Sol Campbell,88046292831716
+EB,R. Rodríguez,RB,88046292831707,Albert Ferrer,1,,Lilian Thuram,88044145351392,Lilian Thuram,88044145351392,Lilian Thuram,88044145351392,Lilian Thuram,88044145351392
+EB,R. Rodríguez,DMF,89138556678367,Rodrigo (Rodri),1,,Paul Scholes,88046292831666,Paul Scholes,88046292831666,Paul Scholes,88046292831666,Paul Scholes,88046292831666
+EB,R. Rodríguez,LCMF,88039581948642,Claude Makelele,2,,Patrick Vieira (All Action),88046292831677,Patrick Vieira (All Action),88046292831677,Paul Scholes,88046292831666,Patrick Vieira (All Action),88046292831677
+EB,R. Rodríguez,RCMF,88045755889792,Gennaro Gattuso,1,,Patrick Vieira (All Action),88046292831677,Patrick Vieira (All Action),88046292831677,Patrick Vieira (All Action),88046292831677,Patrick Vieira (All Action),88046292831677
+EB,R. Rodríguez,AMF,89136409091415,Lionel Messi,1,,Gianfranco Zola,88040655554414,Gianfranco Zola,88040655554414,Gianfranco Zola,88040655554414,Gianfranco Zola,88040655554414
+EB,R. Rodríguez,LCF,88039045074413,Karl-Heinz Rummenigge,1,,Filippo Inzaghi,88039581945284,Filippo Inzaghi,88039581945284,Filippo Inzaghi,88039581945284,Filippo Inzaghi,88039581945284
+EB,R. Rodríguez,RCF,88045755861057,Luis Suarez,2,,Filippo Inzaghi,88039581945284,Didier Drogba,88046292831745,Didier Drogba,88046292831745,Didier Drogba,88046292831745
+EB,Didier Deschamps,GK,88040387118039,Gianluigi Buffon,1,,Peter Schmeichel,88046292835047,Peter Schmeichel,88046292835047,Peter Schmeichel,88046292835047,Peter Schmeichel,88046292835047
+EB,Didier Deschamps,LB,89138288138433,Philipp Lahm,1,,Roberto Carlos,88046292831692,Roberto Carlos,88046292831692,Roberto Carlos,88046292831692,Roberto Carlos,88046292831692
+EB,Didier Deschamps,LCB,88045755960770,Paolo Maldini,2,,Frank Rijkaard,88045755960808,Frank Rijkaard,88045755960808,Frank Rijkaard,88045755960808,Frank Rijkaard,88045755960808
+EB,Didier Deschamps,RCB,88045755964133,Fabio Cannavaro (Italy),3,,Sol Campbell,88046292831716,Sol Campbell,88046292831716,Sol Campbell,88046292831716,Sol Campbell,88046292831716
+EB,Didier Deschamps,RB,88033139494357,Javier Zanetti,1,,Albert Ferrer,88046292831707,Albert Ferrer,88046292831707,Albert Ferrer,88046292831707,Albert Ferrer,88046292831707
+EB,Didier Deschamps,DMF,88045755829779,Daniele De Rossi,1,,Yaya Touré,88046292727298,Yaya Touré,88046292727298,Yaya Touré,88046292727298,Yaya Touré,88046292727298
+EB,Didier Deschamps,LCMF,88045755889792,Gennaro Gattuso,2,,Patrick Vieira Arsenal,88039581945277,Claude Makelele,88039581948642,Claude Makelele,88039581948642,Claude Makelele,88039581948642
+EB,Didier Deschamps,RCMF,88039581811611,Edgar Davids,2,,Patrick Vieira Arsenal,88039581945277,Claude Makelele,88039581948642,Claude Makelele,88039581948642,Claude Makelele,88039581948642
+EB,Didier Deschamps,AMF,88046024308919,Harry Kane England,1,,Gianfranco Zola,88040655554414,Gianfranco Zola,88040655554414,Gianfranco Zola,88040655554414,Gianfranco Zola,88040655554414
+EB,Didier Deschamps,LCF,88039045074413,Karl-Heinz Rummenigge,1,,Filippo Inzaghi,88039581945284,Filippo Inzaghi,88039581945284,Filippo Inzaghi,88039581945284,Filippo Inzaghi,88039581945284
+EB,Didier Deschamps,RCF,89138556575063,Lionel Messi (Argentina),1,,Johan Cruyff Barcelona,88039581945323,Johan Cruyff Barcelona,88039581945323,Johan Cruyff Barcelona,88039581945323,Johan Cruyff Barcelona,88039581945323
+EB,Xabi Alonso,GK,88040387118039,Gianluigi Buffon,1,,Peter Schmeichel,88046292835047,Peter Schmeichel,88046292835047,Peter Schmeichel,88046292835047,Peter Schmeichel,88046292835047
+EB,Xabi Alonso,LB,89138288138433,Philipp Lahm,1,,Roberto Carlos,88046292831692,Roberto Carlos,88046292831692,Roberto Carlos,88046292831692,Roberto Carlos,88046292831692
+EB,Xabi Alonso,LCB,88045755960770,Paolo Maldini,2,,Frank Rijkaard,88045755960808,Frank Rijkaard,88045755960808,Frank Rijkaard,88045755960808,Frank Rijkaard,88045755960808
+EB,Xabi Alonso,RCB,88045755964133,Fabio Cannavaro (Italy),4,,Carles Puyol,88040387251641,Sol Campbell,88046292831716,Carles Puyol,88040387251641,Sol Campbell,88046292831716
+EB,Xabi Alonso,RB,88033139494357,Javier Zanetti,1,,Albert Ferrer,88046292831707,Albert Ferrer,88046292831707,Albert Ferrer,88046292831707,Albert Ferrer,88046292831707
+EB,Xabi Alonso,DMF,88044145348029,Patrick Vieira,1,,Daniele De Rossi,88045755829779,Daniele De Rossi,88045755829779,Daniele De Rossi,88045755829779,Daniele De Rossi,88045755829779
+EB,Xabi Alonso,LCMF,88045755889792,Gennaro Gattuso,1,,Claude Makelele,88039581948642,Claude Makelele,88039581948642,Claude Makelele,88039581948642,Claude Makelele,88039581948642
+EB,Xabi Alonso,RCMF,88039581811611,Edgar Davids,1,,Claude Makelele,88039581948642,Claude Makelele,88039581948642,Claude Makelele,88039581948642,Claude Makelele,88039581948642
+EB,Xabi Alonso,AMF,88046024308919,Harry Kane England,1,,Gianfranco Zola,88040655554414,Gianfranco Zola,88040655554414,Gianfranco Zola,88040655554414,Gianfranco Zola,88040655554414
+EB,Xabi Alonso,LCF,88039045074413,Karl-Heinz Rummenigge,1,,Filippo Inzaghi,88039581945284,Filippo Inzaghi,88039581945284,Filippo Inzaghi,88039581945284,Filippo Inzaghi,88039581945284
+EB,Xabi Alonso,RCF,89136140651034,Zlatan Ibrahimović,2,,Filippo Inzaghi,88039581945284,Didier Drogba,88046292831745,Didier Drogba,88046292831745,Didier Drogba,88046292831745
+EB,Pep Guardiola,GK,88040387118039,Gianluigi Buffon,1,,Peter Schmeichel,88046292835047,Peter Schmeichel,88046292835047,Peter Schmeichel,88046292835047,Peter Schmeichel,88046292835047
+EB,Pep Guardiola,LB,89138288138433,Philipp Lahm,1,,Roberto Carlos,88046292831692,Roberto Carlos,88046292831692,Roberto Carlos,88046292831692,Roberto Carlos,88046292831692
+EB,Pep Guardiola,LCB,88045755960770,Paolo Maldini,1,,Raphael Varane,88045755869252,Raphael Varane,88045755869252,Raphael Varane,88045755869252,Raphael Varane,88045755869252
+EB,Pep Guardiola,RCB,88045755964133,Fabio Cannavaro (Italy),3,,Carles Puyol,88040387251641,Sol Campbell,88046292831716,Carles Puyol,88040387251641,Sol Campbell,88046292831716
+EB,Pep Guardiola,RB,88046292831707,Albert Ferrer,1,,Lilian Thuram,88044145351392,Lilian Thuram,88044145351392,Lilian Thuram,88044145351392,Lilian Thuram,88044145351392
+EB,Pep Guardiola,DMF,88044145348029,Patrick Vieira,1,,Daniele De Rossi,88045755829779,Daniele De Rossi,88045755829779,Daniele De Rossi,88045755829779,Daniele De Rossi,88045755829779
+EB,Pep Guardiola,CMF,88046292831708,Frank Lampard,0,,,,,,,,,
+EB,Pep Guardiola,AMF,88041460993477,Pavel Nedved,1,,Lionel Messi,89136409091415,Lionel Messi,89136409091415,Lionel Messi,89136409091415,Lionel Messi,89136409091415
+EB,Pep Guardiola,LWF,88046292831669,Luis Figo,1,,Gareth Bale Madrid,88041729329832,Gareth Bale Madrid,88041729329832,Gareth Bale Madrid,88041729329832,Gareth Bale Madrid,88041729329832
+EB,Pep Guardiola,CF,88046292831745,Didier Drogba,1,,Luis Suarez,88045755861057,Luis Suarez,88045755861057,Luis Suarez,88045755861057,Luis Suarez,88045755861057
+EB,Pep Guardiola,RWF,88036360719793,David Beckham,2,,Lionel Messi,89136409091415,Lionel Messi,89136409091415,Lionel Messi,89136409091415,Lionel Messi,89136409091415
+ALL,Hansi Flick,GK,106804025554930,Alisson Becker,1,,Peter Schmeichel,88046292835047,Peter Schmeichel,88046292835047,Peter Schmeichel,88046292835047,Peter Schmeichel,88046292835047
+ALL,Hansi Flick,LB,89138288138433,Philipp Lahm,1,,Roberto Carlos,88046292831692,Roberto Carlos,88046292831692,Roberto Carlos,88046292831692,Roberto Carlos,88046292831692
+ALL,Hansi Flick,LCB,88045755960770,Paolo Maldini,1,,Raphael Varane,88045755869252,Raphael Varane,88045755869252,Raphael Varane,88045755869252,Raphael Varane,88045755869252
+ALL,Hansi Flick,RCB,88045755964133,Fabio Cannavaro (Italy),3,,Carles Puyol,88040387251641,Sol Campbell,88046292831716,Carles Puyol,88040387251641,Sol Campbell,88046292831716
+ALL,Hansi Flick,RB,88033139494357,Javier Zanetti,1,,Albert Ferrer,88046292831707,Albert Ferrer,88046292831707,Albert Ferrer,88046292831707,Albert Ferrer,88046292831707
+ALL,Hansi Flick,DMF,88044145348029,Patrick Vieira,1,,Aurélien Tchouameni,106763760292838,Aurélien Tchouameni,106763760292838,Aurélien Tchouameni,106763760292838,Aurélien Tchouameni,106763760292838
+ALL,Hansi Flick,CMF,89138556678367,Rodrigo (Rodri),1,,Edgar Davids,88039581811611,Edgar Davids,88039581811611,Edgar Davids,88039581811611,Edgar Davids,88039581811611
+ALL,Hansi Flick,AMF,88046292831708,Frank Lampard,1,,Arda Güler,106764028750090,Arda Güler,106764028750090,Arda Güler,106764028750090,Arda Güler,106764028750090
+ALL,Hansi Flick,LWF,106800804418912,Désiré Doué,1,,Marcus Rashford,106766981509166,Marcus Rashford,106766981509166,Marcus Rashford,106766981509166,Marcus Rashford,106766981509166
+ALL,Hansi Flick,CF,88045755964138,Andriy Shevchenko,1,,Lautaro Martinez,106750070073457,Lautaro Martinez,106750070073457,Lautaro Martinez,106750070073457,Lautaro Martinez,106750070073457
+ALL,Hansi Flick,RWF,88041460993477,Pavel Nedved,1,,Arda Güler,106764028750090,Arda Güler,106764028750090,Arda Güler,106764028750090,Arda Güler,106764028750090
+ALL,Arsène Wenger,GK,106804025554930,Alisson Becker,1,,Peter Schmeichel,88046292835047,Peter Schmeichel,88046292835047,Peter Schmeichel,88046292835047,Peter Schmeichel,88046292835047
+ALL,Arsène Wenger,LB,89138288138433,Philipp Lahm,1,,Roberto Carlos,88046292831692,Roberto Carlos,88046292831692,Roberto Carlos,88046292831692,Roberto Carlos,88046292831692
+ALL,Arsène Wenger,LCB,88045755960770,Paolo Maldini,2,,Frank Rijkaard,88045755960808,Frank Rijkaard,88045755960808,Frank Rijkaard,88045755960808,Frank Rijkaard,88045755960808
+ALL,Arsène Wenger,RCB,88045755964133,Fabio Cannavaro (Italy),4,,Carles Puyol,88040387251641,Sol Campbell,88046292831716,Carles Puyol,88040387251641,Sol Campbell,88046292831716
+ALL,Arsène Wenger,RB,88033139494357,Javier Zanetti,1,,Albert Ferrer,88046292831707,Albert Ferrer,88046292831707,Albert Ferrer,88046292831707,Albert Ferrer,88046292831707
+ALL,Arsène Wenger,DMF,88044145348029,Patrick Vieira,0,,,,,,,,,
+ALL,Arsène Wenger,LCMF,88044413653830,Bastian Schweinsteiger,1,,Declan Rice,106763760282015,Declan Rice,106763760282015,Declan Rice,106763760282015,Declan Rice,106763760282015
+ALL,Arsène Wenger,RCMF,106804025634652,Moises Caicedo,3,,Declan Rice,106763760282015,Pedri,106765907789861,Pedri,106765907789861,Pedri,106765907789861
+ALL,Arsène Wenger,AMF,88046292831708,Frank Lampard,1,,Bruno Fernandes Show Time,106768592071776,Bruno Fernandes Show Time,106768592071776,Bruno Fernandes Show Time,106768592071776,Bruno Fernandes Show Time,106768592071776
+ALL,Arsène Wenger,LCF,88039045074413,Karl-Heinz Rummenigge,1,,Lautaro Martinez,106750070073457,Lautaro Martinez,106750070073457,Lautaro Martinez,106750070073457,Lautaro Martinez,106750070073457
+ALL,Arsène Wenger,RCF,89138556575063,Lionel Messi (Argentina),1,,Johan Cruyff Barcelona,88039581945323,Johan Cruyff Barcelona,88039581945323,Johan Cruyff Barcelona,88039581945323,Johan Cruyff Barcelona,88039581945323
+ALL,Mikel Arteta,GK,106804025554930,Alisson Becker,1,,Peter Schmeichel,88046292835047,Peter Schmeichel,88046292835047,Peter Schmeichel,88046292835047,Peter Schmeichel,88046292835047
+ALL,Mikel Arteta,LB,89138288138433,Philipp Lahm,1,,Marc Cucurella,106787651045215,Marc Cucurella,106787651045215,Marc Cucurella,106787651045215,Marc Cucurella,106787651045215
+ALL,Mikel Arteta,LCB,88045755960770,Paolo Maldini,1,,Raphael Varane,88045755869252,Raphael Varane,88045755869252,Raphael Varane,88045755869252,Raphael Varane,88045755869252
+ALL,Mikel Arteta,RCB,88045755964133,Fabio Cannavaro (Italy),3,,Jaap Stam,88045755964131,Sol Campbell,88046292831716,Sol Campbell,88046292831716,Sol Campbell,88046292831716
+ALL,Mikel Arteta,RB,88046292831707,Albert Ferrer,1,,Lilian Thuram,88044145351392,Lilian Thuram,88044145351392,Lilian Thuram,88044145351392,Lilian Thuram,88044145351392
+ALL,Mikel Arteta,DMF,88044145348029,Patrick Vieira,1,,Aurélien Tchouameni,106763760292838,Aurélien Tchouameni,106763760292838,Aurélien Tchouameni,106763760292838,Aurélien Tchouameni,106763760292838
+ALL,Mikel Arteta,CMF,88046292831708,Frank Lampard,1,,Bruno Fernandes Show Time,106768592071776,Bruno Fernandes Show Time,106768592071776,Bruno Fernandes Show Time,106768592071776,Bruno Fernandes Show Time,106768592071776
+ALL,Mikel Arteta,AMF,106788187843931,Kevin De Bruyne,1,,Pavel Nedved,88041460993477,Pavel Nedved,88041460993477,Pavel Nedved,88041460993477,Pavel Nedved,88041460993477
+ALL,Mikel Arteta,LWF,106800804418912,Désiré Doué,1,,Pavel Nedved,88041460993477,Pavel Nedved,88041460993477,Pavel Nedved,88041460993477,Pavel Nedved,88041460993477
+ALL,Mikel Arteta,CF,89138556575063,Lionel Messi (Argentina),1,,Johan Cruyff Barcelona,88039581945323,Johan Cruyff Barcelona,88039581945323,Johan Cruyff Barcelona,88039581945323,Johan Cruyff Barcelona,88039581945323
+ALL,Mikel Arteta,RWF,106802415006264,Bukayo Saka,1,,Pavel Nedved,88041460993477,Pavel Nedved,88041460993477,Pavel Nedved,88041460993477,Pavel Nedved,88041460993477
+ALL,Jürgen Klopp,GK,106804025554930,Alisson Becker,1,,Peter Schmeichel,88046292835047,Peter Schmeichel,88046292835047,Peter Schmeichel,88046292835047,Peter Schmeichel,88046292835047
+ALL,Jürgen Klopp,LB,89138288138433,Philipp Lahm,1,,Marc Cucurella,106787651045215,Marc Cucurella,106787651045215,Marc Cucurella,106787651045215,Marc Cucurella,106787651045215
+ALL,Jürgen Klopp,LCB,88045755960770,Paolo Maldini,2,,Frank Rijkaard,88045755960808,Frank Rijkaard,88045755960808,Frank Rijkaard,88045755960808,Frank Rijkaard,88045755960808
+ALL,Jürgen Klopp,RCB,88045755964133,Fabio Cannavaro (Italy),4,,Jaap Stam,88045755964131,Sol Campbell,88046292831716,Sol Campbell,88046292831716,Sol Campbell,88046292831716
+ALL,Jürgen Klopp,RB,88046292831707,Albert Ferrer,1,,Lilian Thuram,88044145351392,Lilian Thuram,88044145351392,Lilian Thuram,88044145351392,Lilian Thuram,88044145351392
+ALL,Jürgen Klopp,DMF,88044145348029,Patrick Vieira,1,,Aurélien Tchouameni,106763760292838,Aurélien Tchouameni,106763760292838,Aurélien Tchouameni,106763760292838,Aurélien Tchouameni,106763760292838
+ALL,Jürgen Klopp,LCMF,88039581948642,Claude Makelele,1,,Edgar Davids,88039581811611,Edgar Davids,88039581811611,Edgar Davids,88039581811611,Edgar Davids,88039581811611
+ALL,Jürgen Klopp,RCMF,88045755889792,Gennaro Gattuso,1,,Edgar Davids,88039581811611,Edgar Davids,88039581811611,Edgar Davids,88039581811611,Edgar Davids,88039581811611
+ALL,Jürgen Klopp,LWF,88041460993477,Pavel Nedved,0,,,,,,,,,
+ALL,Jürgen Klopp,CF,88045755964138,Andriy Shevchenko,1,,Lautaro Martinez,106750070073457,Lautaro Martinez,106750070073457,Lautaro Martinez,106750070073457,Lautaro Martinez,106750070073457
+ALL,Jürgen Klopp,RWF,106802415006264,Bukayo Saka,1,,Marcus Rashford,106766981509166,Marcus Rashford,106766981509166,Marcus Rashford,106766981509166,Marcus Rashford,106766981509166
+ALL,Cristian Chivu,GK,106804025554930,Alisson Becker,1,,Peter Schmeichel,88046292835047,Peter Schmeichel,88046292835047,Peter Schmeichel,88046292835047,Peter Schmeichel,88046292835047
+ALL,Cristian Chivu,LB,89138288138433,Philipp Lahm,1,,Roberto Carlos,88046292831692,Roberto Carlos,88046292831692,Roberto Carlos,88046292831692,Roberto Carlos,88046292831692
+ALL,Cristian Chivu,LCB,88045755960770,Paolo Maldini,1,,Raphael Varane,88045755869252,Raphael Varane,88045755869252,Raphael Varane,88045755869252,Raphael Varane,88045755869252
+ALL,Cristian Chivu,RCB,88045755964133,Fabio Cannavaro (Italy),3,,Carles Puyol,88040387251641,Sol Campbell,88046292831716,Carles Puyol,88040387251641,Sol Campbell,88046292831716
+ALL,Cristian Chivu,RB,88046292831707,Albert Ferrer,1,,Lilian Thuram,88044145351392,Lilian Thuram,88044145351392,Lilian Thuram,88044145351392,Lilian Thuram,88044145351392
+ALL,Cristian Chivu,DMF,88044145348029,Patrick Vieira,1,,Aurélien Tchouameni,106763760292838,Aurélien Tchouameni,106763760292838,Aurélien Tchouameni,106763760292838,Aurélien Tchouameni,106763760292838
+ALL,Cristian Chivu,CMF,88046292831708,Frank Lampard,1,,Bruno Fernandes Show Time,106768592071776,Bruno Fernandes Show Time,106768592071776,Bruno Fernandes Show Time,106768592071776,Bruno Fernandes Show Time,106768592071776
+ALL,Cristian Chivu,LMF,88041460993477,Pavel Nedved,1,,Jamal Musiala,106773155552016,Jamal Musiala,106773155552016,Jamal Musiala,106773155552016,Jamal Musiala,106773155552016
+ALL,Cristian Chivu,RMF,88036360719793,David Beckham,1,,Cody Gakpo,106819057999004,Cody Gakpo,106819057999004,Cody Gakpo,106819057999004,Cody Gakpo,106819057999004
+ALL,Cristian Chivu,SS,89138556575063,Lionel Messi (Argentina),1,,Johan Cruyff Barcelona,88039581945323,Johan Cruyff Barcelona,88039581945323,Johan Cruyff Barcelona,88039581945323,Johan Cruyff Barcelona,88039581945323
+ALL,Cristian Chivu,CF,88046292831745,Didier Drogba,1,,Luis Suarez,88045755861057,Luis Suarez,88045755861057,Luis Suarez,88045755861057,Luis Suarez,88045755861057
+ALL,José Mourinho,GK,106804025554930,Alisson Becker,1,,Peter Schmeichel,88046292835047,Peter Schmeichel,88046292835047,Peter Schmeichel,88046292835047,Peter Schmeichel,88046292835047
+ALL,José Mourinho,LB,89138288138433,Philipp Lahm,1,,Roberto Carlos,88046292831692,Roberto Carlos,88046292831692,Roberto Carlos,88046292831692,Roberto Carlos,88046292831692
+ALL,José Mourinho,LCB,88045755960770,Paolo Maldini,1,,Raphael Varane,88045755869252,Raphael Varane,88045755869252,Raphael Varane,88045755869252,Raphael Varane,88045755869252
+ALL,José Mourinho,RCB,88045755964133,Fabio Cannavaro (Italy),3,,Sol Campbell,88046292831716,Sol Campbell,88046292831716,Carles Puyol,88040387251641,Sol Campbell,88046292831716
+ALL,José Mourinho,RB,88046292831707,Albert Ferrer,1,,Lilian Thuram,88044145351392,Lilian Thuram,88044145351392,Lilian Thuram,88044145351392,Lilian Thuram,88044145351392
+ALL,José Mourinho,DMF,106763760292838,Aurélien Tchouameni,1,,Daniele De Rossi,88045755829779,Daniele De Rossi,88045755829779,Daniele De Rossi,88045755829779,Daniele De Rossi,88045755829779
+ALL,José Mourinho,CMF,88046292831708,Frank Lampard,1,,Bruno Fernandes Show Time,106768592071776,Bruno Fernandes Show Time,106768592071776,Bruno Fernandes Show Time,106768592071776,Bruno Fernandes Show Time,106768592071776
+ALL,José Mourinho,AMF,88045755960774,Tomas Rosicky,0,,,,,,,,,
+ALL,José Mourinho,LWF,106800804418912,Désiré Doué,1,,Pavel Nedved,88041460993477,Pavel Nedved,88041460993477,Pavel Nedved,88041460993477,Pavel Nedved,88041460993477
+ALL,José Mourinho,CF,89138556575063,Lionel Messi (Argentina),1,,Johan Cruyff Barcelona,88039581945323,Johan Cruyff Barcelona,88039581945323,Johan Cruyff Barcelona,88039581945323,Johan Cruyff Barcelona,88039581945323
+ALL,José Mourinho,RWF,106802415006264,Bukayo Saka,1,,Pavel Nedved,88041460993477,Pavel Nedved,88041460993477,Pavel Nedved,88041460993477,Pavel Nedved,88041460993477
+ALL,Niko Kovač,GK,106804025554930,Alisson Becker,1,,Peter Schmeichel,88046292835047,Peter Schmeichel,88046292835047,Peter Schmeichel,88046292835047,Peter Schmeichel,88046292835047
+ALL,Niko Kovač,LB,89138288138433,Philipp Lahm,1,,Roberto Carlos,88046292831692,Roberto Carlos,88046292831692,Roberto Carlos,88046292831692,Roberto Carlos,88046292831692
+ALL,Niko Kovač,LCB,88045755960770,Paolo Maldini,2,,Frank Rijkaard,88045755960808,Frank Rijkaard,88045755960808,Frank Rijkaard,88045755960808,Frank Rijkaard,88045755960808
+ALL,Niko Kovač,RCB,88045755964133,Fabio Cannavaro (Italy),4,,Carles Puyol,88040387251641,Sol Campbell,88046292831716,Carles Puyol,88040387251641,Sol Campbell,88046292831716
+ALL,Niko Kovač,RB,88033139494357,Javier Zanetti,1,,Albert Ferrer,88046292831707,Albert Ferrer,88046292831707,Albert Ferrer,88046292831707,Albert Ferrer,88046292831707
+ALL,Niko Kovač,DMF,88044145348029,Patrick Vieira,1,,Aurélien Tchouameni,106763760292838,Aurélien Tchouameni,106763760292838,Aurélien Tchouameni,106763760292838,Aurélien Tchouameni,106763760292838
+ALL,Niko Kovač,LCMF,88039581948642,Claude Makelele,3,,Gennaro Gattuso,88045755889792,Gennaro Gattuso,88045755889792,Pedri,106765907789861,Gennaro Gattuso,88045755889792
+ALL,Niko Kovač,RCMF,106804025634652,Moises Caicedo,3,,Gennaro Gattuso,88045755889792,Gennaro Gattuso,88045755889792,Pedri,106765907789861,Gennaro Gattuso,88045755889792
+ALL,Niko Kovač,AMF,89138288136169,Andres Iniesta,1,,Jude Bellingham,89138556700485,Jude Bellingham,89138556700485,Jude Bellingham,89138556700485,Jude Bellingham,89138556700485
+ALL,Niko Kovač,SS,89138556575063,Lionel Messi (Argentina),0,,,,,,,,,
+ALL,Niko Kovač,CF,88046292831745,Didier Drogba,1,,Luis Suarez,88045755861057,Luis Suarez,88045755861057,Luis Suarez,88045755861057,Luis Suarez,88045755861057
+ALL,Antonio Conte,GK,106804025554930,Alisson Becker,1,,Peter Schmeichel,88046292835047,Peter Schmeichel,88046292835047,Peter Schmeichel,88046292835047,Peter Schmeichel,88046292835047
+ALL,Antonio Conte,LB,89138288138433,Philipp Lahm,1,,Roberto Carlos,88046292831692,Roberto Carlos,88046292831692,Roberto Carlos,88046292831692,Roberto Carlos,88046292831692
+ALL,Antonio Conte,LCB,88045755960770,Paolo Maldini,1,,Raphael Varane,88045755869252,Raphael Varane,88045755869252,Raphael Varane,88045755869252,Raphael Varane,88045755869252
+ALL,Antonio Conte,RCB,88045755964133,Fabio Cannavaro (Italy),3,,Jaap Stam,88045755964131,Sol Campbell,88046292831716,Sol Campbell,88046292831716,Sol Campbell,88046292831716
+ALL,Antonio Conte,RB,88046292831707,Albert Ferrer,1,,Lilian Thuram,88044145351392,Lilian Thuram,88044145351392,Lilian Thuram,88044145351392,Lilian Thuram,88044145351392
+ALL,Antonio Conte,DMF,88044145348029,Patrick Vieira,1,,Aurélien Tchouameni,106763760292838,Aurélien Tchouameni,106763760292838,Aurélien Tchouameni,106763760292838,Aurélien Tchouameni,106763760292838
+ALL,Antonio Conte,CMF,89138556678367,Rodrigo (Rodri),1,,Edgar Davids,88039581811611,Edgar Davids,88039581811611,Edgar Davids,88039581811611,Edgar Davids,88039581811611
+ALL,Antonio Conte,AMF,88046292831708,Frank Lampard,1,,Eden Hazard Belgium,89137214427270,Eden Hazard Belgium,89137214427270,Eden Hazard Belgium,89137214427270,Eden Hazard Belgium,89137214427270
+ALL,Antonio Conte,LWF,106800804418912,Désiré Doué,1,,Jamal Musiala,106773155552016,Jamal Musiala,106773155552016,Jamal Musiala,106773155552016,Jamal Musiala,106773155552016
+ALL,Antonio Conte,CF,88046292831745,Didier Drogba,1,,Luis Suarez,88045755861057,Luis Suarez,88045755861057,Luis Suarez,88045755861057,Luis Suarez,88045755861057
+ALL,Antonio Conte,RWF,106802415006264,Bukayo Saka,1,,Lionel Messi,89136409091415,Lionel Messi,89136409091415,Lionel Messi,89136409091415,Lionel Messi,89136409091415
+ALL,R. Rodríguez,GK,106804025554930,Alisson Becker,1,,Peter Schmeichel,88046292835047,Peter Schmeichel,88046292835047,Peter Schmeichel,88046292835047,Peter Schmeichel,88046292835047
+ALL,R. Rodríguez,LB,89138288138433,Philipp Lahm,1,,Roberto Carlos,88046292831692,Roberto Carlos,88046292831692,Roberto Carlos,88046292831692,Roberto Carlos,88046292831692
+ALL,R. Rodríguez,LCB,88045755960770,Paolo Maldini,1,,Raphael Varane,88045755869252,Raphael Varane,88045755869252,Raphael Varane,88045755869252,Raphael Varane,88045755869252
+ALL,R. Rodríguez,RCB,88045755964133,Fabio Cannavaro (Italy),3,,Jaap Stam,88045755964131,Sol Campbell,88046292831716,Sol Campbell,88046292831716,Sol Campbell,88046292831716
+ALL,R. Rodríguez,RB,88046292831707,Albert Ferrer,1,,Lilian Thuram,88044145351392,Lilian Thuram,88044145351392,Lilian Thuram,88044145351392,Lilian Thuram,88044145351392
+ALL,R. Rodríguez,DMF,89138556678367,Rodrigo (Rodri),1,,Pedri,106765907789861,Pedri,106765907789861,Pedri,106765907789861,Pedri,106765907789861
+ALL,R. Rodríguez,CMF,88045755889792,Gennaro Gattuso,3,,Patrick Vieira Arsenal,88039581945277,Patrick Vieira Arsenal,88039581945277,Pedri,106765907789861,Patrick Vieira Arsenal,88039581945277
+ALL,R. Rodríguez,AMF,106788187843931,Kevin De Bruyne,1,,Lionel Messi,89136409091415,Lionel Messi,89136409091415,Lionel Messi,89136409091415,Lionel Messi,89136409091415
+ALL,R. Rodríguez,LWF,106800804418912,Désiré Doué,1,,Vinicius Junior,106801341253943,Vinicius Junior,106801341253943,Vinicius Junior,106801341253943,Vinicius Junior,106801341253943
+ALL,R. Rodríguez,CF,88045755964138,Andriy Shevchenko,1,,Lautaro Martinez,106750070073457,Lautaro Martinez,106750070073457,Lautaro Martinez,106750070073457,Lautaro Martinez,106750070073457
+ALL,R. Rodríguez,RWF,106802415006264,Bukayo Saka,1,,Lionel Messi,89136409091415,Lionel Messi,89136409091415,Lionel Messi,89136409091415,Lionel Messi,89136409091415
+ALL,Didier Deschamps,GK,106804025554930,Alisson Becker,1,,Peter Schmeichel,88046292835047,Peter Schmeichel,88046292835047,Peter Schmeichel,88046292835047,Peter Schmeichel,88046292835047
+ALL,Didier Deschamps,LB,89138288138433,Philipp Lahm,1,,Roberto Carlos,88046292831692,Roberto Carlos,88046292831692,Roberto Carlos,88046292831692,Roberto Carlos,88046292831692
+ALL,Didier Deschamps,LCB,88045755960770,Paolo Maldini,2,,Frank Rijkaard,88045755960808,Frank Rijkaard,88045755960808,Frank Rijkaard,88045755960808,Frank Rijkaard,88045755960808
+ALL,Didier Deschamps,RCB,88045755964133,Fabio Cannavaro (Italy),4,,Jaap Stam,88045755964131,Sol Campbell,88046292831716,Sol Campbell,88046292831716,Sol Campbell,88046292831716
+ALL,Didier Deschamps,RB,88033139494357,Javier Zanetti,1,,Albert Ferrer,88046292831707,Albert Ferrer,88046292831707,Albert Ferrer,88046292831707,Albert Ferrer,88046292831707
+ALL,Didier Deschamps,DMF,88044145348029,Patrick Vieira,1,,Aurélien Tchouameni,106763760292838,Aurélien Tchouameni,106763760292838,Aurélien Tchouameni,106763760292838,Aurélien Tchouameni,106763760292838
+ALL,Didier Deschamps,LCMF,106804025634652,Moises Caicedo,1,,Gennaro Gattuso,88045755889792,Gennaro Gattuso,88045755889792,Gennaro Gattuso,88045755889792,Gennaro Gattuso,88045755889792
+ALL,Didier Deschamps,RCMF,88039581948642,Claude Makelele,1,,Gennaro Gattuso,88045755889792,Gennaro Gattuso,88045755889792,Gennaro Gattuso,88045755889792,Gennaro Gattuso,88045755889792
+ALL,Didier Deschamps,AMF,106788187843931,Kevin De Bruyne,1,,Jamal Musiala,106773155552016,Jamal Musiala,106773155552016,Jamal Musiala,106773155552016,Jamal Musiala,106773155552016
+ALL,Didier Deschamps,LCF,88045755964138,Andriy Shevchenko,1,,Lautaro Martinez,106750070073457,Lautaro Martinez,106750070073457,Lautaro Martinez,106750070073457,Lautaro Martinez,106750070073457
+ALL,Didier Deschamps,RCF,89138556575063,Lionel Messi (Argentina),1,,Johan Cruyff Barcelona,88039581945323,Johan Cruyff Barcelona,88039581945323,Johan Cruyff Barcelona,88039581945323,Johan Cruyff Barcelona,88039581945323
+ALL,Xabi Alonso,GK,106804025554930,Alisson Becker,1,,Peter Schmeichel,88046292835047,Peter Schmeichel,88046292835047,Peter Schmeichel,88046292835047,Peter Schmeichel,88046292835047
+ALL,Xabi Alonso,LB,89138288138433,Philipp Lahm,1,,Roberto Carlos,88046292831692,Roberto Carlos,88046292831692,Roberto Carlos,88046292831692,Roberto Carlos,88046292831692
+ALL,Xabi Alonso,LCB,88045755960770,Paolo Maldini,1,,Raphael Varane,88045755869252,Raphael Varane,88045755869252,Raphael Varane,88045755869252,Raphael Varane,88045755869252
+ALL,Xabi Alonso,RCB,88045755964133,Fabio Cannavaro (Italy),3,,Carles Puyol,88040387251641,Sol Campbell,88046292831716,Carles Puyol,88040387251641,Sol Campbell,88046292831716
+ALL,Xabi Alonso,RB,88046292831707,Albert Ferrer,1,,Lilian Thuram,88044145351392,Lilian Thuram,88044145351392,Lilian Thuram,88044145351392,Lilian Thuram,88044145351392
+ALL,Xabi Alonso,DMF,88044145348029,Patrick Vieira,1,,Aurélien Tchouameni,106763760292838,Aurélien Tchouameni,106763760292838,Aurélien Tchouameni,106763760292838,Aurélien Tchouameni,106763760292838
+ALL,Xabi Alonso,CMF,106804025634652,Moises Caicedo,1,,Edgar Davids,88039581811611,Edgar Davids,88039581811611,Edgar Davids,88039581811611,Edgar Davids,88039581811611
+ALL,Xabi Alonso,AMF,106788187843931,Kevin De Bruyne,2,,Jamal Musiala,106773155552016,Lionel Messi,89136409091415,Lionel Messi,89136409091415,Lionel Messi,89136409091415
+ALL,Xabi Alonso,LWF,106800804418912,Désiré Doué,1,,Jamal Musiala,106773155552016,Jamal Musiala,106773155552016,Jamal Musiala,106773155552016,Jamal Musiala,106773155552016
+ALL,Xabi Alonso,CF,88045755964138,Andriy Shevchenko,1,,Lautaro Martinez,106750070073457,Lautaro Martinez,106750070073457,Lautaro Martinez,106750070073457,Lautaro Martinez,106750070073457
+ALL,Xabi Alonso,RWF,106802415006264,Bukayo Saka,1,,Lionel Messi,89136409091415,Lionel Messi,89136409091415,Lionel Messi,89136409091415,Lionel Messi,89136409091415
+ALL,Pep Guardiola,GK,106804025554930,Alisson Becker,1,,Peter Schmeichel,88046292835047,Peter Schmeichel,88046292835047,Peter Schmeichel,88046292835047,Peter Schmeichel,88046292835047
+ALL,Pep Guardiola,LB,89138288138433,Philipp Lahm,1,,Roberto Carlos,88046292831692,Roberto Carlos,88046292831692,Roberto Carlos,88046292831692,Roberto Carlos,88046292831692
+ALL,Pep Guardiola,LCB,88045755960770,Paolo Maldini,1,,Raphael Varane,88045755869252,Raphael Varane,88045755869252,Raphael Varane,88045755869252,Raphael Varane,88045755869252
+ALL,Pep Guardiola,RCB,88045755964133,Fabio Cannavaro (Italy),3,,Carles Puyol,88040387251641,Sol Campbell,88046292831716,Carles Puyol,88040387251641,Sol Campbell,88046292831716
+ALL,Pep Guardiola,RB,88046292831707,Albert Ferrer,1,,Lilian Thuram,88044145351392,Lilian Thuram,88044145351392,Lilian Thuram,88044145351392,Lilian Thuram,88044145351392
+ALL,Pep Guardiola,DMF,88044145348029,Patrick Vieira,1,,Aurélien Tchouameni,106763760292838,Aurélien Tchouameni,106763760292838,Aurélien Tchouameni,106763760292838,Aurélien Tchouameni,106763760292838
+ALL,Pep Guardiola,CMF,88046292831708,Frank Lampard,1,,Bruno Fernandes Show Time,106768592071776,Bruno Fernandes Show Time,106768592071776,Bruno Fernandes Show Time,106768592071776,Bruno Fernandes Show Time,106768592071776
+ALL,Pep Guardiola,AMF,106788187843931,Kevin De Bruyne,2,,Jamal Musiala,106773155552016,Lionel Messi,89136409091415,Lionel Messi,89136409091415,Lionel Messi,89136409091415
+ALL,Pep Guardiola,LWF,106800804418912,Désiré Doué,1,,Jamal Musiala,106773155552016,Jamal Musiala,106773155552016,Jamal Musiala,106773155552016,Jamal Musiala,106773155552016
+ALL,Pep Guardiola,CF,88046292831745,Didier Drogba,1,,Luis Suarez,88045755861057,Luis Suarez,88045755861057,Luis Suarez,88045755861057,Luis Suarez,88045755861057
+ALL,Pep Guardiola,RWF,106802415006264,Bukayo Saka,1,,Lionel Messi,89136409091415,Lionel Messi,89136409091415,Lionel Messi,89136409091415,Lionel Messi,89136409091415

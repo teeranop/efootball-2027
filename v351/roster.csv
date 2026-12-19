@@ -1,0 +1,553 @@
+﻿pool,coach,role,slot,card_id,name,foot,defA,defB,build,attack_style,defence_A,defence_B
+EB,Hansi Flick,XI,GK,88040387118039,Gianluigi Buffon,Right,GK,GK,0-0-0-0-0-4-0-12-8-10,Offensive Goalkeeper,Basic,Basic
+EB,Hansi Flick,XI,LB,89138288138433,Philipp Lahm,Right,LB,LB,0-4-4-6-12-8-8-0-0-0,Offensive Full-back,Basic,Basic
+EB,Hansi Flick,XI,LCB,88045755960770,Paolo Maldini,Right,LCB,LCB,0-0-0-4-6-8-13-0-0-0,Build Up,High Line Master,High Line Master
+EB,Hansi Flick,XI,RCB,88045755964133,Fabio Cannavaro (Italy),Right,RCB,RCB,0-0-0-2-7-8-13-0-0-0,Destroyer,Destroyer,Destroyer
+EB,Hansi Flick,XI,RB,88046292831707,Albert Ferrer,Right,RB,RB,0-4-4-5-11-11-8-0-0-0,Defensive Full-back,Destroyer,Destroyer
+EB,Hansi Flick,XI,DMF,88044145348029,Patrick Vieira,Right,DMF,DMF,0-8-4-4-8-4-13-0-0-0,Anchor Man,Basic,Basic
+EB,Hansi Flick,XI,CMF,89138556678367,Rodrigo (Rodri),Right,CMF,CMF,0-12-8-4-8-1-9-0-0-0,Orchestrator,Basic,Basic
+EB,Hansi Flick,XI,AMF,88046292831708,Frank Lampard,Right,CMF,CMF,1-8-9-13-4-0-4-0-0-0,Hole Player,All Action Defender,All Action Defender
+EB,Hansi Flick,XI,LWF,88046292831669,Luis Figo,Right,LMF,LMF,5-3-12-11-8-0-0-0-0-0,Prolific Winger,Basic,Basic
+EB,Hansi Flick,XI,CF,88039045074413,Karl-Heinz Rummenigge,Right,CF,CF,10-0-4-12-8-4-0-0-0-0,Goal Poacher,Basic,Basic
+EB,Hansi Flick,XI,RWF,88041460993477,Pavel Nedved,Right,RMF,RMF,4-3-12-11-8-0-0-0-0-0,Creative Playmaker,Basic,Basic
+EB,Hansi Flick,BENCH,GK,88046292835047,Peter Schmeichel,Right,,,0-1-0-0-0-4-0-12-8-9,Defensive Goalkeeper,,
+EB,Hansi Flick,BENCH,LB,88046292831692,Roberto Carlos,Left,,,0-4-4-5-12-4-12-0-0-0,Offensive Full-back,,
+EB,Hansi Flick,BENCH,LCB,88045755869252,Raphael Varane,Right,,,0-0-0-4-6-8-14-0-0-0,Build Up,,
+EB,Hansi Flick,BENCH,RCB,88040387251641,Carles Puyol,Right,,,0-0-0-3-11-9-11-0-0-0,Destroyer,,
+EB,Hansi Flick,BENCH,RB,88044145351392,Lilian Thuram,Right,,,0-4-4-7-12-7-8-0-0-0,Defensive Full-back,,
+EB,Hansi Flick,BENCH,DMF,88045755829779,Daniele De Rossi,Right,,,0-7-4-4-8-7-13-0-0-0,Anchor Man,,
+EB,Hansi Flick,BENCH,CMF,88039581811611,Edgar Davids,Left,,,0-8-8-5-8-6-10-0-0-0,Destroyer,,
+EB,Hansi Flick,BENCH,AMF,88046024308919,Harry Kane England,Right,,,4-7-10-14-4-0-0-0-0-0,Creative Playmaker,,
+EB,Hansi Flick,BENCH,LWF,88041729329832,Gareth Bale Madrid,Left,,,4-11-9-10-4-0-0-0-0-0,Prolific Winger,,
+EB,Hansi Flick,BENCH,CF,88039581945284,Filippo Inzaghi,Right,,,8-1-7-8-11-4-0-0-0-0,Goal Poacher,,
+EB,Hansi Flick,BENCH,RWF,89136409091415,Lionel Messi,Left,,,5-8-12-8-8-0-0-0-0-0,Creative Playmaker,,
+EB,Hansi Flick,BENCH,LCB,88046292831716,Sol Campbell,Right,,,0-0-0-2-8-10-12-0-0-0,Destroyer,,
+EB,Arsène Wenger,XI,GK,88040387118039,Gianluigi Buffon,Right,GK,GK,0-0-0-0-0-4-0-12-8-10,Offensive Goalkeeper,Basic,Basic
+EB,Arsène Wenger,XI,LB,89138288138433,Philipp Lahm,Right,LB,LB,0-4-4-6-12-8-8-0-0-0,Offensive Full-back,Basic,Basic
+EB,Arsène Wenger,XI,LCB,88045755960770,Paolo Maldini,Right,LCB,LCB,0-0-0-4-6-8-13-0-0-0,Build Up,High Line Master,High Line Master
+EB,Arsène Wenger,XI,RCB,88045755964133,Fabio Cannavaro (Italy),Right,RCB,RCB,0-0-0-2-7-8-13-0-0-0,Destroyer,Destroyer,Destroyer
+EB,Arsène Wenger,XI,RB,88033139494357,Javier Zanetti,Right,RB,RB,0-4-8-4-12-6-8-0-0-0,Offensive Full-back,Basic,Basic
+EB,Arsène Wenger,XI,DMF,88045755829779,Daniele De Rossi,Right,DMF,DMF,0-7-4-4-8-7-13-0-0-0,Anchor Man,Basic,Basic
+EB,Arsène Wenger,XI,LCMF,88044413653830,Bastian Schweinsteiger,Right,LCMF,LCMF,0-12-8-5-8-0-7-0-0-0,Box-to-Box,Basic,Basic
+EB,Arsène Wenger,XI,RCMF,89138556678367,Rodrigo (Rodri),Right,RCMF,RCMF,0-12-8-4-8-1-9-0-0-0,Orchestrator,Basic,Basic
+EB,Arsène Wenger,XI,AMF,88046292831708,Frank Lampard,Right,AMF,AMF,1-8-9-13-4-0-4-0-0-0,Hole Player,All Action Defender,All Action Defender
+EB,Arsène Wenger,XI,LCF,88045755964138,Andriy Shevchenko,Right,LCF,LCF,10-0-4-12-8-4-0-0-0-0,Goal Poacher,Front Line Pressure,Front Line Pressure
+EB,Arsène Wenger,XI,RCF,89138556575063,Lionel Messi (Argentina),Left,RCF,RCF,8-0-4-10-12-4-0-0-0-0,Deep-Lying Forward,Basic,Basic
+EB,Arsène Wenger,BENCH,GK,88046292835047,Peter Schmeichel,Right,,,0-1-0-0-0-4-0-12-8-9,Defensive Goalkeeper,,
+EB,Arsène Wenger,BENCH,AMF,88036092284395,Johan Cruyff (Hole Player 84395),Right,,,4-10-12-8-7-0-0-0-0-0,Hole Player,,
+EB,Arsène Wenger,BENCH,LCB,88045755869252,Raphael Varane,Right,,,0-0-0-4-6-8-14-0-0-0,Build Up,,
+EB,Arsène Wenger,BENCH,LB,88046292831692,Roberto Carlos,Left,,,0-4-4-5-12-4-12-0-0-0,Offensive Full-back,,
+EB,Arsène Wenger,BENCH,RB,88046292831707,Albert Ferrer,Right,,,0-4-4-5-11-11-8-0-0-0,Defensive Full-back,,
+EB,Arsène Wenger,BENCH,DMF,88039581945332,Bryan Robson,Left,,,0-12-8-6-8-0-8-0-0-0,Box-to-Box,,
+EB,Arsène Wenger,BENCH,LCMF,88039581945277,Patrick Vieira Arsenal,Right,,,0-8-7-4-8-5-12-0-0-0,Destroyer,,
+EB,Arsène Wenger,BENCH,RCMF,88039581811611,Edgar Davids,Left,,,0-8-8-5-8-6-10-0-0-0,Destroyer,,
+EB,Arsène Wenger,BENCH,AMF,88046292727298,Yaya Touré,Right,,,0-4-4-1-7-11-12-0-0-0,Basic,,
+EB,Arsène Wenger,BENCH,LCF,88039045074413,Karl-Heinz Rummenigge,Right,,,10-0-4-12-8-4-0-0-0-0,Goal Poacher,,
+EB,Arsène Wenger,BENCH,RCF,88047634878080,Carlos Tevez,Right,,,9-0-6-12-9-4-0-0-0-0,Deep-Lying Forward,,
+EB,Arsène Wenger,BENCH,LCB,88046292831716,Sol Campbell,Right,,,0-0-0-2-8-10-12-0-0-0,Destroyer,,
+EB,Mikel Arteta,XI,GK,88040387118039,Gianluigi Buffon,Right,GK,GK,0-0-0-0-0-4-0-12-8-10,Offensive Goalkeeper,Basic,Basic
+EB,Mikel Arteta,XI,LB,89138288138433,Philipp Lahm,Right,LB,LB,0-4-4-6-12-8-8-0-0-0,Offensive Full-back,Basic,Basic
+EB,Mikel Arteta,XI,LCB,88045755960770,Paolo Maldini,Right,LCB,LCB,0-0-0-4-6-8-13-0-0-0,Build Up,High Line Master,High Line Master
+EB,Mikel Arteta,XI,RCB,88045755964133,Fabio Cannavaro (Italy),Right,RCB,RCB,0-0-0-2-7-8-13-0-0-0,Destroyer,Destroyer,Destroyer
+EB,Mikel Arteta,XI,RB,88046292831707,Albert Ferrer,Right,RB,RB,0-4-4-5-11-11-8-0-0-0,Defensive Full-back,Destroyer,Destroyer
+EB,Mikel Arteta,XI,DMF,88044145348029,Patrick Vieira,Right,DMF,DMF,0-8-4-4-8-4-13-0-0-0,Anchor Man,Basic,Basic
+EB,Mikel Arteta,XI,CMF,88046292831708,Frank Lampard,Right,CMF,CMF,1-8-9-13-4-0-4-0-0-0,Hole Player,All Action Defender,All Action Defender
+EB,Mikel Arteta,XI,AMF,88041460993477,Pavel Nedved,Right,CMF,CMF,4-3-12-11-8-0-0-0-0-0,Creative Playmaker,Basic,Basic
+EB,Mikel Arteta,XI,LWF,88045755863174,Eden Hazard,Right,LMF,LMF,4-4-12-10-8-0-0-0-0-0,Prolific Winger,Basic,Basic
+EB,Mikel Arteta,XI,CF,89138556575063,Lionel Messi (Argentina),Left,CF,CF,8-0-4-10-12-4-0-0-0-0,Deep-Lying Forward,Basic,Basic
+EB,Mikel Arteta,XI,RWF,88046292831669,Luis Figo,Right,RMF,RMF,5-3-12-11-8-0-0-0-0-0,Prolific Winger,Basic,Basic
+EB,Mikel Arteta,BENCH,GK,88046292835047,Peter Schmeichel,Right,,,0-1-0-0-0-4-0-12-8-9,Defensive Goalkeeper,,
+EB,Mikel Arteta,BENCH,LB,88046292831692,Roberto Carlos,Left,,,0-4-4-5-12-4-12-0-0-0,Offensive Full-back,,
+EB,Mikel Arteta,BENCH,LCB,88045755869252,Raphael Varane,Right,,,0-0-0-4-6-8-14-0-0-0,Build Up,,
+EB,Mikel Arteta,BENCH,RCB,88045755964131,Jaap Stam,Right,,,0-0-0-2-10-8-12-0-0-0,Destroyer,,
+EB,Mikel Arteta,BENCH,RB,88044145351392,Lilian Thuram,Right,,,0-4-4-7-12-7-8-0-0-0,Defensive Full-back,,
+EB,Mikel Arteta,BENCH,DMF,88039581948642,Claude Makelele,Right,,,1-9-8-4-8-7-7-0-0-0,Destroyer,,
+EB,Mikel Arteta,BENCH,CMF,88039581811611,Edgar Davids,Left,,,0-8-8-5-8-6-10-0-0-0,Destroyer,,
+EB,Mikel Arteta,BENCH,AMF,88046292727298,Yaya Touré,Right,,,0-4-4-1-7-11-12-0-0-0,Basic,,
+EB,Mikel Arteta,BENCH,LWF,89138288266704,Ronaldinho Brazil,Right,,,7-8-9-8-9-0-0-0-0-0,Creative Playmaker,,
+EB,Mikel Arteta,BENCH,CF,88039581945323,Johan Cruyff Barcelona,Right,,,10-0-6-12-8-4-0-0-0-0,Deep-Lying Forward,,
+EB,Mikel Arteta,BENCH,RWF,88047366601026,Lamine Yamal Barcelona,Left,,,4-4-12-11-8-1-0-0-0-0,Roaming Flank,,
+EB,Mikel Arteta,BENCH,LCB,88046292831716,Sol Campbell,Right,,,0-0-0-2-8-10-12-0-0-0,Destroyer,,
+EB,Jürgen Klopp,XI,GK,88040387118039,Gianluigi Buffon,Right,GK,GK,0-0-0-0-0-4-0-12-8-10,Offensive Goalkeeper,Basic,Basic
+EB,Jürgen Klopp,XI,LB,89138288138433,Philipp Lahm,Right,LB,LB,0-4-4-6-12-8-8-0-0-0,Offensive Full-back,Basic,Basic
+EB,Jürgen Klopp,XI,LCB,88045755960770,Paolo Maldini,Right,LCB,LCB,0-0-0-4-6-8-13-0-0-0,Build Up,High Line Master,High Line Master
+EB,Jürgen Klopp,XI,RCB,88045755964133,Fabio Cannavaro (Italy),Right,RCB,RCB,0-0-0-2-7-8-13-0-0-0,Destroyer,Destroyer,Destroyer
+EB,Jürgen Klopp,XI,RB,88046292831707,Albert Ferrer,Right,RB,RB,0-4-4-5-11-11-8-0-0-0,Defensive Full-back,Destroyer,Destroyer
+EB,Jürgen Klopp,XI,DMF,88044145348029,Patrick Vieira,Right,DMF,DMF,0-8-4-4-8-4-13-0-0-0,Anchor Man,Basic,Basic
+EB,Jürgen Klopp,XI,LCMF,88039581948642,Claude Makelele,Right,LCMF,LCMF,1-9-8-4-8-7-7-0-0-0,Destroyer,Basic,Basic
+EB,Jürgen Klopp,XI,RCMF,88045755889792,Gennaro Gattuso,Right,RCMF,RCMF,0-10-8-4-8-5-8-0-0-0,Destroyer,Destroyer,Destroyer
+EB,Jürgen Klopp,XI,LWF,88041460993477,Pavel Nedved,Right,LMF,LMF,4-3-12-11-8-0-0-0-0-0,Creative Playmaker,Basic,Basic
+EB,Jürgen Klopp,XI,CF,88045755964138,Andriy Shevchenko,Right,CF,CF,10-0-4-12-8-4-0-0-0-0,Goal Poacher,Front Line Pressure,Front Line Pressure
+EB,Jürgen Klopp,XI,RWF,88046292831669,Luis Figo,Right,RMF,RMF,5-3-12-11-8-0-0-0-0-0,Prolific Winger,Basic,Basic
+EB,Jürgen Klopp,BENCH,GK,88046292835047,Peter Schmeichel,Right,,,0-1-0-0-0-4-0-12-8-9,Defensive Goalkeeper,,
+EB,Jürgen Klopp,BENCH,LB,88046292831692,Roberto Carlos,Left,,,0-4-4-5-12-4-12-0-0-0,Offensive Full-back,,
+EB,Jürgen Klopp,BENCH,LCB,88045755869252,Raphael Varane,Right,,,0-0-0-4-6-8-14-0-0-0,Build Up,,
+EB,Jürgen Klopp,BENCH,RCB,88045755964131,Jaap Stam,Right,,,0-0-0-2-10-8-12-0-0-0,Destroyer,,
+EB,Jürgen Klopp,BENCH,RB,88044145351392,Lilian Thuram,Right,,,0-4-4-7-12-7-8-0-0-0,Defensive Full-back,,
+EB,Jürgen Klopp,BENCH,DMF,88039581811611,Edgar Davids,Left,,,0-8-8-5-8-6-10-0-0-0,Destroyer,,
+EB,Jürgen Klopp,BENCH,LCMF,88045755960808,Frank Rijkaard,Right,,,0-0-0-7-10-8-12-0-0-0,Basic,,
+EB,Jürgen Klopp,BENCH,RCMF,88045755829779,Daniele De Rossi,Right,,,0-7-4-4-8-7-13-0-0-0,Basic,,
+EB,Jürgen Klopp,BENCH,LWF,89138288266704,Ronaldinho Brazil,Right,,,7-8-9-8-9-0-0-0-0-0,Creative Playmaker,,
+EB,Jürgen Klopp,BENCH,CF,88039045074413,Karl-Heinz Rummenigge,Right,,,10-0-4-12-8-4-0-0-0-0,Goal Poacher,,
+EB,Jürgen Klopp,BENCH,RWF,89136409091415,Lionel Messi,Left,,,5-8-12-8-8-0-0-0-0-0,Creative Playmaker,,
+EB,Jürgen Klopp,BENCH,LCB,88046292831716,Sol Campbell,Right,,,0-0-0-2-8-10-12-0-0-0,Destroyer,,
+EB,Cristian Chivu,XI,GK,88040387118039,Gianluigi Buffon,Right,GK,GK,0-0-0-0-0-4-0-12-8-10,Offensive Goalkeeper,Basic,Basic
+EB,Cristian Chivu,XI,LB,89138288138433,Philipp Lahm,Right,LB,LB,0-4-4-6-12-8-8-0-0-0,Offensive Full-back,Basic,Basic
+EB,Cristian Chivu,XI,LCB,88045755960770,Paolo Maldini,Right,LCB,LCB,0-0-0-4-6-8-13-0-0-0,Build Up,High Line Master,High Line Master
+EB,Cristian Chivu,XI,RCB,88045755964133,Fabio Cannavaro (Italy),Right,RCB,RCB,0-0-0-2-7-8-13-0-0-0,Destroyer,Destroyer,Destroyer
+EB,Cristian Chivu,XI,RB,88046292831707,Albert Ferrer,Right,RB,RB,0-4-4-5-11-11-8-0-0-0,Defensive Full-back,Destroyer,Destroyer
+EB,Cristian Chivu,XI,DMF,88044145348029,Patrick Vieira,Right,DMF,DMF,0-8-4-4-8-4-13-0-0-0,Anchor Man,Basic,Basic
+EB,Cristian Chivu,XI,CMF,88046292831708,Frank Lampard,Right,CMF,CMF,1-8-9-13-4-0-4-0-0-0,Hole Player,All Action Defender,All Action Defender
+EB,Cristian Chivu,XI,LMF,88041460993477,Pavel Nedved,Right,LMF,LMF,4-3-12-11-8-0-0-0-0-0,Creative Playmaker,Basic,Basic
+EB,Cristian Chivu,XI,RMF,88036360719793,David Beckham,Right,RMF,RMF,4-8-8-8-11-0-1-0-0-0,Cross Specialist,Basic,Basic
+EB,Cristian Chivu,XI,SS,89138556575063,Lionel Messi (Argentina),Left,SS,SS,8-0-4-10-12-4-0-0-0-0,Deep-Lying Forward,Basic,Basic
+EB,Cristian Chivu,XI,CF,88046292831745,Didier Drogba,Right,CF,CF,10-0-6-12-8-4-0-0-0-0,Fox in the Box,Front Line Poacher,Front Line Poacher
+EB,Cristian Chivu,BENCH,GK,88046292835047,Peter Schmeichel,Right,,,0-1-0-0-0-4-0-12-8-9,Defensive Goalkeeper,,
+EB,Cristian Chivu,BENCH,LB,88046292831692,Roberto Carlos,Left,,,0-4-4-5-12-4-12-0-0-0,Offensive Full-back,,
+EB,Cristian Chivu,BENCH,LCB,88045755869252,Raphael Varane,Right,,,0-0-0-4-6-8-14-0-0-0,Build Up,,
+EB,Cristian Chivu,BENCH,RCB,88040387251641,Carles Puyol,Right,,,0-0-0-3-11-9-11-0-0-0,Destroyer,,
+EB,Cristian Chivu,BENCH,RB,88044145351392,Lilian Thuram,Right,,,0-4-4-7-12-7-8-0-0-0,Defensive Full-back,,
+EB,Cristian Chivu,BENCH,DMF,88045755829779,Daniele De Rossi,Right,,,0-7-4-4-8-7-13-0-0-0,Anchor Man,,
+EB,Cristian Chivu,BENCH,CMF,88039581811611,Edgar Davids,Left,,,0-8-8-5-8-6-10-0-0-0,Destroyer,,
+EB,Cristian Chivu,BENCH,LMF,88040387121974,Wesley Sneijder,Right,,,5-8-10-12-4-0-0-0-0-0,Creative Playmaker,,
+EB,Cristian Chivu,BENCH,RMF,89138556700485,Jude Bellingham,Right,,,4-8-8-13-5-0-0-0-0-0,Hole Player,,
+EB,Cristian Chivu,BENCH,SS,88039581945323,Johan Cruyff Barcelona,Right,,,10-0-6-12-8-4-0-0-0-0,Deep-Lying Forward,,
+EB,Cristian Chivu,BENCH,CF,88045755861057,Luis Suarez,Right,,,6-0-1-8-9-12-0-0-0-0,Fox in the Box,,
+EB,Cristian Chivu,BENCH,LCB,88046292831716,Sol Campbell,Right,,,0-0-0-2-8-10-12-0-0-0,Destroyer,,
+EB,José Mourinho,XI,GK,88040387118039,Gianluigi Buffon,Right,GK,GK,0-0-0-0-0-4-0-12-8-10,Offensive Goalkeeper,Basic,Basic
+EB,José Mourinho,XI,LB,89138288138433,Philipp Lahm,Right,LB,LB,0-4-4-6-12-8-8-0-0-0,Offensive Full-back,Basic,Basic
+EB,José Mourinho,XI,LCB,88045755960770,Paolo Maldini,Right,LCB,LCB,0-0-0-4-6-8-13-0-0-0,Build Up,High Line Master,High Line Master
+EB,José Mourinho,XI,RCB,88045755964133,Fabio Cannavaro (Italy),Right,RCB,RCB,0-0-0-2-7-8-13-0-0-0,Destroyer,Destroyer,Destroyer
+EB,José Mourinho,XI,RB,88046292831707,Albert Ferrer,Right,RB,RB,0-4-4-5-11-11-8-0-0-0,Defensive Full-back,Destroyer,Destroyer
+EB,José Mourinho,XI,DMF,88044145348029,Patrick Vieira,Right,DMF,DMF,0-8-4-4-8-4-13-0-0-0,Anchor Man,Basic,Basic
+EB,José Mourinho,XI,CMF,88046292831708,Frank Lampard,Right,CMF,CMF,1-8-9-13-4-0-4-0-0-0,Hole Player,All Action Defender,All Action Defender
+EB,José Mourinho,XI,AMF,88045755960774,Tomas Rosicky,Right,CMF,CMF,7-6-8-11-7-0-1-0-0-0,Classic No. 10,Pass Disruptor,Pass Disruptor
+EB,José Mourinho,XI,LWF,88041460993477,Pavel Nedved,Right,LMF,LMF,4-3-12-11-8-0-0-0-0-0,Creative Playmaker,Basic,Basic
+EB,José Mourinho,XI,CF,89138556575063,Lionel Messi (Argentina),Left,CF,CF,8-0-4-10-12-4-0-0-0-0,Deep-Lying Forward,Basic,Basic
+EB,José Mourinho,XI,RWF,88046292831669,Luis Figo,Right,RMF,RMF,5-3-12-11-8-0-0-0-0-0,Prolific Winger,Basic,Basic
+EB,José Mourinho,BENCH,GK,88046292835047,Peter Schmeichel,Right,,,0-1-0-0-0-4-0-12-8-9,Defensive Goalkeeper,,
+EB,José Mourinho,BENCH,LB,88046292831692,Roberto Carlos,Left,,,0-4-4-5-12-4-12-0-0-0,Offensive Full-back,,
+EB,José Mourinho,BENCH,LCB,88045755869252,Raphael Varane,Right,,,0-0-0-4-6-8-14-0-0-0,Build Up,,
+EB,José Mourinho,BENCH,RCB,88040387251641,Carles Puyol,Right,,,0-0-0-3-11-9-11-0-0-0,Destroyer,,
+EB,José Mourinho,BENCH,RB,88044145351392,Lilian Thuram,Right,,,0-4-4-7-12-7-8-0-0-0,Defensive Full-back,,
+EB,José Mourinho,BENCH,DMF,88039581948642,Claude Makelele,Right,,,1-9-8-4-8-7-7-0-0-0,Destroyer,,
+EB,José Mourinho,BENCH,CMF,88039581811611,Edgar Davids,Left,,,0-8-8-5-8-6-10-0-0-0,Destroyer,,
+EB,José Mourinho,BENCH,AMF,88046292727298,Yaya Touré,Right,,,0-4-4-1-7-11-12-0-0-0,Basic,,
+EB,José Mourinho,BENCH,LWF,89137214427270,Eden Hazard Belgium,Right,,,4-8-12-8-8-0-0-0-0-0,Basic,,
+EB,José Mourinho,BENCH,CF,88039581945323,Johan Cruyff Barcelona,Right,,,10-0-6-12-8-4-0-0-0-0,Deep-Lying Forward,,
+EB,José Mourinho,BENCH,RWF,88041729329832,Gareth Bale Madrid,Left,,,4-11-9-10-4-0-0-0-0-0,Prolific Winger,,
+EB,José Mourinho,BENCH,LCB,88046292831716,Sol Campbell,Right,,,0-0-0-2-8-10-12-0-0-0,Destroyer,,
+EB,Niko Kovač,XI,GK,88040387118039,Gianluigi Buffon,Right,GK,GK,0-0-0-0-0-4-0-12-8-10,Offensive Goalkeeper,Basic,Basic
+EB,Niko Kovač,XI,LB,89138288138433,Philipp Lahm,Right,LB,LB,0-4-4-6-12-8-8-0-0-0,Offensive Full-back,Basic,Basic
+EB,Niko Kovač,XI,LCB,88045755960770,Paolo Maldini,Right,LCB,LCB,0-0-0-4-6-8-13-0-0-0,Build Up,High Line Master,High Line Master
+EB,Niko Kovač,XI,RCB,88045755964133,Fabio Cannavaro (Italy),Right,RCB,RCB,0-0-0-2-7-8-13-0-0-0,Destroyer,Destroyer,Destroyer
+EB,Niko Kovač,XI,RB,88033139494357,Javier Zanetti,Right,RB,RB,0-4-8-4-12-6-8-0-0-0,Offensive Full-back,Basic,Basic
+EB,Niko Kovač,XI,DMF,88045755829779,Daniele De Rossi,Right,DMF,DMF,0-7-4-4-8-7-13-0-0-0,Anchor Man,Basic,Basic
+EB,Niko Kovač,XI,LCMF,88039581945277,Patrick Vieira Arsenal,Right,LCMF,LCMF,0-8-7-4-8-5-12-0-0-0,Destroyer,Basic,Basic
+EB,Niko Kovač,XI,RCMF,89138556678367,Rodrigo (Rodri),Right,RCMF,RCMF,0-12-8-4-8-1-9-0-0-0,Orchestrator,Basic,Basic
+EB,Niko Kovač,XI,AMF,88046292831708,Frank Lampard,Right,AMF,AMF,1-8-9-13-4-0-4-0-0-0,Hole Player,All Action Defender,All Action Defender
+EB,Niko Kovač,XI,SS,89138556575063,Lionel Messi (Argentina),Left,SS,SS,8-0-4-10-12-4-0-0-0-0,Deep-Lying Forward,Basic,Basic
+EB,Niko Kovač,XI,CF,88046292831745,Didier Drogba,Right,CF,CF,10-0-6-12-8-4-0-0-0-0,Fox in the Box,Front Line Poacher,Front Line Poacher
+EB,Niko Kovač,BENCH,GK,88046292835047,Peter Schmeichel,Right,,,0-1-0-0-0-4-0-12-8-9,Defensive Goalkeeper,,
+EB,Niko Kovač,BENCH,LB,88046292831692,Roberto Carlos,Left,,,0-4-4-5-12-4-12-0-0-0,Offensive Full-back,,
+EB,Niko Kovač,BENCH,LCB,88045755869252,Raphael Varane,Right,,,0-0-0-4-6-8-14-0-0-0,Build Up,,
+EB,Niko Kovač,BENCH,RCB,88040387251641,Carles Puyol,Right,,,0-0-0-3-11-9-11-0-0-0,Destroyer,,
+EB,Niko Kovač,BENCH,RB,88046292831707,Albert Ferrer,Right,,,0-4-4-5-11-11-8-0-0-0,Defensive Full-back,,
+EB,Niko Kovač,BENCH,DMF,88039581948642,Claude Makelele,Right,,,1-9-8-4-8-7-7-0-0-0,Destroyer,,
+EB,Niko Kovač,BENCH,LCMF,88045755960808,Frank Rijkaard,Right,,,0-0-0-7-10-8-12-0-0-0,Basic,,
+EB,Niko Kovač,BENCH,RCMF,88039581811611,Edgar Davids,Left,,,0-8-8-5-8-6-10-0-0-0,Destroyer,,
+EB,Niko Kovač,BENCH,AMF,88046292727298,Yaya Touré,Right,,,0-4-4-1-7-11-12-0-0-0,Basic,,
+EB,Niko Kovač,BENCH,SS,89138556700485,Jude Bellingham,Right,,,4-8-8-13-5-0-0-0-0-0,Hole Player,,
+EB,Niko Kovač,BENCH,CF,88045755861057,Luis Suarez,Right,,,6-0-1-8-9-12-0-0-0-0,Fox in the Box,,
+EB,Niko Kovač,BENCH,LCB,88046292831716,Sol Campbell,Right,,,0-0-0-2-8-10-12-0-0-0,Destroyer,,
+EB,Antonio Conte,XI,GK,88046292835047,Peter Schmeichel,Right,GK,GK,0-1-0-0-0-4-0-12-8-9,Defensive Goalkeeper,Defensive Goalkeeper,Defensive Goalkeeper
+EB,Antonio Conte,XI,LB,89138288138433,Philipp Lahm,Right,LB,LB,0-4-4-6-12-8-8-0-0-0,Offensive Full-back,Basic,Basic
+EB,Antonio Conte,XI,LCB,88045755960770,Paolo Maldini,Right,LCB,LCB,0-0-0-4-6-8-13-0-0-0,Build Up,High Line Master,High Line Master
+EB,Antonio Conte,XI,RCB,88045755964133,Fabio Cannavaro (Italy),Right,RCB,RCB,0-0-0-2-7-8-13-0-0-0,Destroyer,Destroyer,Destroyer
+EB,Antonio Conte,XI,RB,88046292831707,Albert Ferrer,Right,RB,RB,0-4-4-5-11-11-8-0-0-0,Defensive Full-back,Destroyer,Destroyer
+EB,Antonio Conte,XI,DMF,88045755829779,Daniele De Rossi,Right,DMF,DMF,0-7-4-4-8-7-13-0-0-0,Anchor Man,Basic,Basic
+EB,Antonio Conte,XI,CMF,88046292831741,Xabi Alonso (Madrid),Right,CMF,CMF,0-8-5-3-8-7-11-0-0-0,Orchestrator,Pass Disruptor,Pass Disruptor
+EB,Antonio Conte,XI,AMF,88046292831708,Frank Lampard,Right,CMF,CMF,1-8-9-13-4-0-4-0-0-0,Hole Player,All Action Defender,All Action Defender
+EB,Antonio Conte,XI,LWF,88045755863174,Eden Hazard,Right,LMF,LMF,4-4-12-10-8-0-0-0-0-0,Prolific Winger,Basic,Basic
+EB,Antonio Conte,XI,CF,88046292831745,Didier Drogba,Right,CF,CF,10-0-6-12-8-4-0-0-0-0,Fox in the Box,Front Line Poacher,Front Line Poacher
+EB,Antonio Conte,XI,RWF,88036360719793,David Beckham,Right,RMF,RMF,4-8-8-8-11-0-1-0-0-0,Cross Specialist,Basic,Basic
+EB,Antonio Conte,BENCH,GK,88045755829367,Petr Cech,Left,,,0-1-0-0-0-4-0-12-8-9,Defensive Goalkeeper,,
+EB,Antonio Conte,BENCH,LB,88046292831692,Roberto Carlos,Left,,,0-4-4-5-12-4-12-0-0-0,Offensive Full-back,,
+EB,Antonio Conte,BENCH,LCB,88045755869252,Raphael Varane,Right,,,0-0-0-4-6-8-14-0-0-0,Build Up,,
+EB,Antonio Conte,BENCH,RCB,88045755964131,Jaap Stam,Right,,,0-0-0-2-10-8-12-0-0-0,Destroyer,,
+EB,Antonio Conte,BENCH,RB,88044145351392,Lilian Thuram,Right,,,0-4-4-7-12-7-8-0-0-0,Defensive Full-back,,
+EB,Antonio Conte,BENCH,DMF,88046292727298,Yaya Touré,Right,,,0-4-4-1-7-11-12-0-0-0,Anchor Man,,
+EB,Antonio Conte,BENCH,CMF,88039581945277,Patrick Vieira Arsenal,Right,,,0-8-7-4-8-5-12-0-0-0,Destroyer,,
+EB,Antonio Conte,BENCH,AMF,89138288136169,Andres Iniesta,Right,,,4-8-11-8-8-0-1-0-0-0,Hole Player,,
+EB,Antonio Conte,BENCH,LWF,88041729329832,Gareth Bale Madrid,Left,,,4-11-9-10-4-0-0-0-0-0,Prolific Winger,,
+EB,Antonio Conte,BENCH,CF,88045755861057,Luis Suarez,Right,,,6-0-1-8-9-12-0-0-0-0,Fox in the Box,,
+EB,Antonio Conte,BENCH,RWF,89136409091415,Lionel Messi,Left,,,5-8-12-8-8-0-0-0-0-0,Creative Playmaker,,
+EB,Antonio Conte,BENCH,LCB,88046292831716,Sol Campbell,Right,,,0-0-0-2-8-10-12-0-0-0,Destroyer,,
+EB,R. Rodríguez,XI,GK,88040387118039,Gianluigi Buffon,Right,GK,GK,0-0-0-0-0-4-0-12-8-10,Offensive Goalkeeper,Basic,Basic
+EB,R. Rodríguez,XI,LB,89138288138433,Philipp Lahm,Right,LB,LB,0-4-4-6-12-8-8-0-0-0,Offensive Full-back,Basic,Basic
+EB,R. Rodríguez,XI,LCB,88045755960770,Paolo Maldini,Right,LCB,LCB,0-0-0-4-6-8-13-0-0-0,Build Up,High Line Master,High Line Master
+EB,R. Rodríguez,XI,RCB,88045755964133,Fabio Cannavaro (Italy),Right,RCB,RCB,0-0-0-2-7-8-13-0-0-0,Destroyer,Destroyer,Destroyer
+EB,R. Rodríguez,XI,RB,88046292831707,Albert Ferrer,Right,RB,RB,0-4-4-5-11-11-8-0-0-0,Defensive Full-back,Destroyer,Destroyer
+EB,R. Rodríguez,XI,DMF,89138556678367,Rodrigo (Rodri),Right,DMF,DMF,0-12-8-4-8-1-9-0-0-0,Orchestrator,Basic,Basic
+EB,R. Rodríguez,XI,LCMF,88039581948642,Claude Makelele,Right,LCMF,LCMF,1-9-8-4-8-7-7-0-0-0,Destroyer,Basic,Basic
+EB,R. Rodríguez,XI,RCMF,88045755889792,Gennaro Gattuso,Right,RCMF,RCMF,0-10-8-4-8-5-8-0-0-0,Destroyer,Destroyer,Destroyer
+EB,R. Rodríguez,XI,AMF,89136409091415,Lionel Messi,Left,AMF,AMF,5-8-12-8-8-0-0-0-0-0,Creative Playmaker,Basic,Basic
+EB,R. Rodríguez,XI,LCF,88039045074413,Karl-Heinz Rummenigge,Right,LCF,LCF,10-0-4-12-8-4-0-0-0-0,Goal Poacher,Basic,Basic
+EB,R. Rodríguez,XI,RCF,88045755861057,Luis Suarez,Right,RCF,RCF,6-0-1-8-9-12-0-0-0-0,Fox in the Box,Attack Outlet,Attack Outlet
+EB,R. Rodríguez,BENCH,GK,88046292835047,Peter Schmeichel,Right,,,0-1-0-0-0-4-0-12-8-9,Defensive Goalkeeper,,
+EB,R. Rodríguez,BENCH,AMF,88040655554414,Gianfranco Zola,Right,,,8-4-11-9-9-1-0-0-0-0,Creative Playmaker,,
+EB,R. Rodríguez,BENCH,LCB,88045755869252,Raphael Varane,Right,,,0-0-0-4-6-8-14-0-0-0,Build Up,,
+EB,R. Rodríguez,BENCH,LB,88046292831692,Roberto Carlos,Left,,,0-4-4-5-12-4-12-0-0-0,Offensive Full-back,,
+EB,R. Rodríguez,BENCH,RB,88044145351392,Lilian Thuram,Right,,,0-4-4-7-12-7-8-0-0-0,Defensive Full-back,,
+EB,R. Rodríguez,BENCH,DMF,88046292831666,Paul Scholes,Right,,,0-9-11-7-8-0-5-0-0-0,Orchestrator,,
+EB,R. Rodríguez,BENCH,LCMF,88046292831677,Patrick Vieira (All Action),Right,,,0-8-4-4-8-4-13-0-0-0,Basic,,
+EB,R. Rodríguez,BENCH,RCMF,88045755960808,Frank Rijkaard,Right,,,0-0-0-7-10-8-12-0-0-0,Basic,,
+EB,R. Rodríguez,BENCH,AMF,88046292727298,Yaya Touré,Right,,,0-4-4-1-7-11-12-0-0-0,Basic,,
+EB,R. Rodríguez,BENCH,LCF,88039581945284,Filippo Inzaghi,Right,,,8-1-7-8-11-4-0-0-0-0,Goal Poacher,,
+EB,R. Rodríguez,BENCH,RCF,88046292831745,Didier Drogba,Right,,,10-0-6-12-8-4-0-0-0-0,Fox in the Box,,
+EB,R. Rodríguez,BENCH,LCB,88046292831716,Sol Campbell,Right,,,0-0-0-2-8-10-12-0-0-0,Destroyer,,
+EB,Didier Deschamps,XI,GK,88040387118039,Gianluigi Buffon,Right,GK,GK,0-0-0-0-0-4-0-12-8-10,Offensive Goalkeeper,Basic,Basic
+EB,Didier Deschamps,XI,LB,89138288138433,Philipp Lahm,Right,LB,LB,0-4-4-6-12-8-8-0-0-0,Offensive Full-back,Basic,Basic
+EB,Didier Deschamps,XI,LCB,88045755960770,Paolo Maldini,Right,LCB,LCB,0-0-0-4-6-8-13-0-0-0,Build Up,High Line Master,High Line Master
+EB,Didier Deschamps,XI,RCB,88045755964133,Fabio Cannavaro (Italy),Right,RCB,RCB,0-0-0-2-7-8-13-0-0-0,Destroyer,Destroyer,Destroyer
+EB,Didier Deschamps,XI,RB,88033139494357,Javier Zanetti,Right,RB,RB,0-4-8-4-12-6-8-0-0-0,Offensive Full-back,Basic,Basic
+EB,Didier Deschamps,XI,DMF,88045755829779,Daniele De Rossi,Right,DMF,DMF,0-7-4-4-8-7-13-0-0-0,Anchor Man,Basic,Basic
+EB,Didier Deschamps,XI,LCMF,88045755889792,Gennaro Gattuso,Right,LCMF,LCMF,0-10-8-4-8-5-8-0-0-0,Destroyer,Destroyer,Destroyer
+EB,Didier Deschamps,XI,RCMF,88039581811611,Edgar Davids,Left,RCMF,RCMF,0-8-8-5-8-6-10-0-0-0,Destroyer,Basic,Basic
+EB,Didier Deschamps,XI,AMF,88046024308919,Harry Kane England,Right,AMF,AMF,4-7-10-14-4-0-0-0-0-0,Creative Playmaker,Press Back,Press Back
+EB,Didier Deschamps,XI,LCF,88039045074413,Karl-Heinz Rummenigge,Right,LCF,LCF,10-0-4-12-8-4-0-0-0-0,Goal Poacher,Basic,Basic
+EB,Didier Deschamps,XI,RCF,89138556575063,Lionel Messi (Argentina),Left,RCF,RCF,8-0-4-10-12-4-0-0-0-0,Deep-Lying Forward,Basic,Basic
+EB,Didier Deschamps,BENCH,GK,88046292835047,Peter Schmeichel,Right,,,0-1-0-0-0-4-0-12-8-9,Defensive Goalkeeper,,
+EB,Didier Deschamps,BENCH,AMF,88040655554414,Gianfranco Zola,Right,,,8-4-11-9-9-1-0-0-0-0,Creative Playmaker,,
+EB,Didier Deschamps,BENCH,LCB,88045755869252,Raphael Varane,Right,,,0-0-0-4-6-8-14-0-0-0,Build Up,,
+EB,Didier Deschamps,BENCH,LB,88046292831692,Roberto Carlos,Left,,,0-4-4-5-12-4-12-0-0-0,Offensive Full-back,,
+EB,Didier Deschamps,BENCH,RB,88046292831707,Albert Ferrer,Right,,,0-4-4-5-11-11-8-0-0-0,Defensive Full-back,,
+EB,Didier Deschamps,BENCH,DMF,88039581948642,Claude Makelele,Right,,,1-9-8-4-8-7-7-0-0-0,Destroyer,,
+EB,Didier Deschamps,BENCH,LCMF,88039581945277,Patrick Vieira Arsenal,Right,,,0-8-7-4-8-5-12-0-0-0,Destroyer,,
+EB,Didier Deschamps,BENCH,RCMF,88045755960808,Frank Rijkaard,Right,,,0-0-0-7-10-8-12-0-0-0,Basic,,
+EB,Didier Deschamps,BENCH,AMF,88046292727298,Yaya Touré,Right,,,0-4-4-1-7-11-12-0-0-0,Basic,,
+EB,Didier Deschamps,BENCH,LCF,88039581945284,Filippo Inzaghi,Right,,,8-1-7-8-11-4-0-0-0-0,Goal Poacher,,
+EB,Didier Deschamps,BENCH,RCF,88039581945323,Johan Cruyff Barcelona,Right,,,10-0-6-12-8-4-0-0-0-0,Deep-Lying Forward,,
+EB,Didier Deschamps,BENCH,LCB,88046292831716,Sol Campbell,Right,,,0-0-0-2-8-10-12-0-0-0,Destroyer,,
+EB,Xabi Alonso,XI,GK,88040387118039,Gianluigi Buffon,Right,GK,GK,0-0-0-0-0-4-0-12-8-10,Offensive Goalkeeper,Basic,Basic
+EB,Xabi Alonso,XI,LB,89138288138433,Philipp Lahm,Right,LB,LB,0-4-4-6-12-8-8-0-0-0,Offensive Full-back,Basic,Basic
+EB,Xabi Alonso,XI,LCB,88045755960770,Paolo Maldini,Right,LCB,LCB,0-0-0-4-6-8-13-0-0-0,Build Up,High Line Master,High Line Master
+EB,Xabi Alonso,XI,RCB,88045755964133,Fabio Cannavaro (Italy),Right,RCB,RCB,0-0-0-2-7-8-13-0-0-0,Destroyer,Destroyer,Destroyer
+EB,Xabi Alonso,XI,RB,88033139494357,Javier Zanetti,Right,RB,RB,0-4-8-4-12-6-8-0-0-0,Offensive Full-back,Basic,Basic
+EB,Xabi Alonso,XI,DMF,88044145348029,Patrick Vieira,Right,DMF,DMF,0-8-4-4-8-4-13-0-0-0,Anchor Man,Basic,Basic
+EB,Xabi Alonso,XI,LCMF,88045755889792,Gennaro Gattuso,Right,LCMF,LCMF,0-10-8-4-8-5-8-0-0-0,Destroyer,Destroyer,Destroyer
+EB,Xabi Alonso,XI,RCMF,88039581811611,Edgar Davids,Left,RCMF,RCMF,0-8-8-5-8-6-10-0-0-0,Destroyer,Basic,Basic
+EB,Xabi Alonso,XI,AMF,88046024308919,Harry Kane England,Right,AMF,AMF,4-7-10-14-4-0-0-0-0-0,Creative Playmaker,Press Back,Press Back
+EB,Xabi Alonso,XI,LCF,88039045074413,Karl-Heinz Rummenigge,Right,LCF,LCF,10-0-4-12-8-4-0-0-0-0,Goal Poacher,Basic,Basic
+EB,Xabi Alonso,XI,RCF,89136140651034,Zlatan Ibrahimović,Right,RCF,RCF,8-0-6-12-10-4-0-0-0-0,Fox in the Box,Basic,Basic
+EB,Xabi Alonso,BENCH,GK,88046292835047,Peter Schmeichel,Right,,,0-1-0-0-0-4-0-12-8-9,Defensive Goalkeeper,,
+EB,Xabi Alonso,BENCH,LB,88046292831692,Roberto Carlos,Left,,,0-4-4-5-12-4-12-0-0-0,Offensive Full-back,,
+EB,Xabi Alonso,BENCH,LCB,88045755869252,Raphael Varane,Right,,,0-0-0-4-6-8-14-0-0-0,Build Up,,
+EB,Xabi Alonso,BENCH,RCB,88040387251641,Carles Puyol,Right,,,0-0-0-3-11-9-11-0-0-0,Destroyer,,
+EB,Xabi Alonso,BENCH,RB,88046292831707,Albert Ferrer,Right,,,0-4-4-5-11-11-8-0-0-0,Defensive Full-back,,
+EB,Xabi Alonso,BENCH,DMF,88039581948642,Claude Makelele,Right,,,1-9-8-4-8-7-7-0-0-0,Destroyer,,
+EB,Xabi Alonso,BENCH,LCMF,88045755960808,Frank Rijkaard,Right,,,0-0-0-7-10-8-12-0-0-0,Basic,,
+EB,Xabi Alonso,BENCH,RCMF,88045755829779,Daniele De Rossi,Right,,,0-7-4-4-8-7-13-0-0-0,Basic,,
+EB,Xabi Alonso,BENCH,AMF,88040655554414,Gianfranco Zola,Right,,,8-4-11-9-9-1-0-0-0-0,Creative Playmaker,,
+EB,Xabi Alonso,BENCH,LCF,88039581945284,Filippo Inzaghi,Right,,,8-1-7-8-11-4-0-0-0-0,Goal Poacher,,
+EB,Xabi Alonso,BENCH,RCF,88046292831745,Didier Drogba,Right,,,10-0-6-12-8-4-0-0-0-0,Fox in the Box,,
+EB,Xabi Alonso,BENCH,LCB,88046292831716,Sol Campbell,Right,,,0-0-0-2-8-10-12-0-0-0,Destroyer,,
+EB,Pep Guardiola,XI,GK,88040387118039,Gianluigi Buffon,Right,GK,GK,0-0-0-0-0-4-0-12-8-10,Offensive Goalkeeper,Basic,Basic
+EB,Pep Guardiola,XI,LB,89138288138433,Philipp Lahm,Right,LB,LB,0-4-4-6-12-8-8-0-0-0,Offensive Full-back,Basic,Basic
+EB,Pep Guardiola,XI,LCB,88045755960770,Paolo Maldini,Right,LCB,LCB,0-0-0-4-6-8-13-0-0-0,Build Up,High Line Master,High Line Master
+EB,Pep Guardiola,XI,RCB,88045755964133,Fabio Cannavaro (Italy),Right,RCB,RCB,0-0-0-2-7-8-13-0-0-0,Destroyer,Destroyer,Destroyer
+EB,Pep Guardiola,XI,RB,88046292831707,Albert Ferrer,Right,RB,RB,0-4-4-5-11-11-8-0-0-0,Defensive Full-back,Destroyer,Destroyer
+EB,Pep Guardiola,XI,DMF,88044145348029,Patrick Vieira,Right,DMF,DMF,0-8-4-4-8-4-13-0-0-0,Anchor Man,Basic,Basic
+EB,Pep Guardiola,XI,CMF,88046292831708,Frank Lampard,Right,CMF,CMF,1-8-9-13-4-0-4-0-0-0,Hole Player,All Action Defender,All Action Defender
+EB,Pep Guardiola,XI,AMF,88041460993477,Pavel Nedved,Right,CMF,CMF,4-3-12-11-8-0-0-0-0-0,Creative Playmaker,Basic,Basic
+EB,Pep Guardiola,XI,LWF,88046292831669,Luis Figo,Right,LMF,LMF,5-3-12-11-8-0-0-0-0-0,Prolific Winger,Basic,Basic
+EB,Pep Guardiola,XI,CF,88046292831745,Didier Drogba,Right,CF,CF,10-0-6-12-8-4-0-0-0-0,Fox in the Box,Front Line Poacher,Front Line Poacher
+EB,Pep Guardiola,XI,RWF,88036360719793,David Beckham,Right,RMF,RMF,4-8-8-8-11-0-1-0-0-0,Cross Specialist,Basic,Basic
+EB,Pep Guardiola,BENCH,GK,88046292835047,Peter Schmeichel,Right,,,0-1-0-0-0-4-0-12-8-9,Defensive Goalkeeper,,
+EB,Pep Guardiola,BENCH,LB,88046292831692,Roberto Carlos,Left,,,0-4-4-5-12-4-12-0-0-0,Offensive Full-back,,
+EB,Pep Guardiola,BENCH,LCB,88045755869252,Raphael Varane,Right,,,0-0-0-4-6-8-14-0-0-0,Build Up,,
+EB,Pep Guardiola,BENCH,RCB,88040387251641,Carles Puyol,Right,,,0-0-0-3-11-9-11-0-0-0,Destroyer,,
+EB,Pep Guardiola,BENCH,RB,88044145351392,Lilian Thuram,Right,,,0-4-4-7-12-7-8-0-0-0,Defensive Full-back,,
+EB,Pep Guardiola,BENCH,DMF,88045755829779,Daniele De Rossi,Right,,,0-7-4-4-8-7-13-0-0-0,Anchor Man,,
+EB,Pep Guardiola,BENCH,CMF,88039581811611,Edgar Davids,Left,,,0-8-8-5-8-6-10-0-0-0,Destroyer,,
+EB,Pep Guardiola,BENCH,AMF,89138288136169,Andres Iniesta,Right,,,4-8-11-8-8-0-1-0-0-0,Hole Player,,
+EB,Pep Guardiola,BENCH,LWF,88041729329832,Gareth Bale Madrid,Left,,,4-11-9-10-4-0-0-0-0-0,Prolific Winger,,
+EB,Pep Guardiola,BENCH,CF,88045755861057,Luis Suarez,Right,,,6-0-1-8-9-12-0-0-0-0,Fox in the Box,,
+EB,Pep Guardiola,BENCH,RWF,89136409091415,Lionel Messi,Left,,,5-8-12-8-8-0-0-0-0-0,Creative Playmaker,,
+EB,Pep Guardiola,BENCH,LCB,88046292831716,Sol Campbell,Right,,,0-0-0-2-8-10-12-0-0-0,Destroyer,,
+ALL,Hansi Flick,XI,GK,106804025554930,Alisson Becker,Right,GK,GK,0-1-0-0-0-4-0-12-8-9,Build-up GK,Offensive Goalkeeper,Offensive Goalkeeper
+ALL,Hansi Flick,XI,LB,89138288138433,Philipp Lahm,Right,LB,LB,0-4-4-6-12-8-8-0-0-0,Offensive Full-back,Basic,Basic
+ALL,Hansi Flick,XI,LCB,88045755960770,Paolo Maldini,Right,LCB,LCB,0-0-0-4-6-8-13-0-0-0,Build Up,High Line Master,High Line Master
+ALL,Hansi Flick,XI,RCB,88045755964133,Fabio Cannavaro (Italy),Right,RCB,RCB,0-0-0-2-7-8-13-0-0-0,Destroyer,Destroyer,Destroyer
+ALL,Hansi Flick,XI,RB,88033139494357,Javier Zanetti,Right,RB,RB,0-4-8-4-12-6-8-0-0-0,Offensive Full-back,Basic,Basic
+ALL,Hansi Flick,XI,DMF,88044145348029,Patrick Vieira,Right,DMF,DMF,0-8-4-4-8-4-13-0-0-0,Anchor Man,Basic,Basic
+ALL,Hansi Flick,XI,CMF,89138556678367,Rodrigo (Rodri),Right,CMF,CMF,0-12-8-4-8-1-9-0-0-0,Orchestrator,Basic,Basic
+ALL,Hansi Flick,XI,AMF,88046292831708,Frank Lampard,Right,CMF,CMF,1-8-9-13-4-0-4-0-0-0,Hole Player,All Action Defender,All Action Defender
+ALL,Hansi Flick,XI,LWF,106800804418912,Désiré Doué,Right,LWF,LWF,7-4-12-8-8-0-0-0-0-0,Prolific Winger,Press Back,Press Back
+ALL,Hansi Flick,XI,CF,88045755964138,Andriy Shevchenko,Right,CF,CF,10-0-4-12-8-4-0-0-0-0,Goal Poacher,Front Line Pressure,Front Line Pressure
+ALL,Hansi Flick,XI,RWF,88041460993477,Pavel Nedved,Right,RMF,RMF,4-3-12-11-8-0-0-0-0-0,Creative Playmaker,Basic,Basic
+ALL,Hansi Flick,BENCH,GK,88046292835047,Peter Schmeichel,Right,,,0-1-0-0-0-4-0-12-8-9,Defensive Goalkeeper,,
+ALL,Hansi Flick,BENCH,LB,88046292831692,Roberto Carlos,Left,,,0-4-4-5-12-4-12-0-0-0,Offensive Full-back,,
+ALL,Hansi Flick,BENCH,LCB,88045755869252,Raphael Varane,Right,,,0-0-0-4-6-8-14-0-0-0,Build Up,,
+ALL,Hansi Flick,BENCH,RCB,88040387251641,Carles Puyol,Right,,,0-0-0-3-11-9-11-0-0-0,Destroyer,,
+ALL,Hansi Flick,BENCH,RB,88046292831707,Albert Ferrer,Right,,,0-4-4-5-11-11-8-0-0-0,Defensive Full-back,,
+ALL,Hansi Flick,BENCH,DMF,106763760292838,Aurélien Tchouameni,Right,,,0-7-4-4-8-5-13-0-0-0,Anchor Man,,
+ALL,Hansi Flick,BENCH,CMF,88039581811611,Edgar Davids,Left,,,0-8-8-5-8-6-10-0-0-0,Destroyer,,
+ALL,Hansi Flick,BENCH,AMF,106764028750090,Arda Güler,Left,,,4-4-12-10-8-0-0-0-0-0,Creative Playmaker,,
+ALL,Hansi Flick,BENCH,LWF,106766981509166,Marcus Rashford,Right,,,7-8-12-8-4-0-0-0-0-0,Prolific Winger,,
+ALL,Hansi Flick,BENCH,CF,106750070073457,Lautaro Martinez,Right,,,8-0-4-12-10-4-0-0-0-0,Goal Poacher,,
+ALL,Hansi Flick,BENCH,RWF,106802415006264,Bukayo Saka,Left,,,7-4-11-8-8-1-0-0-0-0,Prolific Winger,,
+ALL,Hansi Flick,BENCH,LCB,88046292831716,Sol Campbell,Right,,,0-0-0-2-8-10-12-0-0-0,Destroyer,,
+ALL,Arsène Wenger,XI,GK,106804025554930,Alisson Becker,Right,GK,GK,0-1-0-0-0-4-0-12-8-9,Build-up GK,Offensive Goalkeeper,Offensive Goalkeeper
+ALL,Arsène Wenger,XI,LB,89138288138433,Philipp Lahm,Right,LB,LB,0-4-4-6-12-8-8-0-0-0,Offensive Full-back,Basic,Basic
+ALL,Arsène Wenger,XI,LCB,88045755960770,Paolo Maldini,Right,LCB,LCB,0-0-0-4-6-8-13-0-0-0,Build Up,High Line Master,High Line Master
+ALL,Arsène Wenger,XI,RCB,88045755964133,Fabio Cannavaro (Italy),Right,RCB,RCB,0-0-0-2-7-8-13-0-0-0,Destroyer,Destroyer,Destroyer
+ALL,Arsène Wenger,XI,RB,88033139494357,Javier Zanetti,Right,RB,RB,0-4-8-4-12-6-8-0-0-0,Offensive Full-back,Basic,Basic
+ALL,Arsène Wenger,XI,DMF,88044145348029,Patrick Vieira,Right,DMF,DMF,0-8-4-4-8-4-13-0-0-0,Anchor Man,Basic,Basic
+ALL,Arsène Wenger,XI,LCMF,88044413653830,Bastian Schweinsteiger,Right,LCMF,LCMF,0-12-8-5-8-0-7-0-0-0,Box-to-Box,Basic,Basic
+ALL,Arsène Wenger,XI,RCMF,106804025634652,Moises Caicedo,Right,RCMF,RCMF,1-12-8-4-8-1-7-0-0-0,Orchestrator,Destroyer,Destroyer
+ALL,Arsène Wenger,XI,AMF,88046292831708,Frank Lampard,Right,AMF,AMF,1-8-9-13-4-0-4-0-0-0,Hole Player,All Action Defender,All Action Defender
+ALL,Arsène Wenger,XI,LCF,88039045074413,Karl-Heinz Rummenigge,Right,LCF,LCF,10-0-4-12-8-4-0-0-0-0,Goal Poacher,Basic,Basic
+ALL,Arsène Wenger,XI,RCF,89138556575063,Lionel Messi (Argentina),Left,RCF,RCF,8-0-4-10-12-4-0-0-0-0,Deep-Lying Forward,Basic,Basic
+ALL,Arsène Wenger,BENCH,GK,88046292835047,Peter Schmeichel,Right,,,0-1-0-0-0-4-0-12-8-9,Defensive Goalkeeper,,
+ALL,Arsène Wenger,BENCH,LB,88046292831692,Roberto Carlos,Left,,,0-4-4-5-12-4-12-0-0-0,Offensive Full-back,,
+ALL,Arsène Wenger,BENCH,LCB,88045755869252,Raphael Varane,Right,,,0-0-0-4-6-8-14-0-0-0,Build Up,,
+ALL,Arsène Wenger,BENCH,RCB,88040387251641,Carles Puyol,Right,,,0-0-0-3-11-9-11-0-0-0,Destroyer,,
+ALL,Arsène Wenger,BENCH,RB,88046292831707,Albert Ferrer,Right,,,0-4-4-5-11-11-8-0-0-0,Defensive Full-back,,
+ALL,Arsène Wenger,BENCH,DMF,106763760282015,Declan Rice,Right,,,0-12-8-5-8-0-7-0-0-0,Box-to-Box,,
+ALL,Arsène Wenger,BENCH,LCMF,106768592071776,Bruno Fernandes Show Time,Right,,,3-1-12-12-8-0-0-0-0-0,Hole Player,,
+ALL,Arsène Wenger,BENCH,RCMF,88045755960808,Frank Rijkaard,Right,,,0-0-0-7-10-8-12-0-0-0,Basic,,
+ALL,Arsène Wenger,BENCH,AMF,106765907789861,Pedri,Right,,,0-12-8-4-8-0-8-0-0-0,Basic,,
+ALL,Arsène Wenger,BENCH,LCF,106750070073457,Lautaro Martinez,Right,,,8-0-4-12-10-4-0-0-0-0,Goal Poacher,,
+ALL,Arsène Wenger,BENCH,RCF,88039581945323,Johan Cruyff Barcelona,Right,,,10-0-6-12-8-4-0-0-0-0,Deep-Lying Forward,,
+ALL,Arsène Wenger,BENCH,LCB,88046292831716,Sol Campbell,Right,,,0-0-0-2-8-10-12-0-0-0,Destroyer,,
+ALL,Mikel Arteta,XI,GK,106804025554930,Alisson Becker,Right,GK,GK,0-1-0-0-0-4-0-12-8-9,Build-up GK,Offensive Goalkeeper,Offensive Goalkeeper
+ALL,Mikel Arteta,XI,LB,89138288138433,Philipp Lahm,Right,LB,LB,0-4-4-6-12-8-8-0-0-0,Offensive Full-back,Basic,Basic
+ALL,Mikel Arteta,XI,LCB,88045755960770,Paolo Maldini,Right,LCB,LCB,0-0-0-4-6-8-13-0-0-0,Build Up,High Line Master,High Line Master
+ALL,Mikel Arteta,XI,RCB,88045755964133,Fabio Cannavaro (Italy),Right,RCB,RCB,0-0-0-2-7-8-13-0-0-0,Destroyer,Destroyer,Destroyer
+ALL,Mikel Arteta,XI,RB,88046292831707,Albert Ferrer,Right,RB,RB,0-4-4-5-11-11-8-0-0-0,Defensive Full-back,Destroyer,Destroyer
+ALL,Mikel Arteta,XI,DMF,88044145348029,Patrick Vieira,Right,DMF,DMF,0-8-4-4-8-4-13-0-0-0,Anchor Man,Basic,Basic
+ALL,Mikel Arteta,XI,CMF,88046292831708,Frank Lampard,Right,CMF,CMF,1-8-9-13-4-0-4-0-0-0,Hole Player,All Action Defender,All Action Defender
+ALL,Mikel Arteta,XI,AMF,106788187843931,Kevin De Bruyne,Right,CMF,CMF,4-8-10-11-4-0-1-0-0-0,Creative Playmaker,Basic,Basic
+ALL,Mikel Arteta,XI,LWF,106800804418912,Désiré Doué,Right,LWF,LWF,7-4-12-8-8-0-0-0-0-0,Prolific Winger,Press Back,Press Back
+ALL,Mikel Arteta,XI,CF,89138556575063,Lionel Messi (Argentina),Left,CF,CF,8-0-4-10-12-4-0-0-0-0,Deep-Lying Forward,Basic,Basic
+ALL,Mikel Arteta,XI,RWF,106802415006264,Bukayo Saka,Left,RMF,RMF,7-4-11-8-8-1-0-0-0-0,Prolific Winger,Press Back,Press Back
+ALL,Mikel Arteta,BENCH,GK,88046292835047,Peter Schmeichel,Right,,,0-1-0-0-0-4-0-12-8-9,Defensive Goalkeeper,,
+ALL,Mikel Arteta,BENCH,LB,106787651045215,Marc Cucurella,Left,,,0-4-4-8-13-4-8-0-0-0,Offensive Full-back,,
+ALL,Mikel Arteta,BENCH,LCB,88045755869252,Raphael Varane,Right,,,0-0-0-4-6-8-14-0-0-0,Build Up,,
+ALL,Mikel Arteta,BENCH,RCB,88045755964131,Jaap Stam,Right,,,0-0-0-2-10-8-12-0-0-0,Destroyer,,
+ALL,Mikel Arteta,BENCH,RB,88044145351392,Lilian Thuram,Right,,,0-4-4-7-12-7-8-0-0-0,Defensive Full-back,,
+ALL,Mikel Arteta,BENCH,DMF,106763760292838,Aurélien Tchouameni,Right,,,0-7-4-4-8-5-13-0-0-0,Anchor Man,,
+ALL,Mikel Arteta,BENCH,CMF,106768592071776,Bruno Fernandes Show Time,Right,,,3-1-12-12-8-0-0-0-0-0,Hole Player,,
+ALL,Mikel Arteta,BENCH,AMF,88041460993477,Pavel Nedved,Right,,,4-3-12-11-8-0-0-0-0-0,Creative Playmaker,,
+ALL,Mikel Arteta,BENCH,LWF,89137214427270,Eden Hazard Belgium,Right,,,4-8-12-8-8-0-0-0-0-0,Basic,,
+ALL,Mikel Arteta,BENCH,CF,88039581945323,Johan Cruyff Barcelona,Right,,,10-0-6-12-8-4-0-0-0-0,Deep-Lying Forward,,
+ALL,Mikel Arteta,BENCH,RWF,106787651039542,Dani Olmo,Right,,,5-8-11-9-6-0-0-0-0-0,Basic,,
+ALL,Mikel Arteta,BENCH,LCB,88046292831716,Sol Campbell,Right,,,0-0-0-2-8-10-12-0-0-0,Destroyer,,
+ALL,Jürgen Klopp,XI,GK,106804025554930,Alisson Becker,Right,GK,GK,0-1-0-0-0-4-0-12-8-9,Build-up GK,Offensive Goalkeeper,Offensive Goalkeeper
+ALL,Jürgen Klopp,XI,LB,89138288138433,Philipp Lahm,Right,LB,LB,0-4-4-6-12-8-8-0-0-0,Offensive Full-back,Basic,Basic
+ALL,Jürgen Klopp,XI,LCB,88045755960770,Paolo Maldini,Right,LCB,LCB,0-0-0-4-6-8-13-0-0-0,Build Up,High Line Master,High Line Master
+ALL,Jürgen Klopp,XI,RCB,88045755964133,Fabio Cannavaro (Italy),Right,RCB,RCB,0-0-0-2-7-8-13-0-0-0,Destroyer,Destroyer,Destroyer
+ALL,Jürgen Klopp,XI,RB,88046292831707,Albert Ferrer,Right,RB,RB,0-4-4-5-11-11-8-0-0-0,Defensive Full-back,Destroyer,Destroyer
+ALL,Jürgen Klopp,XI,DMF,88044145348029,Patrick Vieira,Right,DMF,DMF,0-8-4-4-8-4-13-0-0-0,Anchor Man,Basic,Basic
+ALL,Jürgen Klopp,XI,LCMF,88039581948642,Claude Makelele,Right,LCMF,LCMF,1-9-8-4-8-7-7-0-0-0,Destroyer,Basic,Basic
+ALL,Jürgen Klopp,XI,RCMF,88045755889792,Gennaro Gattuso,Right,RCMF,RCMF,0-10-8-4-8-5-8-0-0-0,Destroyer,Destroyer,Destroyer
+ALL,Jürgen Klopp,XI,LWF,88041460993477,Pavel Nedved,Right,LMF,LMF,4-3-12-11-8-0-0-0-0-0,Creative Playmaker,Basic,Basic
+ALL,Jürgen Klopp,XI,CF,88045755964138,Andriy Shevchenko,Right,CF,CF,10-0-4-12-8-4-0-0-0-0,Goal Poacher,Front Line Pressure,Front Line Pressure
+ALL,Jürgen Klopp,XI,RWF,106802415006264,Bukayo Saka,Left,RMF,RMF,7-4-11-8-8-1-0-0-0-0,Prolific Winger,Press Back,Press Back
+ALL,Jürgen Klopp,BENCH,GK,88046292835047,Peter Schmeichel,Right,,,0-1-0-0-0-4-0-12-8-9,Defensive Goalkeeper,,
+ALL,Jürgen Klopp,BENCH,LB,106787651045215,Marc Cucurella,Left,,,0-4-4-8-13-4-8-0-0-0,Offensive Full-back,,
+ALL,Jürgen Klopp,BENCH,LCB,88045755869252,Raphael Varane,Right,,,0-0-0-4-6-8-14-0-0-0,Build Up,,
+ALL,Jürgen Klopp,BENCH,RCB,88045755964131,Jaap Stam,Right,,,0-0-0-2-10-8-12-0-0-0,Destroyer,,
+ALL,Jürgen Klopp,BENCH,RB,88044145351392,Lilian Thuram,Right,,,0-4-4-7-12-7-8-0-0-0,Defensive Full-back,,
+ALL,Jürgen Klopp,BENCH,DMF,88039581811611,Edgar Davids,Left,,,0-8-8-5-8-6-10-0-0-0,Destroyer,,
+ALL,Jürgen Klopp,BENCH,LCMF,88045755960808,Frank Rijkaard,Right,,,0-0-0-7-10-8-12-0-0-0,Basic,,
+ALL,Jürgen Klopp,BENCH,RCMF,106763760292838,Aurélien Tchouameni,Right,,,0-7-4-4-8-5-13-0-0-0,Basic,,
+ALL,Jürgen Klopp,BENCH,LWF,106766981509166,Marcus Rashford,Right,,,7-8-12-8-4-0-0-0-0-0,Prolific Winger,,
+ALL,Jürgen Klopp,BENCH,CF,106750070073457,Lautaro Martinez,Right,,,8-0-4-12-10-4-0-0-0-0,Goal Poacher,,
+ALL,Jürgen Klopp,BENCH,RWF,106787651039542,Dani Olmo,Right,,,5-8-11-9-6-0-0-0-0-0,Basic,,
+ALL,Jürgen Klopp,BENCH,LCB,88046292831716,Sol Campbell,Right,,,0-0-0-2-8-10-12-0-0-0,Destroyer,,
+ALL,Cristian Chivu,XI,GK,106804025554930,Alisson Becker,Right,GK,GK,0-1-0-0-0-4-0-12-8-9,Build-up GK,Offensive Goalkeeper,Offensive Goalkeeper
+ALL,Cristian Chivu,XI,LB,89138288138433,Philipp Lahm,Right,LB,LB,0-4-4-6-12-8-8-0-0-0,Offensive Full-back,Basic,Basic
+ALL,Cristian Chivu,XI,LCB,88045755960770,Paolo Maldini,Right,LCB,LCB,0-0-0-4-6-8-13-0-0-0,Build Up,High Line Master,High Line Master
+ALL,Cristian Chivu,XI,RCB,88045755964133,Fabio Cannavaro (Italy),Right,RCB,RCB,0-0-0-2-7-8-13-0-0-0,Destroyer,Destroyer,Destroyer
+ALL,Cristian Chivu,XI,RB,88046292831707,Albert Ferrer,Right,RB,RB,0-4-4-5-11-11-8-0-0-0,Defensive Full-back,Destroyer,Destroyer
+ALL,Cristian Chivu,XI,DMF,88044145348029,Patrick Vieira,Right,DMF,DMF,0-8-4-4-8-4-13-0-0-0,Anchor Man,Basic,Basic
+ALL,Cristian Chivu,XI,CMF,88046292831708,Frank Lampard,Right,CMF,CMF,1-8-9-13-4-0-4-0-0-0,Hole Player,All Action Defender,All Action Defender
+ALL,Cristian Chivu,XI,LMF,88041460993477,Pavel Nedved,Right,LMF,LMF,4-3-12-11-8-0-0-0-0-0,Creative Playmaker,Basic,Basic
+ALL,Cristian Chivu,XI,RMF,88036360719793,David Beckham,Right,RMF,RMF,4-8-8-8-11-0-1-0-0-0,Cross Specialist,Basic,Basic
+ALL,Cristian Chivu,XI,SS,89138556575063,Lionel Messi (Argentina),Left,SS,SS,8-0-4-10-12-4-0-0-0-0,Deep-Lying Forward,Basic,Basic
+ALL,Cristian Chivu,XI,CF,88046292831745,Didier Drogba,Right,CF,CF,10-0-6-12-8-4-0-0-0-0,Fox in the Box,Front Line Poacher,Front Line Poacher
+ALL,Cristian Chivu,BENCH,GK,88046292835047,Peter Schmeichel,Right,,,0-1-0-0-0-4-0-12-8-9,Defensive Goalkeeper,,
+ALL,Cristian Chivu,BENCH,LB,88046292831692,Roberto Carlos,Left,,,0-4-4-5-12-4-12-0-0-0,Offensive Full-back,,
+ALL,Cristian Chivu,BENCH,LCB,88045755869252,Raphael Varane,Right,,,0-0-0-4-6-8-14-0-0-0,Build Up,,
+ALL,Cristian Chivu,BENCH,RCB,88040387251641,Carles Puyol,Right,,,0-0-0-3-11-9-11-0-0-0,Destroyer,,
+ALL,Cristian Chivu,BENCH,RB,88044145351392,Lilian Thuram,Right,,,0-4-4-7-12-7-8-0-0-0,Defensive Full-back,,
+ALL,Cristian Chivu,BENCH,DMF,106763760292838,Aurélien Tchouameni,Right,,,0-7-4-4-8-5-13-0-0-0,Anchor Man,,
+ALL,Cristian Chivu,BENCH,CMF,106768592071776,Bruno Fernandes Show Time,Right,,,3-1-12-12-8-0-0-0-0-0,Hole Player,,
+ALL,Cristian Chivu,BENCH,LMF,106773155552016,Jamal Musiala,Right,,,6-8-8-8-10-0-2-0-0-0,Creative Playmaker,,
+ALL,Cristian Chivu,BENCH,RMF,106819057999004,Cody Gakpo,Right,,,4-4-12-10-8-0-0-0-0-0,Cross Specialist,,
+ALL,Cristian Chivu,BENCH,SS,88039581945323,Johan Cruyff Barcelona,Right,,,10-0-6-12-8-4-0-0-0-0,Deep-Lying Forward,,
+ALL,Cristian Chivu,BENCH,CF,88045755861057,Luis Suarez,Right,,,6-0-1-8-9-12-0-0-0-0,Fox in the Box,,
+ALL,Cristian Chivu,BENCH,LCB,88046292831716,Sol Campbell,Right,,,0-0-0-2-8-10-12-0-0-0,Destroyer,,
+ALL,José Mourinho,XI,GK,106804025554930,Alisson Becker,Right,GK,GK,0-1-0-0-0-4-0-12-8-9,Build-up GK,Offensive Goalkeeper,Offensive Goalkeeper
+ALL,José Mourinho,XI,LB,89138288138433,Philipp Lahm,Right,LB,LB,0-4-4-6-12-8-8-0-0-0,Offensive Full-back,Basic,Basic
+ALL,José Mourinho,XI,LCB,88045755960770,Paolo Maldini,Right,LCB,LCB,0-0-0-4-6-8-13-0-0-0,Build Up,High Line Master,High Line Master
+ALL,José Mourinho,XI,RCB,88045755964133,Fabio Cannavaro (Italy),Right,RCB,RCB,0-0-0-2-7-8-13-0-0-0,Destroyer,Destroyer,Destroyer
+ALL,José Mourinho,XI,RB,88046292831707,Albert Ferrer,Right,RB,RB,0-4-4-5-11-11-8-0-0-0,Defensive Full-back,Destroyer,Destroyer
+ALL,José Mourinho,XI,DMF,106763760292838,Aurélien Tchouameni,Right,DMF,DMF,0-7-4-4-8-5-13-0-0-0,Anchor Man,Basic,Basic
+ALL,José Mourinho,XI,CMF,88046292831708,Frank Lampard,Right,CMF,CMF,1-8-9-13-4-0-4-0-0-0,Hole Player,All Action Defender,All Action Defender
+ALL,José Mourinho,XI,AMF,88045755960774,Tomas Rosicky,Right,CMF,CMF,7-6-8-11-7-0-1-0-0-0,Classic No. 10,Pass Disruptor,Pass Disruptor
+ALL,José Mourinho,XI,LWF,106800804418912,Désiré Doué,Right,LWF,LWF,7-4-12-8-8-0-0-0-0-0,Prolific Winger,Press Back,Press Back
+ALL,José Mourinho,XI,CF,89138556575063,Lionel Messi (Argentina),Left,CF,CF,8-0-4-10-12-4-0-0-0-0,Deep-Lying Forward,Basic,Basic
+ALL,José Mourinho,XI,RWF,106802415006264,Bukayo Saka,Left,RMF,RMF,7-4-11-8-8-1-0-0-0-0,Prolific Winger,Press Back,Press Back
+ALL,José Mourinho,BENCH,GK,88046292835047,Peter Schmeichel,Right,,,0-1-0-0-0-4-0-12-8-9,Defensive Goalkeeper,,
+ALL,José Mourinho,BENCH,LB,88046292831692,Roberto Carlos,Left,,,0-4-4-5-12-4-12-0-0-0,Offensive Full-back,,
+ALL,José Mourinho,BENCH,LCB,88045755869252,Raphael Varane,Right,,,0-0-0-4-6-8-14-0-0-0,Build Up,,
+ALL,José Mourinho,BENCH,RCB,88040387251641,Carles Puyol,Right,,,0-0-0-3-11-9-11-0-0-0,Destroyer,,
+ALL,José Mourinho,BENCH,RB,88044145351392,Lilian Thuram,Right,,,0-4-4-7-12-7-8-0-0-0,Defensive Full-back,,
+ALL,José Mourinho,BENCH,DMF,88045755829779,Daniele De Rossi,Right,,,0-7-4-4-8-7-13-0-0-0,Anchor Man,,
+ALL,José Mourinho,BENCH,CMF,106768592071776,Bruno Fernandes Show Time,Right,,,3-1-12-12-8-0-0-0-0-0,Hole Player,,
+ALL,José Mourinho,BENCH,AMF,88041460993477,Pavel Nedved,Right,,,4-3-12-11-8-0-0-0-0-0,Creative Playmaker,,
+ALL,José Mourinho,BENCH,LWF,89137214427270,Eden Hazard Belgium,Right,,,4-8-12-8-8-0-0-0-0-0,Basic,,
+ALL,José Mourinho,BENCH,CF,88039581945323,Johan Cruyff Barcelona,Right,,,10-0-6-12-8-4-0-0-0-0,Deep-Lying Forward,,
+ALL,José Mourinho,BENCH,RWF,106787651039542,Dani Olmo,Right,,,5-8-11-9-6-0-0-0-0-0,Basic,,
+ALL,José Mourinho,BENCH,LCB,88046292831716,Sol Campbell,Right,,,0-0-0-2-8-10-12-0-0-0,Destroyer,,
+ALL,Niko Kovač,XI,GK,106804025554930,Alisson Becker,Right,GK,GK,0-1-0-0-0-4-0-12-8-9,Build-up GK,Offensive Goalkeeper,Offensive Goalkeeper
+ALL,Niko Kovač,XI,LB,89138288138433,Philipp Lahm,Right,LB,LB,0-4-4-6-12-8-8-0-0-0,Offensive Full-back,Basic,Basic
+ALL,Niko Kovač,XI,LCB,88045755960770,Paolo Maldini,Right,LCB,LCB,0-0-0-4-6-8-13-0-0-0,Build Up,High Line Master,High Line Master
+ALL,Niko Kovač,XI,RCB,88045755964133,Fabio Cannavaro (Italy),Right,RCB,RCB,0-0-0-2-7-8-13-0-0-0,Destroyer,Destroyer,Destroyer
+ALL,Niko Kovač,XI,RB,88033139494357,Javier Zanetti,Right,RB,RB,0-4-8-4-12-6-8-0-0-0,Offensive Full-back,Basic,Basic
+ALL,Niko Kovač,XI,DMF,88044145348029,Patrick Vieira,Right,DMF,DMF,0-8-4-4-8-4-13-0-0-0,Anchor Man,Basic,Basic
+ALL,Niko Kovač,XI,LCMF,88039581948642,Claude Makelele,Right,LCMF,LCMF,1-9-8-4-8-7-7-0-0-0,Destroyer,Basic,Basic
+ALL,Niko Kovač,XI,RCMF,106804025634652,Moises Caicedo,Right,RCMF,RCMF,1-12-8-4-8-1-7-0-0-0,Orchestrator,Destroyer,Destroyer
+ALL,Niko Kovač,XI,AMF,89138288136169,Andres Iniesta,Right,AMF,AMF,4-8-11-8-8-0-1-0-0-0,Hole Player,Basic,Basic
+ALL,Niko Kovač,XI,SS,89138556575063,Lionel Messi (Argentina),Left,SS,SS,8-0-4-10-12-4-0-0-0-0,Deep-Lying Forward,Basic,Basic
+ALL,Niko Kovač,XI,CF,88046292831745,Didier Drogba,Right,CF,CF,10-0-6-12-8-4-0-0-0-0,Fox in the Box,Front Line Poacher,Front Line Poacher
+ALL,Niko Kovač,BENCH,GK,88046292835047,Peter Schmeichel,Right,,,0-1-0-0-0-4-0-12-8-9,Defensive Goalkeeper,,
+ALL,Niko Kovač,BENCH,LB,88046292831692,Roberto Carlos,Left,,,0-4-4-5-12-4-12-0-0-0,Offensive Full-back,,
+ALL,Niko Kovač,BENCH,LCB,88045755869252,Raphael Varane,Right,,,0-0-0-4-6-8-14-0-0-0,Build Up,,
+ALL,Niko Kovač,BENCH,RCB,88040387251641,Carles Puyol,Right,,,0-0-0-3-11-9-11-0-0-0,Destroyer,,
+ALL,Niko Kovač,BENCH,RB,88046292831707,Albert Ferrer,Right,,,0-4-4-5-11-11-8-0-0-0,Defensive Full-back,,
+ALL,Niko Kovač,BENCH,DMF,106763760292838,Aurélien Tchouameni,Right,,,0-7-4-4-8-5-13-0-0-0,Anchor Man,,
+ALL,Niko Kovač,BENCH,LCMF,88045755960808,Frank Rijkaard,Right,,,0-0-0-7-10-8-12-0-0-0,Basic,,
+ALL,Niko Kovač,BENCH,RCMF,88045755889792,Gennaro Gattuso,Right,,,0-10-8-4-8-5-8-0-0-0,Destroyer,,
+ALL,Niko Kovač,BENCH,AMF,106765907789861,Pedri,Right,,,0-12-8-4-8-0-8-0-0-0,Basic,,
+ALL,Niko Kovač,BENCH,SS,89138556700485,Jude Bellingham,Right,,,4-8-8-13-5-0-0-0-0-0,Hole Player,,
+ALL,Niko Kovač,BENCH,CF,88045755861057,Luis Suarez,Right,,,6-0-1-8-9-12-0-0-0-0,Fox in the Box,,
+ALL,Niko Kovač,BENCH,LCB,88046292831716,Sol Campbell,Right,,,0-0-0-2-8-10-12-0-0-0,Destroyer,,
+ALL,Antonio Conte,XI,GK,106804025554930,Alisson Becker,Right,GK,GK,0-1-0-0-0-4-0-12-8-9,Build-up GK,Offensive Goalkeeper,Offensive Goalkeeper
+ALL,Antonio Conte,XI,LB,89138288138433,Philipp Lahm,Right,LB,LB,0-4-4-6-12-8-8-0-0-0,Offensive Full-back,Basic,Basic
+ALL,Antonio Conte,XI,LCB,88045755960770,Paolo Maldini,Right,LCB,LCB,0-0-0-4-6-8-13-0-0-0,Build Up,High Line Master,High Line Master
+ALL,Antonio Conte,XI,RCB,88045755964133,Fabio Cannavaro (Italy),Right,RCB,RCB,0-0-0-2-7-8-13-0-0-0,Destroyer,Destroyer,Destroyer
+ALL,Antonio Conte,XI,RB,88046292831707,Albert Ferrer,Right,RB,RB,0-4-4-5-11-11-8-0-0-0,Defensive Full-back,Destroyer,Destroyer
+ALL,Antonio Conte,XI,DMF,88044145348029,Patrick Vieira,Right,DMF,DMF,0-8-4-4-8-4-13-0-0-0,Anchor Man,Basic,Basic
+ALL,Antonio Conte,XI,CMF,89138556678367,Rodrigo (Rodri),Right,CMF,CMF,0-12-8-4-8-1-9-0-0-0,Orchestrator,Basic,Basic
+ALL,Antonio Conte,XI,AMF,88046292831708,Frank Lampard,Right,CMF,CMF,1-8-9-13-4-0-4-0-0-0,Hole Player,All Action Defender,All Action Defender
+ALL,Antonio Conte,XI,LWF,106800804418912,Désiré Doué,Right,LWF,LWF,7-4-12-8-8-0-0-0-0-0,Prolific Winger,Press Back,Press Back
+ALL,Antonio Conte,XI,CF,88046292831745,Didier Drogba,Right,CF,CF,10-0-6-12-8-4-0-0-0-0,Fox in the Box,Front Line Poacher,Front Line Poacher
+ALL,Antonio Conte,XI,RWF,106802415006264,Bukayo Saka,Left,RMF,RMF,7-4-11-8-8-1-0-0-0-0,Prolific Winger,Press Back,Press Back
+ALL,Antonio Conte,BENCH,GK,88046292835047,Peter Schmeichel,Right,,,0-1-0-0-0-4-0-12-8-9,Defensive Goalkeeper,,
+ALL,Antonio Conte,BENCH,LB,88046292831692,Roberto Carlos,Left,,,0-4-4-5-12-4-12-0-0-0,Offensive Full-back,,
+ALL,Antonio Conte,BENCH,LCB,88045755869252,Raphael Varane,Right,,,0-0-0-4-6-8-14-0-0-0,Build Up,,
+ALL,Antonio Conte,BENCH,RCB,88045755964131,Jaap Stam,Right,,,0-0-0-2-10-8-12-0-0-0,Destroyer,,
+ALL,Antonio Conte,BENCH,RB,88044145351392,Lilian Thuram,Right,,,0-4-4-7-12-7-8-0-0-0,Defensive Full-back,,
+ALL,Antonio Conte,BENCH,DMF,106763760292838,Aurélien Tchouameni,Right,,,0-7-4-4-8-5-13-0-0-0,Anchor Man,,
+ALL,Antonio Conte,BENCH,CMF,88039581811611,Edgar Davids,Left,,,0-8-8-5-8-6-10-0-0-0,Destroyer,,
+ALL,Antonio Conte,BENCH,AMF,106773155552016,Jamal Musiala,Right,,,6-8-8-8-10-0-2-0-0-0,Creative Playmaker,,
+ALL,Antonio Conte,BENCH,LWF,89137214427270,Eden Hazard Belgium,Right,,,4-8-12-8-8-0-0-0-0-0,Basic,,
+ALL,Antonio Conte,BENCH,CF,88045755861057,Luis Suarez,Right,,,6-0-1-8-9-12-0-0-0-0,Fox in the Box,,
+ALL,Antonio Conte,BENCH,RWF,89136409091415,Lionel Messi,Left,,,5-8-12-8-8-0-0-0-0-0,Creative Playmaker,,
+ALL,Antonio Conte,BENCH,LCB,88046292831716,Sol Campbell,Right,,,0-0-0-2-8-10-12-0-0-0,Destroyer,,
+ALL,R. Rodríguez,XI,GK,106804025554930,Alisson Becker,Right,GK,GK,0-1-0-0-0-4-0-12-8-9,Build-up GK,Offensive Goalkeeper,Offensive Goalkeeper
+ALL,R. Rodríguez,XI,LB,89138288138433,Philipp Lahm,Right,LB,LB,0-4-4-6-12-8-8-0-0-0,Offensive Full-back,Basic,Basic
+ALL,R. Rodríguez,XI,LCB,88045755960770,Paolo Maldini,Right,LCB,LCB,0-0-0-4-6-8-13-0-0-0,Build Up,High Line Master,High Line Master
+ALL,R. Rodríguez,XI,RCB,88045755964133,Fabio Cannavaro (Italy),Right,RCB,RCB,0-0-0-2-7-8-13-0-0-0,Destroyer,Destroyer,Destroyer
+ALL,R. Rodríguez,XI,RB,88046292831707,Albert Ferrer,Right,RB,RB,0-4-4-5-11-11-8-0-0-0,Defensive Full-back,Destroyer,Destroyer
+ALL,R. Rodríguez,XI,DMF,89138556678367,Rodrigo (Rodri),Right,DMF,DMF,0-12-8-4-8-1-9-0-0-0,Orchestrator,Basic,Basic
+ALL,R. Rodríguez,XI,CMF,88045755889792,Gennaro Gattuso,Right,CMF,CMF,0-10-8-4-8-5-8-0-0-0,Destroyer,Destroyer,Destroyer
+ALL,R. Rodríguez,XI,AMF,106788187843931,Kevin De Bruyne,Right,CMF,CMF,4-8-10-11-4-0-1-0-0-0,Creative Playmaker,Basic,Basic
+ALL,R. Rodríguez,XI,LWF,106800804418912,Désiré Doué,Right,LWF,LWF,7-4-12-8-8-0-0-0-0-0,Prolific Winger,Press Back,Press Back
+ALL,R. Rodríguez,XI,CF,88045755964138,Andriy Shevchenko,Right,CF,CF,10-0-4-12-8-4-0-0-0-0,Goal Poacher,Front Line Pressure,Front Line Pressure
+ALL,R. Rodríguez,XI,RWF,106802415006264,Bukayo Saka,Left,RMF,RMF,7-4-11-8-8-1-0-0-0-0,Prolific Winger,Press Back,Press Back
+ALL,R. Rodríguez,BENCH,GK,88046292835047,Peter Schmeichel,Right,,,0-1-0-0-0-4-0-12-8-9,Defensive Goalkeeper,,
+ALL,R. Rodríguez,BENCH,LB,88046292831692,Roberto Carlos,Left,,,0-4-4-5-12-4-12-0-0-0,Offensive Full-back,,
+ALL,R. Rodríguez,BENCH,LCB,88045755869252,Raphael Varane,Right,,,0-0-0-4-6-8-14-0-0-0,Build Up,,
+ALL,R. Rodríguez,BENCH,RCB,88045755964131,Jaap Stam,Right,,,0-0-0-2-10-8-12-0-0-0,Destroyer,,
+ALL,R. Rodríguez,BENCH,RB,88044145351392,Lilian Thuram,Right,,,0-4-4-7-12-7-8-0-0-0,Defensive Full-back,,
+ALL,R. Rodríguez,BENCH,DMF,88039581948642,Claude Makelele,Right,,,1-9-8-4-8-7-7-0-0-0,Destroyer,,
+ALL,R. Rodríguez,BENCH,CMF,88039581945277,Patrick Vieira Arsenal,Right,,,0-8-7-4-8-5-12-0-0-0,Destroyer,,
+ALL,R. Rodríguez,BENCH,AMF,106765907789861,Pedri,Right,,,0-12-8-4-8-0-8-0-0-0,Basic,,
+ALL,R. Rodríguez,BENCH,LWF,106801341253943,Vinicius Junior,Right,,,5-6-12-9-8-1-0-0-0-0,Prolific Winger,,
+ALL,R. Rodríguez,BENCH,CF,106750070073457,Lautaro Martinez,Right,,,8-0-4-12-10-4-0-0-0-0,Goal Poacher,,
+ALL,R. Rodríguez,BENCH,RWF,89136409091415,Lionel Messi,Left,,,5-8-12-8-8-0-0-0-0-0,Creative Playmaker,,
+ALL,R. Rodríguez,BENCH,LCB,88046292831716,Sol Campbell,Right,,,0-0-0-2-8-10-12-0-0-0,Destroyer,,
+ALL,Didier Deschamps,XI,GK,106804025554930,Alisson Becker,Right,GK,GK,0-1-0-0-0-4-0-12-8-9,Build-up GK,Offensive Goalkeeper,Offensive Goalkeeper
+ALL,Didier Deschamps,XI,LB,89138288138433,Philipp Lahm,Right,LB,LB,0-4-4-6-12-8-8-0-0-0,Offensive Full-back,Basic,Basic
+ALL,Didier Deschamps,XI,LCB,88045755960770,Paolo Maldini,Right,LCB,LCB,0-0-0-4-6-8-13-0-0-0,Build Up,High Line Master,High Line Master
+ALL,Didier Deschamps,XI,RCB,88045755964133,Fabio Cannavaro (Italy),Right,RCB,RCB,0-0-0-2-7-8-13-0-0-0,Destroyer,Destroyer,Destroyer
+ALL,Didier Deschamps,XI,RB,88033139494357,Javier Zanetti,Right,RB,RB,0-4-8-4-12-6-8-0-0-0,Offensive Full-back,Basic,Basic
+ALL,Didier Deschamps,XI,DMF,88044145348029,Patrick Vieira,Right,DMF,DMF,0-8-4-4-8-4-13-0-0-0,Anchor Man,Basic,Basic
+ALL,Didier Deschamps,XI,LCMF,106804025634652,Moises Caicedo,Right,LCMF,LCMF,1-12-8-4-8-1-7-0-0-0,Orchestrator,Destroyer,Destroyer
+ALL,Didier Deschamps,XI,RCMF,88039581948642,Claude Makelele,Right,RCMF,RCMF,1-9-8-4-8-7-7-0-0-0,Destroyer,Basic,Basic
+ALL,Didier Deschamps,XI,AMF,106788187843931,Kevin De Bruyne,Right,AMF,AMF,4-8-10-11-4-0-1-0-0-0,Creative Playmaker,Basic,Basic
+ALL,Didier Deschamps,XI,LCF,88045755964138,Andriy Shevchenko,Right,LCF,LCF,10-0-4-12-8-4-0-0-0-0,Goal Poacher,Front Line Pressure,Front Line Pressure
+ALL,Didier Deschamps,XI,RCF,89138556575063,Lionel Messi (Argentina),Left,RCF,RCF,8-0-4-10-12-4-0-0-0-0,Deep-Lying Forward,Basic,Basic
+ALL,Didier Deschamps,BENCH,GK,88046292835047,Peter Schmeichel,Right,,,0-1-0-0-0-4-0-12-8-9,Defensive Goalkeeper,,
+ALL,Didier Deschamps,BENCH,LB,88046292831692,Roberto Carlos,Left,,,0-4-4-5-12-4-12-0-0-0,Offensive Full-back,,
+ALL,Didier Deschamps,BENCH,LCB,88045755869252,Raphael Varane,Right,,,0-0-0-4-6-8-14-0-0-0,Build Up,,
+ALL,Didier Deschamps,BENCH,RCB,88045755964131,Jaap Stam,Right,,,0-0-0-2-10-8-12-0-0-0,Destroyer,,
+ALL,Didier Deschamps,BENCH,RB,88046292831707,Albert Ferrer,Right,,,0-4-4-5-11-11-8-0-0-0,Defensive Full-back,,
+ALL,Didier Deschamps,BENCH,DMF,106763760292838,Aurélien Tchouameni,Right,,,0-7-4-4-8-5-13-0-0-0,Anchor Man,,
+ALL,Didier Deschamps,BENCH,LCMF,88045755960808,Frank Rijkaard,Right,,,0-0-0-7-10-8-12-0-0-0,Basic,,
+ALL,Didier Deschamps,BENCH,RCMF,88045755889792,Gennaro Gattuso,Right,,,0-10-8-4-8-5-8-0-0-0,Destroyer,,
+ALL,Didier Deschamps,BENCH,AMF,106773155552016,Jamal Musiala,Right,,,6-8-8-8-10-0-2-0-0-0,Creative Playmaker,,
+ALL,Didier Deschamps,BENCH,LCF,106750070073457,Lautaro Martinez,Right,,,8-0-4-12-10-4-0-0-0-0,Goal Poacher,,
+ALL,Didier Deschamps,BENCH,RCF,88039581945323,Johan Cruyff Barcelona,Right,,,10-0-6-12-8-4-0-0-0-0,Deep-Lying Forward,,
+ALL,Didier Deschamps,BENCH,LCB,88046292831716,Sol Campbell,Right,,,0-0-0-2-8-10-12-0-0-0,Destroyer,,
+ALL,Xabi Alonso,XI,GK,106804025554930,Alisson Becker,Right,GK,GK,0-1-0-0-0-4-0-12-8-9,Build-up GK,Offensive Goalkeeper,Offensive Goalkeeper
+ALL,Xabi Alonso,XI,LB,89138288138433,Philipp Lahm,Right,LB,LB,0-4-4-6-12-8-8-0-0-0,Offensive Full-back,Basic,Basic
+ALL,Xabi Alonso,XI,LCB,88045755960770,Paolo Maldini,Right,LCB,LCB,0-0-0-4-6-8-13-0-0-0,Build Up,High Line Master,High Line Master
+ALL,Xabi Alonso,XI,RCB,88045755964133,Fabio Cannavaro (Italy),Right,RCB,RCB,0-0-0-2-7-8-13-0-0-0,Destroyer,Destroyer,Destroyer
+ALL,Xabi Alonso,XI,RB,88046292831707,Albert Ferrer,Right,RB,RB,0-4-4-5-11-11-8-0-0-0,Defensive Full-back,Destroyer,Destroyer
+ALL,Xabi Alonso,XI,DMF,88044145348029,Patrick Vieira,Right,DMF,DMF,0-8-4-4-8-4-13-0-0-0,Anchor Man,Basic,Basic
+ALL,Xabi Alonso,XI,CMF,106804025634652,Moises Caicedo,Right,CMF,CMF,1-12-8-4-8-1-7-0-0-0,Orchestrator,Destroyer,Destroyer
+ALL,Xabi Alonso,XI,AMF,106788187843931,Kevin De Bruyne,Right,CMF,CMF,4-8-10-11-4-0-1-0-0-0,Creative Playmaker,Basic,Basic
+ALL,Xabi Alonso,XI,LWF,106800804418912,Désiré Doué,Right,LWF,LWF,7-4-12-8-8-0-0-0-0-0,Prolific Winger,Press Back,Press Back
+ALL,Xabi Alonso,XI,CF,88045755964138,Andriy Shevchenko,Right,CF,CF,10-0-4-12-8-4-0-0-0-0,Goal Poacher,Front Line Pressure,Front Line Pressure
+ALL,Xabi Alonso,XI,RWF,106802415006264,Bukayo Saka,Left,RMF,RMF,7-4-11-8-8-1-0-0-0-0,Prolific Winger,Press Back,Press Back
+ALL,Xabi Alonso,BENCH,GK,88046292835047,Peter Schmeichel,Right,,,0-1-0-0-0-4-0-12-8-9,Defensive Goalkeeper,,
+ALL,Xabi Alonso,BENCH,LB,88046292831692,Roberto Carlos,Left,,,0-4-4-5-12-4-12-0-0-0,Offensive Full-back,,
+ALL,Xabi Alonso,BENCH,LCB,88045755869252,Raphael Varane,Right,,,0-0-0-4-6-8-14-0-0-0,Build Up,,
+ALL,Xabi Alonso,BENCH,RCB,88040387251641,Carles Puyol,Right,,,0-0-0-3-11-9-11-0-0-0,Destroyer,,
+ALL,Xabi Alonso,BENCH,RB,88044145351392,Lilian Thuram,Right,,,0-4-4-7-12-7-8-0-0-0,Defensive Full-back,,
+ALL,Xabi Alonso,BENCH,DMF,106763760292838,Aurélien Tchouameni,Right,,,0-7-4-4-8-5-13-0-0-0,Anchor Man,,
+ALL,Xabi Alonso,BENCH,CMF,88039581811611,Edgar Davids,Left,,,0-8-8-5-8-6-10-0-0-0,Destroyer,,
+ALL,Xabi Alonso,BENCH,AMF,106773155552016,Jamal Musiala,Right,,,6-8-8-8-10-0-2-0-0-0,Creative Playmaker,,
+ALL,Xabi Alonso,BENCH,LWF,89137214427270,Eden Hazard Belgium,Right,,,4-8-12-8-8-0-0-0-0-0,Basic,,
+ALL,Xabi Alonso,BENCH,CF,106750070073457,Lautaro Martinez,Right,,,8-0-4-12-10-4-0-0-0-0,Goal Poacher,,
+ALL,Xabi Alonso,BENCH,RWF,89136409091415,Lionel Messi,Left,,,5-8-12-8-8-0-0-0-0-0,Creative Playmaker,,
+ALL,Xabi Alonso,BENCH,LCB,88046292831716,Sol Campbell,Right,,,0-0-0-2-8-10-12-0-0-0,Destroyer,,
+ALL,Pep Guardiola,XI,GK,106804025554930,Alisson Becker,Right,GK,GK,0-1-0-0-0-4-0-12-8-9,Build-up GK,Offensive Goalkeeper,Offensive Goalkeeper
+ALL,Pep Guardiola,XI,LB,89138288138433,Philipp Lahm,Right,LB,LB,0-4-4-6-12-8-8-0-0-0,Offensive Full-back,Basic,Basic
+ALL,Pep Guardiola,XI,LCB,88045755960770,Paolo Maldini,Right,LCB,LCB,0-0-0-4-6-8-13-0-0-0,Build Up,High Line Master,High Line Master
+ALL,Pep Guardiola,XI,RCB,88045755964133,Fabio Cannavaro (Italy),Right,RCB,RCB,0-0-0-2-7-8-13-0-0-0,Destroyer,Destroyer,Destroyer
+ALL,Pep Guardiola,XI,RB,88046292831707,Albert Ferrer,Right,RB,RB,0-4-4-5-11-11-8-0-0-0,Defensive Full-back,Destroyer,Destroyer
+ALL,Pep Guardiola,XI,DMF,88044145348029,Patrick Vieira,Right,DMF,DMF,0-8-4-4-8-4-13-0-0-0,Anchor Man,Basic,Basic
+ALL,Pep Guardiola,XI,CMF,88046292831708,Frank Lampard,Right,CMF,CMF,1-8-9-13-4-0-4-0-0-0,Hole Player,All Action Defender,All Action Defender
+ALL,Pep Guardiola,XI,AMF,106788187843931,Kevin De Bruyne,Right,CMF,CMF,4-8-10-11-4-0-1-0-0-0,Creative Playmaker,Basic,Basic
+ALL,Pep Guardiola,XI,LWF,106800804418912,Désiré Doué,Right,LWF,LWF,7-4-12-8-8-0-0-0-0-0,Prolific Winger,Press Back,Press Back
+ALL,Pep Guardiola,XI,CF,88046292831745,Didier Drogba,Right,CF,CF,10-0-6-12-8-4-0-0-0-0,Fox in the Box,Front Line Poacher,Front Line Poacher
+ALL,Pep Guardiola,XI,RWF,106802415006264,Bukayo Saka,Left,RMF,RMF,7-4-11-8-8-1-0-0-0-0,Prolific Winger,Press Back,Press Back
+ALL,Pep Guardiola,BENCH,GK,88046292835047,Peter Schmeichel,Right,,,0-1-0-0-0-4-0-12-8-9,Defensive Goalkeeper,,
+ALL,Pep Guardiola,BENCH,LB,88046292831692,Roberto Carlos,Left,,,0-4-4-5-12-4-12-0-0-0,Offensive Full-back,,
+ALL,Pep Guardiola,BENCH,LCB,88045755869252,Raphael Varane,Right,,,0-0-0-4-6-8-14-0-0-0,Build Up,,
+ALL,Pep Guardiola,BENCH,RCB,88040387251641,Carles Puyol,Right,,,0-0-0-3-11-9-11-0-0-0,Destroyer,,
+ALL,Pep Guardiola,BENCH,RB,88044145351392,Lilian Thuram,Right,,,0-4-4-7-12-7-8-0-0-0,Defensive Full-back,,
+ALL,Pep Guardiola,BENCH,DMF,106763760292838,Aurélien Tchouameni,Right,,,0-7-4-4-8-5-13-0-0-0,Anchor Man,,
+ALL,Pep Guardiola,BENCH,CMF,106768592071776,Bruno Fernandes Show Time,Right,,,3-1-12-12-8-0-0-0-0-0,Hole Player,,
+ALL,Pep Guardiola,BENCH,AMF,106773155552016,Jamal Musiala,Right,,,6-8-8-8-10-0-2-0-0-0,Creative Playmaker,,
+ALL,Pep Guardiola,BENCH,LWF,89137214427270,Eden Hazard Belgium,Right,,,4-8-12-8-8-0-0-0-0-0,Basic,,
+ALL,Pep Guardiola,BENCH,CF,88045755861057,Luis Suarez,Right,,,6-0-1-8-9-12-0-0-0-0,Fox in the Box,,
+ALL,Pep Guardiola,BENCH,RWF,89136409091415,Lionel Messi,Left,,,5-8-12-8-8-0-0-0-0-0,Creative Playmaker,,
+ALL,Pep Guardiola,BENCH,LCB,88046292831716,Sol Campbell,Right,,,0-0-0-2-8-10-12-0-0-0,Destroyer,,
