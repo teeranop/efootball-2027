@@ -1,18 +1,18 @@
 <!doctype html>
 <html lang="th"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Build 161 ใบ · eFootball 2027 V3.5.2</title>
+<title>Build 162 ใบ · eFootball 2027 V3.5.2</title>
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Anuphan:wght@400;600;700&display=swap">
-<link rel="stylesheet" href="app.css?v=6d97d896"></head><body>
+<link rel="stylesheet" href="app.css?v=47144607"></head><body>
 <header class="site"></header>
 <main class="in">
-<div class="title"><h1>Build 161 ใบ</h1><p class="mute" id="sum"></p></div>
+<div class="title"><h1>Build 162 ใบ</h1><p class="mute" id="sum"></p></div>
 <div class="tools"><input type="search" id="q" placeholder="ค้นชื่อ สไตล์ หรือ Booster" aria-label="ค้นการ์ด"><select id="pos" aria-label="ตำแหน่ง"></select>
 <select id="sort" aria-label="เรียงตาม"><option value="n">เรียงตามชื่อ</option><option value="o">พลังรวมสูงสุด</option><option value="g">เพิ่มจาก V3.5.1 มากสุด</option></select>
 <label class="chk"><input type="checkbox" id="use"> เฉพาะที่ใช้ในทีม</label><span id="count" class="mute" aria-live="polite"></span></div>
 <ul class="grid" id="list"></ul>
 </main>
 <footer class="in">พลังรวมคิดตามสูตรของ eFHUB ที่ตำแหน่งที่กำกับไว้ รวม Booster ของการ์ด ยังไม่รวมโค้ช</footer>
-<script src="data.js?v=6d97d896"></script><script src="app.js?v=6d97d896"></script>
+<script src="data.js?v=47144607"></script><script src="app.js?v=47144607"></script>
 <script>{
 const ids=Object.keys(K).sort((a,b)=>K[a].n.localeCompare(K[b].n)),avg=f=>(ids.reduce((s,i)=>s+K[i][f],0)/ids.length).toFixed(1);
 $('#sum').textContent=`แต้มและ Booster ของแต่ละใบ ใช้ชื่อเดียวกับในเกม พลังรวมเฉลี่ย ${avg('o')} จาก ${avg('o0')} ตอนยังไม่ลงแต้ม`;
