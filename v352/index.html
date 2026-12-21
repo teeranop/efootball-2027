@@ -31,7 +31,8 @@ const T=()=>{const t=team(st.p,st.c);return st.v&&t?.clip||st.j===1&&t?.wide||t}
 // Rows that are in use share the pitch height evenly. Players of one line stand side by side: double pivot, SS beside CF, AMF beside SS in 4-3-2-1.
 function spots(slots,shape,pepAttack){
   if(pepAttack&&shape==='4-5-1'){
-    const midfield={DMF:[50,64],LMF:[13,50],RMF:[86,50],LWF:[13,50],RWF:[86,50]};
+    // Show wide-forward fallbacks slightly ahead of the true midfield line.
+    const midfield={DMF:[50,64],LMF:[14,50],RMF:[86,50],LWF:[14,43],RWF:[86,43]};
     return slots.map((s,i)=>midfield[s]??(s==='CMF'
       ?[pepAttack[i]==='CMF'?64:36,50]
       :[X[s]??50,s==='GK'?91:s==='CF'?10:72]));
@@ -83,7 +84,8 @@ function draw(){
   const planLabels=main.wide&&!t.lost?['Overload · แผนหลัก','Out Wide · แผนสำรอง']:t.plans.map(p=>p.style);
   $('#plan').innerHTML=planLabels.map((label,j)=>`<button data-j="${j}" aria-pressed="${j===st.j}">${'AB'[j]} · ${esc(label)}</button>`).join('');
   $('#links').innerHTML=`<h2>Link-up ในแผน ${'AB'[st.j]}</h2><ul>${pl.links.map(([n,ids])=>`<li><b>${esc(n)}</b>${ids.map(i=>esc(K[i].s)).join(' + ')}</li>`).join('')}</ul>${t.lost?`<p class="mute" style="margin-top:8px">ผังนี้ไม่มี${st.c==='Hansi Flick'?'ปีก':' AMF'} จึงใช้ ${t.lost.map(esc).join(' และ ')} ไม่ได้</p>`:''}`;
-  $('#duty').innerHTML=`<h2>ใครทำหน้าที่อะไร</h2><ul>${pl.duty.map(([d,i])=>`<li><b>${DUTY[d]}</b>${i?esc(K[i].s):'ยังไม่มี'}</li>`).join('')}</ul><p class="mute" style="margin-top:8px">ตอนรับยืน ${esc(pl.shape)}${pl.off?` ${pl.d.filter(([s],i)=>s==='LWF'||s==='RWF').map(([s])=>esc(K[t.xi[pl.d.findIndex(v=>v[0]===s)][1]].s)+' ลงมาช่วยแดนกลางแต่ยังเป็น '+s).join(' และ ')||`(ต่างจากผังเป้าหมาย ${pl.off} จุด)`}`:''}</p>`;
+  const wingFallbacks=pl.d.flatMap(([s],i)=>s==='LWF'||s==='RWF'?[esc(K[t.xi[i][1]].s)+' ยังเป็น '+s]:[]);
+  $('#duty').innerHTML=`<h2>ใครทำหน้าที่อะไร</h2><ul>${pl.duty.map(([d,i])=>`<li><b>${DUTY[d]}</b>${i?esc(K[i].s):'ยังไม่มี'}</li>`).join('')}</ul><p class="mute" style="margin-top:8px">ผังรับเป้าหมาย ${esc(pl.shape)}${pl.off?` · ต่างจากเป้า ${pl.off} จุด${wingFallbacks.length?' · '+wingFallbacks.join(' และ '):''}`:''}</p>`;
   $('#ins').innerHTML=`<h2>Individual Instructions แผน ${'AB'[st.j]}</h2>`+[['ตั้งก่อนเริ่มเกม',pl.ins.filter(r=>!r[4])],['เปิดระหว่างเกม',pl.ins.filter(r=>r[4])]].map(([h,rows],k)=>`<h3 class="ih">${h}</h3><ul class="ins">${rows.map(([w,i,why,cost])=>`<li><div class="who">${img(i)}<div><b>${w}</b>${esc(K[i].s)}</div></div><p>${why}<small>แลกกับ ${cost}</small></p></li>`).join('')}${k?`<li><div><b>Tight Marking</b>ตัวอันตรายของคู่แข่ง</div><p>เมื่อ AMF หรือ SS ของเขาได้บอลหน้าแนวรับบ่อย<small>แลกกับ กองหลังถูกดึงออกจากแนวได้</small></p></li>`:rows.length?'':'<li class="none">ไม่ต้องตั้ง สไตล์ของนักเตะทำงานให้แล้ว</li>'}</ul>${!k&&pl.note?`<p class="mute inote">${esc(K[pl.note[0]].s)}: ${esc(pl.note[1])}</p>`:''}`).join('')+'<p class="mute inote">ตั้งได้ฝั่งรุก 2 ช่อง ฝั่งรับ 2 ช่อง เป็นคำแนะนำจากคลิปและสไตล์การ์ด ยังไม่ได้ทดสอบในแมตช์จริง ถ้า Link-up ออกน้อยลง ให้เอาคำสั่งของคนในคู่นั้นออกก่อน</p>';
   $('#bench').innerHTML=t.bench.map(([s,i])=>`<button class="mini" data-id="${i}">${img(i)}<span>${esc(K[i].s)}<small>${gen(s)} · ${t.o[i][0].toFixed(1)}</small></span></button>`).join('');
   $('#subs tbody').innerHTML=t.subs.map(([s,o,a,b,c])=>`<tr><td class="wide">${who(o,gen(s))}</td>${a?[['กำลังนำ',a],['เสมอ',b],['กำลังตาม',c]].map(([l,i])=>`<td data-l="${l}">${esc(K[i].s)}</td>`).join(''):'<td class="wide" colspan="3"><i class="none">ไม่มีสำรองที่รักษาแผนไว้ได้ ควรเก็บไว้ในสนาม</i></td>'}</tr>`).join('');
