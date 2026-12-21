@@ -10,7 +10,7 @@ const ranked=p=>DB.teams.filter(t=>t.pool===p).sort((a,b)=>a.rank-b.rank);
 const press=(el,on)=>el.setAttribute('aria-pressed',on);
 { // shared top bar
   const here=location.pathname.split('/').pop()||'index.html';
-  const links=[['index.html','ทีม'],['builds.html','Build 162 ใบ'],['subs.html','เปลี่ยนตัว'],['players.html','รายชื่อและพลังรวม'],['compare.html','เทียบทีม']];
+  const links=[['index.html','ทีม'],['builds.html','Build 165 ใบ'],['subs.html','เปลี่ยนตัว'],['players.html','รายชื่อและพลังรวม'],['compare.html','เทียบทีม']];
   $('header.site').innerHTML=`<div class="in"><a class="brand" href="index.html">eFootball 2027 · V3.5.2</a><nav class="main" aria-label="เมนู">${links.map(([u,n])=>`<a href="${u}"${u===here?' aria-current="page"':''}>${n}</a>`).join('')}<a href="../">หน้าหลัก</a></nav></div>`;
   const nav=$('nav.main'),cur=$('nav.main [aria-current]');
   if(cur)nav.scrollLeft=cur.offsetLeft-nav.offsetLeft-40;
