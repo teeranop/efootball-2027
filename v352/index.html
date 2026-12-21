@@ -29,7 +29,13 @@ const st={p:'EB',c:'',j:0,f:'a',id:'',v:0};
 {const [p,c,j,v]=location.hash.slice(1).split('/').map(decodeURIComponent);if(POOL[p])st.p=p;if(team(st.p,c))st.c=c;if(j==='B')st.j=1;if(v==='433')st.v=1}
 const T=()=>{const t=team(st.p,st.c);return st.v&&t?.clip||st.j===1&&t?.wide||t},all=s=>document.querySelectorAll(s);
 // Rows that are in use share the pitch height evenly. Players of one line stand side by side: double pivot, SS beside CF, AMF beside SS in 4-3-2-1.
-function spots(slots,shape){
+function spots(slots,shape,pepAttack){
+  if(pepAttack&&shape==='4-5-1'){
+    const midfield={DMF:[50,64],LMF:[13,50],RMF:[86,50],LWF:[13,50],RWF:[86,50]};
+    return slots.map((s,i)=>midfield[s]??(s==='CMF'
+      ?[pepAttack[i]==='CMF'?64:36,50]
+      :[X[s]??50,s==='GK'?91:s==='CF'?10:72]));
+  }
   const g=slots.map(gen),n=p=>g.filter(v=>v===p).length,row={...ROW},x={...X},dy={LWF:5,RWF:5,LB:-4,RB:-4,LMF:-2,RMF:-2};
   const wide=n('LMF')+n('RMF')>0;
   if(wide)for(const w of ['LWF','RWF']){row[w]=3;dy[w]=-2}                          // a winger without LMF/RMF still drops into the midfield line
@@ -53,7 +59,9 @@ function person(open){
   el.classList.toggle('open',!!open);el.querySelector('.x').onclick=()=>el.classList.remove('open');
 }
 function pitch(){
-  const t=T(),pl=t.plans[st.j],slots=(st.f==='a'?t.xi:pl.d).map(v=>v[0]),at=spots(slots,st.f==='a'?t.shape:pl.shape),box=$('#pitch');
+  const t=T(),pl=t.plans[st.j],slots=(st.f==='a'?t.xi:pl.d).map(v=>v[0]);
+  const pepAttack=st.f==='d'&&t.coach==='Pep Guardiola'&&!t.lost?t.xi.map(v=>v[0]):null;
+  const at=spots(slots,st.f==='a'?t.shape:pl.shape,pepAttack),box=$('#pitch');
   const key=st.p+st.c+!!t.lost+(t.variant||'');if(box.dataset.k!==key){
     box.dataset.k=key;
     box.innerHTML='<svg viewBox="0 0 100 100" preserveAspectRatio="none" aria-hidden="true"><path d="M3 2H97V98H3ZM3 50H97M24 2V16H76V2M24 98V84H76V98M38 2V7H62V2M38 98V93H62V98"/><ellipse cx="50" cy="50" rx="12" ry="11"/></svg>'+t.xi.map(([,i])=>`<button class="pl" data-id="${i}"><span class="pic">${img(i)}<span class="o num">${Math.floor(t.o[i][0])}</span><span class="sl"></span></span><span class="nm">${esc(K[i].s)}</span></button>`).join('');
